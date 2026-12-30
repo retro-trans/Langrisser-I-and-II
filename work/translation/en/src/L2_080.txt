@@ -1,0 +1,135 @@
+080.5.000 This is the village where I used to live. ...Nothing's changed, meow. ...It takes me back, mew.
+080.5.001 I guess it was too much to have T-mura play <9:10>...
+080.5.002 Mew...
+080.5.003 Ah, umm! So you used to live here with your sister, didn't you?
+080.5.004 ...That's right, mew...
+080.5.005 T-ra!
+080.5.006 Oh... Sorry... T-mura...
+080.5.007 No, it's all right, mew...||Never mind that, take it easy today.
+080.5.008 That is, if my house is still there, and we can use it.
+080.5.013 Are you telling me you've forgotten about me?||What selfish people. That's why I hate humans!||You all, run wild as much as you like!||Is that the sort of thing?
+080.5.015 Uh-oh! This is terrible, Shind-O.||It's a pack of monsters!
+080.5.018 ...?||I can feel something in her besides demon...
+080.5.019 !?||It can't be... Is that...?
+080.5.020 ...?||T-mura, what's the matter?
+080.5.021 ...N-nothing, meow.
+080.5.023 M-mew!
+080.5.025 Mmm, that's a cosplayer for you. She's really gotten into it.
+080.5.026 Who are you calling a cosplayer?!
+080.5.028 Lady F-zawa. Did you call?
+080.5.029 F-zawa!? It really is you, F-zawa!||F-zawa, F-zawa! It's me, T-mura, mew! Have you forgotten me?
+080.5.031 Aah, ignoring me like that! That's so meeean!
+080.5.032 Shind-O, I have a favor to ask, mew.
+080.5.033 ...? What is it, all of a sudden?
+080.5.034 That woman (lol) commanding the monsters...||She (lol) might be my drawing teacher, meow...
+080.5.035 What did you say?!
+080.5.036 I want to make sure, mew. I want you to let me get to her side, mew!
+080.5.037 F-zawa's a cosplayer. It's dangerous.||She might make you cosplay, too, T-mura! Are you still going to do it?
+080.5.038 ...Mewww...
+080.5.039 But if I don't go, we can't get on with the story...
+080.5.040 You'd really like to try it, wouldn't you? Cosplaying...
+080.5.041 Shind-O, was it? We'll lend you our strength this time.
+080.5.042 The Empire's going to help us?||Wow, that sounds so fishy... I wonder if it's all right.
+080.5.043 With K-izumi, I'm as worried as can be.||What should we do?
+080.5.044 Will you cooperate?
+080.5.045 Please do, K-izumi!
+080.5.046 Yesss! I'll do my beeest!
+080.5.047 Thanks, but no thanks. Getting chummy with the enemy is a bit... you know?
+080.5.048 Shind-O, you bastard! I'm gonna kill you!||Hmph! We'll just go and fight on our own!
+080.5.049 ...T-mura. Is she your teacher after all?
+080.5.050 Yes. There's no mistake, mew. But why would she do this...?||To think that kind F-zawa would kill people...
+080.5.052 Are you sure?
+080.5.053 I couldn't mistake her, mew! She's the teacher who taught me to draw, mew.||F-zawa liked dressing up, and people were always laughing at her.
+080.5.054 And that's why she holds a grudge against humans? How sad, not being able to trust people...||You might call it an unfair grudge...
+080.5.055 And that's why she holds a grudge against humans? That's kind of stupid.
+080.5.056 That's right, mew. And this is the village where F-zawa and I grew up, mew.
+080.5.059 I don't know the details, either, mew.||That's because F-zawa left here while I was away from the village for a while, for work, mew.||Most likely, she wore a costume that really made people laugh...
+080.5.061 Sorry, meow. I owe you one, mew.
+080.5.069 F-zawa! It is you, F-zawa!
+080.5.070 Oh, if it isn't T-mura!
+080.5.071 Why are you hurting the villagers?! If you won't stop, I'm gonna stop you by force, ma'am!
+080.5.072 What are you doing?!||Do you know what these people did to me while you were gone, T-mura?!||None of them will ever accept my hobby anyway!||I hate you, T-mura! ...I hate humans!
+080.5.073 Nooo! To something like this... F-zawa...
+080.5.074 Nooo! And F-zawa's right in front of me!
+080.5.076 Oh, I'm out of cigarettes. I'll go buy some.
+080.5.077 Shind-O... I'm sorry.
+080.5.082 ...My eyes are blurry. Is my hangover not gone yet?||So it was too much to take on a whole big bottle by myself...||But right now, saving the villagers comes first. I can't rest.
+080.5.083 Mmm, that's K-izumi for you.
+080.5.084 Let's go, Matsu-2! We'll hold back the monsters!
+080.5.085 Wait a minute!||After all you drank yesterday, are you all right? What about your hangover?
+080.5.086 ...That big bottle, you mean...
+080.5.087 It wouldn't have been strange if an ordinary person had died from that much!||I think you'd better not push yourself...
+080.5.088 OK! Piece of cake! There's no need to worry.||It's just that, as a soldier who protects the people, now's the time to put the villagers' lives before my own!||Ooooh! I'm so cool!
+080.5.089 ...Is that so?
+080.5.090 ...Wh-what!? So it was too much, with a hangover...
+080.5.091 Follow K-izumi! We'll drive back the monsters!
+080.5.092 Is that so!?||I never thought that monsters would be this strong! ...I guess we'll have to retreat.
+080.5.097 L-Lady F-zawa...
+080.5.102 ...Ahh, hot... embarrassing... feelings are flowing into me...
+080.5.104 F-zawa!
+080.5.105 Aww, she's gone.
+080.5.113 ...F-zawa.||How could this be? My teacher was so kind. I wonder why...
+080.5.114 Splendid, Shind-O, splendid! You're my enemy, but you're really something.
+080.5.115 Well, well, thank you so very much.
+080.5.116 No, there's no need to thank me.||As the head of the party committee, I just couldn't forgive what she did.
+080.5.117 I'm sorry about this. Is your hangover all right?
+080.5.118 Piece of cake!||We're going out drinking again now. Won't you come, too, Shind-O? It's on me.
+080.5.119 If it's free, I'll gooo!
+080.5.120 Yeah. If you come to the Empire, you can drink all you want!
+080.5.121 Everyone...||This is where we part. I'm going with K-izumi.
+080.5.122 Huh!?||You're going to leave me behind?
+080.5.123 Will you come, too, Master T-ra?
+080.5.124 Of course I will!
+080.5.109 I'll go, too, mew.||The rumor about F-zawa working with the Empire was true, after all.||If I'm in the imperial army, I'm sure to see her again, right?||I can't just leave her like that, mew.
+080.5.125 To fall for free liquor...
+080.5.126 I'm sorry, Ishi-D. Please understand.||There are times when a man has to drink!
+080.5.127 I don't understand! I don't understand how drinkers feel!
+080.5.128 I've made up my mind. Goodbye, Ishi-D...
+080.5.129 Shind-O...||...If it's you... I'm sure you'll understand... I... believe... in you...
+080.5.130 Shind-O... I think I'll pass today.||Bye!
+080.5.131 You're always like that, aren't ya? I misjudged ya!||Liquor's somethin' ya drink on your own money!
+080.5.136 Now that the nuisances are gone, let's go and live it up!||Live it up!
+080.5.137 Yes! The truth is, there's a legendary sake.
+080.5.138 A legendary sake?
+080.5.139 The holy sake Langrisser, which they say is at a pub called the Baldea...||They say it gives infinite intoxication to the one who drinks it...
+080.5.140 Infinite intoxication? Isn't that kind of dangerous...?
+080.5.141 If you're born a drinker, you want to try it once. It's a man's dream!
+080.5.142 Matsu-2! Take the Blue Dragon Knights, and search for the Baldea.
+080.5.143 Is that so?||You send me off to look for it, while you all have a drinking party?
+080.5.144 Oh, come on, can't you obey an order from the head of the party committee?! Get going!
+080.5.145 ...All right.
+080.5.146 We'll send Matsu-2 on ahead to search for the Baldea.
+080.5.149 You're right.||All right, let's go. To the pub, the Baldea...
+080.5.152 I got money again!
+080.5.153 ...You really are...
+080.5.154 Hellooo! It's your old friend, K-izumi!
+080.5.155 ...Matsu-2's here, too.
+080.5.156 This is terrible, Shind-O! It's K-izumi and his men!
+080.5.157 K-izumi and Matsu-2?! At a time like this...
+080.5.158 !? K-izumi and his men?!
+080.5.159 K-izumi, it's Shind-O and the others.
+080.5.161 Tch!||It's <9:12> of the Blue Dragon Knights... no, wait, it's K-izumi, the head of the party committee!
+080.5.163 Shut up! Don't order me around!||I'm going to take revenge on the humans who laughed at me!
+080.5.164 ...What a troublesome girl.||No, should that be man...?
+080.5.165 ...K-izumi, this is our chance.||Why don't we work with F-zawa here, and beat them?
+080.5.166 ...Matsu-2. Have you forgotten the code of our party committee?||Get drunk if you must, but never lay a hand on the public! ...Now, all together!||Get drunk if you must, but never lay a hand on the public!||In the name of the head of the party committee, I can never allow innocent people to be dragged into this.
+080.5.167 But, K-izumi. The demons and our Empire are allies, you might say.||I wonder if it's a good idea to pick a fight with them...
+080.5.168 Piece of cake! I'll take the responsibility!
+080.5.169 ...Hey, Shind-O, did you save the people of the village?
+080.5.173 No, let me thank you. We're in your debt.||We never had any intention of killing people who don't resist.||If you hadn't been here, I meant to stop that girl myself.||Ooooh, I'm too cool!
+080.5.174 F-zawa... How could you...?
+080.5.175 Stop it, F-zawa!
+080.5.176 Who is it? Who's calling me!?||Ah, no, no. For a moment, even my heart was a woman's (lol)!
+080.5.177 Have you forgotten me, mew?
+080.5.178 T-mura... Is it you, T-mura!?
+080.5.179 I knew it was you, F-zawa! Don't hurt the villagers any more, meow!
+080.5.180 Why? Why are you stopping me?||So you really are... on the side... of the humans... T-mura...
+080.5.181 Well, let's just say I'm a normal person...
+080.5.182 That's meeean! You mean to say that I'm ab-normal (lol)!?||So you really are a normal person, too, T-mura! You're siding with them!||You don't understand how good cosplay is!?
+080.5.183 ...Umm, hello...?
+080.5.186 Next time, I'll wear something even more incredible!
+080.5.188 T-mura! Don't hurt the people of the village any more!||If you won't stop, I'm gonna cut you down, ma'am.
+080.5.189 I don't remember asking you for orders, T-mura! That's enough out of you!
+080.5.190 Fmyaa! F-zawa's angry!
+080.5.191 Ah ha ha ha ha! Ahh, that feels good!||Do you understand how good cosplay is now?
+080.5.108 Then I'll go, too.||After all, I'd worry too much if it was only Shind-O.

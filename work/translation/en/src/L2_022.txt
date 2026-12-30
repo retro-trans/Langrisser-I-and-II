@@ -1,0 +1,32 @@
+022.5.012 ...Heh. Such words, at this late hour?!||We Blue Dragon Knights neither run nor hide! We will fight with pride to the very end!
+022.5.013 ...I can't stop him. His feelings are flowing into me, so strongly that it hurts...||I... I can't stop him...||But...
+022.5.019 Wait, <9:15>.||I have no intention of carrying out a plan as low as taking a hostage.
+022.5.022 Then I, for my part, shall go and prepare a welcome for them. I hope it will prove unnecessary.
+022.5.024 Are you all right, <9:19>?
+022.5.025 U-ugh...
+022.5.026 Lady <9:19>! Are you all right?
+022.5.027 Please don't push yourself. We'll be fine here on our own.
+022.5.028 I am sorry, <2>.||It is true that as I am now, I would only be a burden to you all...||I will fall back for now. Do your best, everyone...
+022.5.030 <9:12>! Why do you go so far to fight?!||Because <9:21> released the power of Alhazard, something terrible is about to happen to the world!
+022.5.031 Please, <9:12>! I don't want to fight you!
+022.5.032 Forgive me, <9:2>.||But to unify this war-torn world and build peace, we need power!||...Even if it is the power of darkness!
+022.5.033 You're wrong, <9:12>! There's no such thing as peace gained by power!
+022.5.037 This is madness... But is there no other way...?||Let's go, everyone.
+022.5.043 ...<9:12>...
+022.5.044 Glory to the Rayguard Empire, and to the Blue Dragon Knights!
+022.5.046 ...||If it were only the war between us and you, then yes, we could end it...||But in every age, people have gone on fighting.||Even when this war is over, they will repeat the same mistakes...||That's why, to end this war-torn world, we must build an ideal, unified nation by means of power.||And together with His Majesty, I swore to the dream of conquering the continent! With him, it can be done.||And that is the shortest way to a world without conflict!||For the sake of that ideal, <2> is in the way.
+022.5.056 ... You must know how I feel.||I could never betray the Empire... no, His Majesty <9:21>.||I want to be fighting at His Majesty's side to the very end.
+022.5.057 <9:12>!||You must hate war more than anyone, so why do you keep on fighting?
+022.5.059 Can't you see that what you're doing is wrong?!
+022.5.060 I was born in this glorious Empire, and raised in the Empire...||And I became the leader of the proud Blue Dragon Knights!||I could never run from the path that I chose for myself!
+022.5.064 Heh... You've gotten better, <2>!||But you shall not pass!
+022.5.065 They got me...
+022.5.067 Kh! Did I let my guard down...?
+022.5.068 Tch! Did they get me...?
+022.5.069 Eeek! I'm sorry, <2>...
+022.5.080 Ungh... I'll never do, like this...
+022.5.081 I've gotten old, too...
+022.5.100 Ungh!
+022.5.107 I won't allow you to go to hell before me!||Open your eyes, <9:18>! Please, open your eyes!
+022.5.112 Ah!
+022.5.128 Even when <9:22>'s spell was controlling me as the <9:20>...||he alone treated me like an ordinary woman.||He had a warmer heart than anyone, and he wished for peace from the bottom of it...

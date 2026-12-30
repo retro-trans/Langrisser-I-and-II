@@ -1,0 +1,148 @@
+012.5.000 Your Majesty! I have a report on the battle!
+012.5.001 ...Mm.
+012.5.002 Your Majesty...? Is something the matter?
+012.5.003 Do not trouble His Majesty with every little thing. I shall hear your report.
+012.5.004 Yes, sir! I'm very sorry!||This is a report from Lord <9:12> at the castle gate. The enemy has gotten inside.
+012.5.005 ...I see. Then we shall meet them here.||We must protect His Majesty, whatever it takes.
+012.5.007 So you're... You're <9:21>!
+012.5.008 ...Indeed.||I am <9:21>, ruler of the Rayguard Empire.||Let me thank you all for bringing Langrisser here to me.
+012.5.009 How can you stay so calm when you're cornered?
+012.5.010 Why should I be in any hurry?||It is we who will have the last laugh!
+012.5.011 Emperor <9:21>! The one thing we can't allow is the revival of Alhazard!||We'll stop you, even if it takes force!
+012.5.012 If you have time for idle talk, why not come at me?
+012.5.013 That's just what we want! Let's go, everyone!
+012.5.014 ...I am sorry to be late.||There was a monster tamer among the defenders, and it took time to defeat them...
+012.5.015 !? Can it be... You are...
+012.5.016 Oh...? The sorceress from that time.||You can use the spell of rebirth. For a human, it would seem you have quite some magic...
+012.5.017 ...<9:22>, Prince of Darkness. When in the world did you come back to life?
+012.5.018 Oh...? You know him, then?||He is a helper in my quest to gain Alhazard.
+012.5.019 Now it is clear to me why the demons have begun to stir...||It was all your doing, <9:22>!
+012.5.020 I have risen once more...||I will revive Alhazard, and darkness will rule this world again!
+012.5.021 I will not let you! I will not let Alhazard be revived!
+012.5.022 So the red-haired boy there is <2>.||I know you well from my men's reports.||Still, you have done well to reach this throne with so few soldiers.||And to turn your swords on me besides... You must not value your lives...
+012.5.023 You think so?! We'll win this battle, no matter what!
+012.5.024 Hmph... An interesting man...||Then let me see what you all can do.
+012.5.025 <9:21>! Anyone can see you've already lost.||Why don't you give up?!
+012.5.026 Don't make me laugh! The ruler of Rayguard does not know the words "give up." Nor the word "defeat"!
+012.5.027 We are the Blue Dragon Knights! We strike you down in Lord <9:12>'s stead!
+012.5.028 Prepare to die, Descendants of Light!
+012.5.029 There is a blue potion on the pedestal. Will you drink it?
+012.5.031 There is a red potion on the pedestal. Will you drink it?
+012.5.032 Your movement went up!
+012.5.033 This is the end of your ambition!
+012.5.034 After making it this far, am I going to die...?
+012.5.035 Ow, ow. Now I've gone and embarrassed myself. The rest is up to you, everyone...
+012.5.036 <2>, I'm sorry... I can't move any more...
+012.5.037 Ugh, and with the emperor right in front of me... How shameful...
+012.5.038 I can't die in a place like this! I've made up my mind I'm gonna die at sea!||Sorry, but I'm falling back!
+012.5.039 I suppose I'm getting old, too... I've been awfully tired lately...
+012.5.040 I still haven't trained enough...
+012.5.041 Lady <9:69>...
+012.5.042 Emperor <9:21>, that is <9:22>, the Prince of Darkness.||He is merely using you.||Alhazard is not what you think it is. It is no mere sword that gives you power!||It is a cursed demon sword that brings destruction to this world!
+012.5.043 Be it the power of darkness or the power of light, power is power.||To me, they are one and the same.
+012.5.044 Alhazard is a demon sword that drives even the heart of the one who holds it mad!
+012.5.045 Heh, how laughable!||It may be a cursed demon sword of darkness, but I will master all of its power.
+012.5.046 Then we must defeat you.
+012.5.047 You have done well to come this far. For that much, I will praise you.||But I will teach you the difference in strength between you and me!
+012.5.048 Guh!! You are better than I thought. But do not think that this is over!||Gufh!
+012.5.049 That's the Descendants of Light for you! But next time, I will not be careless.||When I have revived Alhazard, you will be the very first I destroy.||Wait for that day.
+012.5.050 I, too, shall go with you. His Majesty's will has not been lost along with him.
+012.5.051 Wait, <9:15>!
+012.5.052 ...Heh.
+012.5.053 <9:15>...||You hated the forces of darkness so much. Why did you...?
+012.5.054 They have already come this far, Emperor <9:21>...
+012.5.055 It is comical that a man of your stature should be frightened of the likes of them.||I cannot believe the Descendants of Light are as dangerous as you say.
+012.5.056 Heh... I say this only because I am worried for you, Emperor.
+012.5.057 There's no need to worry. I won't lose to the likes of them.
+012.5.058 So you mean to defeat me? You vexing Descendants of Light!
+012.5.059 Again... Must I bow to the Descendants of Light yet again?!||Gwooooooooh!
+012.5.060 <9:21>! You're next!
+012.5.061 ...Oh? I look forward to it.
+012.5.062 !!||<2>! That emperor is only a phantom. The real <9:21> is not here!
+012.5.063 Whaaat?! Then that's the Illusion spell?
+012.5.064 What do you mean?
+012.5.065 That is the Illusion spell!
+012.5.066 Heh heh heh... Just as one would expect of the great sorceress.||His Majesty has already begun preparing to revive Alhazard.||Now, I, too, shall take my leave. I was able to buy more than enough time for the ritual.
+012.5.067 <9:15>! Wait!
+012.5.068 Heh heh heh... I am impressed.
+012.5.069 That voice! <9:15>!
+012.5.070 By now, His Majesty is preparing the ritual to revive Alhazard.||Thanks to you, I was able to buy the time needed for the ritual. Now, I shall take my leave.
+012.5.071 Y-you're good...||But... I can't die yet.
+012.5.072 <9:15>. That is enough. Fall back!||Leave the rest to me.
+012.5.073 Forgive me, Your Majesty.
+012.5.074 Long live the Empire!
+012.5.075 Impressive... But you'll never beat His Majesty like that.
+012.5.076 I-it wasn't supposed to be this way...
+012.5.077 Did I... lose...?
+012.5.078 Why? Why can't I win...?
+012.5.079 Protect His Majesty!
+012.5.081 It... hurts... I can't... breathe...
+012.5.082 I can't die yet! I can't die... yet...
+012.5.083 Ahh... Your Majesty <9:21>...
+012.5.084 From the pedestal on the other side came the sound of something breaking.
+012.5.085 But... where in the world is Alhazard?
+012.5.086 It looks like we fell for <9:15>'s spell.
+012.5.087 Then where is <9:21>?
+012.5.088 Then where can <9:21> be...?
+012.5.089 Where in the world is <9:21>?
+012.5.090 Most likely... on the cursed continent, Velzeria.
+012.5.091 ..."Alhazard, the sword of darkness. Asleep in the darkness of Velzeria. Until the day the Prince of Darkness wakes..."
+012.5.092 Man, this is bad. I never thought a legend would come true like this...
+012.5.093 Velzeria...
+012.5.094 We must not let Alhazard be revived!||So that the battle of Elthlead is never repeated...
+012.5.095 The battle of Elthlead?
+012.5.096 It was before I had learned the secret art of rebirth.||There was a time when, by the power of Alhazard, darkness came close to ruling the world.||The power of the demon sword was immense, and we were forced into a hard and painful war.||Then the king of that time, <9:71>, gave his own life to make a single sword that could stand against the power of the demon sword.||That is the holy sword, Langrisser.
+012.5.097 With the power of that holy sword, we finally managed to place a seal on the demon sword.||...But many lives were lost. We must not let that tragedy happen again.
+012.5.098 I've read of that legend in the old documents.||"When the king of darkness raises the demon sword that binds the powers of darkness, the shine of the sun will fade from the sky, and the stars will not twinkle in the night.||From cracks in the earth, the dead shall rise and drag all living things into the world of darkness..."||Ahh, to think the legend was true...
+012.5.099 I never thought Alhazard was a sword with that much power...
+012.5.100 <2>!||We must stop the revival of Alhazard, no matter what!||I will go to Velzeria ahead of you and search for the place where they are holding the ritual to revive Alhazard.||<2>, please head for Velzeria at once, too.
+012.5.101 Understood...
+012.5.102 If it's Velzeria, the shortest way's across the sea.||There's a port town up ahead, so let's look for a ship there.
+012.5.103 Then I will go on ahead to Velzeria.
+012.5.104 <9:8>, I leave it to you to guide them to Velzeria.
+012.5.106 You don't have to say any more. I understand. ...I did promise, after all...
+012.5.107 I'll be waiting for everyone to come home safely...
+012.5.109 Um... don't you think we'd better rest a little today?||I mean, we've still got a long way to go.
+012.5.110 Hey, hey, there's no way we've got time to sit around restin'!
+012.5.111 I know we have to hurry!||But Velzeria is a continent of darkness.||There are bound to be demons, and from here on, there won't be any time to rest.||We should rest now.
+012.5.112 Hey, <9:8>. Let's take a rest first.||I'm dead beat this time, too.
+012.5.113 You always are!
+012.5.114 Tch.
+012.5.115 <9:8>.||Hurrying is important, but isn't it also important to build up our strength?
+012.5.116 Tch, guess there's no helpin' it.
+012.5.117 All right, that settles it!
+012.5.118 That's fine, isn't it, <2>?
+012.5.119 Y-yeah...
+012.5.120 Then let's get some rest right away.||We have an early start tomorrow, after all.
+012.5.123 ...<2>...||I'm sorry. This late at night...
+012.5.126 When morning comes... it's goodbye, isn't it...?
+012.5.128 From here on, it's dangerous.
+012.5.129 I'm not confident I can protect you.
+012.5.130 It's all right. I'll come back.
+012.5.132 Velzeria is also known as the forbidden land...||I don't know what might happen there, and I'm not confident that I can protect you...
+012.5.133 It's all right. Once we've sealed Alhazard away, I'll come back. I promise.
+012.5.136 Please, take me with you after all!
+012.5.138 I can't bear it!||For me to be the only one somewhere safe, while the people I care about are fighting...
+012.5.140 Please... don't leave me... all alone...
+012.5.141 I want to be near you... Near you, <2>...||When I think of you... my heart feels so full.
+012.5.142 <9:1>...
+012.5.143 I love you, <9:1>.
+012.5.144 I'm sorry... <9:1>...
+012.5.146 I want to be with you, too, <9:1>.
+012.5.148 It's because you mean so much to me, <9:1>,||that I can't take you somewhere so dangerous.||You understand, don't you, <9:1>?||Once we've sealed Alhazard away, I'll come home to you, I promise...
+012.5.149 Yes... I understand...||I'll be waiting... for you to come home, <2>...
+012.5.151 I'm sorry. The tears... the tears won't stop...
+012.5.152 <2>, promise me.||Promise me you'll come back...
+012.5.155 I love you... I love you so much...
+012.5.156 <9:1>, I'm sorry...||I just can't take you with me... There's no telling what might happen in Velzeria.||So I want you to wait for us in Kalxath.
+012.5.158 <9:1>... I'm sorry... I don't want to lose a precious friend.
+012.5.159 I-I see...
+012.5.160 I'm sorry for asking too much of you...||I'll go to Kalxath. Take care, <2>...
+012.5.161 Goodbye!
+012.5.167 You won't answer me...||I understand... I'll go to Kalxath. Goodbye, <2>...
+012.5.168 I'm sorry, <9:1>... As I am now, I have no right to answer your feelings...
+012.5.169 <9:1>, will you really be all right on your own?
+012.5.170 Thank you, <9:4>. I'll be all right. I can go by myself.
+012.5.171 All right, we're setting out! Take care, <9:1>.
+012.5.172 I-I will...
+012.5.174 May <9:69> protect you all...

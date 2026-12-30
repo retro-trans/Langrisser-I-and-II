@@ -1,0 +1,149 @@
+044.5.000 ...O great darkness! ...O darkness that covers all things! Now your age has come...
+044.5.001 I'll have you two keep still for a little while. I need your power.
+044.5.002 Hey, <9:15>.||I came all the way to a place like this because His Majesty ordered it, but will the seal really be broken?
+044.5.003 It seems that His Majesty has some firm idea in mind.||For now, let us leave it to <9:22>, and wait for the seal to break.
+044.5.004 ...Hmm.
+044.5.005 But I was surprised to find out <9:1> was a twin.||I've known her since we were little, and even I didn't know.
+044.5.006 They are the priestess of light and the priestess of darkness.||When <9:2> was still very young, <9:22> carried her off from the Temple of Light.
+044.5.007 Then <9:22> has been planning this ever since then?
+044.5.008 The priestess of light breaks the seal on Alhazard. But that alone is not enough.||The power of the priestess of darkness must be poured into the sword. Only then will the demon sword regain its power.
+044.5.009 O demonic power that sleeps in the sword!||...Light shall lose its power, and the bonds that bind the darkness shall come undone. Now the sword shall regain all the power that lies hidden within it!||Ia Hast, Khufark, Ubgram, Ai Al Hajiv!
+044.5.010 Is the seal on the demon sword broken?
+044.5.011 Heh heh heh... That is Alhazard for you. What tremendous magic.
+044.5.012 Kh, haah... ...Th-this is... my sword of darkness, Alhazard...||Now that I have it, I no longer need to join hands with the Empire!
+044.5.013 What did you say?!
+044.5.014 Did you think that I, who am called the Prince of Darkness, would truly serve the Empire?!||Come forth, my servants!
+044.5.015 Did you call for me, Lord <9:22>?
+044.5.016 <9:11>! Alhazard is mine!||But the ritual has left me exhausted. Strike down the Empire in my place.||I no longer need this rod. I'll give it to you.
+044.5.017 Yes, Lord <9:22>!
+044.5.018 <9:11> obtained the Dark Rod!
+044.5.019 !? No, <9:11>...?
+044.5.020 We're taking Alhazard from <9:22>!||We can't let this world be shut away in darkness!
+044.5.021 That's right!||The world, covered in darkness? Even I'd get angry about that!
+044.5.022 Attention, everyone! We are taking Alhazard back!
+044.5.023 You'll pay dearly for making fools of us!
+044.5.024 That's right! You're a hundred years too early to make use of us!
+044.5.025 There is no need for such a fuss. I had foreseen this much.||That is why I had you all attend.
+044.5.026 I'd expect no less. Then we'll live up to your expectations!
+044.5.027 From now on, my people of darkness shall rule this world. Humans are nothing but our servants.||Now, kill them! Kill every last one!
+044.5.028 GYUGOGOH!
+044.5.029 KYSHYA!
+044.5.031 ...<9:11>.
+044.5.032 ...That's right. <9:11> is <9:10>'s sister.
+044.5.033 It must be hard for a brother and sister to shed each other's blood.||Why don't you try to talk her round, so that you don't have to fight?
+044.5.034 There's no need for a brother and sister to shed each other's blood. Why don't you try to talk her round?
+044.5.035 ...Thanks. Give me a hand!
+044.5.036 All right, everyone! Help <9:10> get to <9:11>'s side!
+044.5.037 I suppose there's no helping it... I'll lend you a hand.
+044.5.038 <9:22>, prepare yourself! You're the only one left!
+044.5.039 Don't get cocky, boy. Don't underestimate the power of Alhazard!
+044.5.040 <9:22>! There's nowhere left to run! Prepare yourself!
+044.5.041 To think that mere humans could do this much... To be honest, I'm impressed!||But now I have Alhazard. Can the likes of you really defeat me?
+044.5.042 We have Langrisser, too! We're not going to lose!
+044.5.044 <9:1>... Wait just a little longer. I'll save you soon!
+044.5.046 I'm sorry, <9:2>. Bear with it just a little longer.
+044.5.047 Now, <9:22>! Hand over Alhazard!
+044.5.048 Silence, child of man!
+044.5.049 You won't be saying that for long!
+044.5.050 Why did you come to the battlefield now?! If you hadn't, we wouldn't have had to fight!
+044.5.051 Alhazard is dangerous! Whether demons have it or humans do, we can't overlook it!
+044.5.052 H-how could this be...? With Alhazard still in his hands...
+044.5.053 Whoa! They're strong!
+044.5.054 Don't get in my way!
+044.5.055 Are you the one who's using <9:11>?!
+044.5.056 <9:11> follows me of her own will!||In that sense, I'd say she's far wiser than you, who turn your sword on me!
+044.5.057 Don't take me lightly!
+044.5.058 <9:11>. I don't want to fight you, but...
+044.5.059 So you're the same as all the other humans after all, brother...||You could never trust me, because I'm a demon!
+044.5.060 <9:11>...
+044.5.061 At such an important moment... How careless of me!
+044.5.062 I can't stand being used by other people!
+044.5.063 Kh, you're pretty good!
+044.5.064 Mm, I'd expect no less...
+044.5.065 You can't stop me with no more than that!
+044.5.066 The power of darkness, and my magic. Now, which is stronger?
+044.5.067 ...Fool. You mean to match your strength against mine?||How amusing. I'll take you on!
+044.5.068 Why?! For me to...
+044.5.069 So even the Descendants of Light are here...||But I'll simply crush you along with the Empire!
+044.5.070 I may be exhausted, but I have Alhazard.||You humans... and the Descendants of Light above all, have given me many a bitter taste, but it won't be so this time.||Now, come at me! I'll send you to hell!
+044.5.071 Ngaaah... I have no strength, because of the ritual...||This isn't what I wanted, but shall I fall back for now...?||Humans! You were merely lucky today!||Once my magic returns, I'll wipe out you humans, root and branch...
+044.5.072 Wait, <9:22>!
+044.5.073 Damn it! We failed to get Alhazard!
+044.5.074 To think that Alhazard has been revived, and it's fallen into <9:22>'s hands...||We have to do something...
+044.5.075 Damn it! This is as bad as it gets! Maybe we'd better pull ourselves together first...
+044.5.076 At this rate, we have no chance of winning...||Let us fall back for now, and think of a plan.
+044.5.077 Ugh... uhh... Wh-what was I...?
+044.5.078 Something's wrong with the <9:20>.
+044.5.132 ...I see!||By wounding <9:22>, we must have broken the spell that was controlling her.
+044.5.080 <9:1>! What are you...? Where are we?
+044.5.081 Are you all right, <9:2>? Hold on!
+044.5.083 <9:12>! What are you doing here...?||Ahh, that's right. <9:22>'s spell had me... The power... of darkness... Ugh!
+044.5.084 <9:2>, sister, are you all right!?
+044.5.133 Lie still.||You were under a very powerful spell. Do not push yourself.||I will have <9:18> take you to the castle later.
+044.5.085 N-never mind that, what about <9:22>...?
+044.5.134 Hm. It seems the army of light and the army of darkness have both run away.||Now, it is only a matter of which to pursue first.||<2>. I leave the decision to you.
+044.5.086 Judging by how the war is going...
+044.5.087 Will you go after <9:22>?
+044.5.088 He still has Alhazard, with its seal broken.||Right now, we should go after <9:22> as soon as we can!
+044.5.145 Hm, a wise decision.||But to stand up to Alhazard, we must break the seal on Langrisser.
+044.5.089 What?!||Are you saying that Langrisser is even more powerful than this?
+044.5.146 Of course. Did you think that this was all the holy sword's power amounted to?||Fortunately, we have both priestesses of the seal here. If we only had the Holy Rod, which is the catalyst...
+044.5.147 In that case, I will order <9:18> to look for it.
+044.5.090 <9:1>... Please lend me your strength.||We can't leave Alhazard in <9:22>'s hands with its seal broken!
+044.5.091 B-but...
+044.5.092 ...||Once you've taken Alhazard back, will you let us seal Langrisser away again, too?
+044.5.093 S-sister!
+044.5.094 I promise.
+044.5.095 ...All right. We'll help you.
+044.5.096 Thank you. Now we just have to go after <9:22> and destroy the darkness.
+044.5.135 As soon as the seal on Langrisser's broken, we set out!
+044.5.097 Will you go after <9:19> and the others?
+044.5.098 It should take time for <9:22>'s magic to return, so we should strike the army of light first!
+044.5.099 I see. That is logical. Then let us go after them now.
+044.5.100 We don't have much time to spare. We should set out quickly.
+044.5.101 I know. Everyone, let's hurry and go after <9:19> and the others!
+044.5.102 Stop it, <9:11>. What good will it do, lending your strength to the darkness?!
+044.5.103 Brother...!
+044.5.104 Do you even know?||What <9:22> will do with that sword is make a world of terror!
+044.5.105 But, I...
+044.5.106 What are you doing, <9:11>?||There's no need to listen to what that worm says!
+044.5.107 ! Lord <9:22>...
+044.5.108 To us demons, humans are nothing but insignificant creatures.||Don't be led astray by what one of them says!
+044.5.109 Tch! Damn you, <9:22>...
+044.5.110 Don't ever show yourself in front of me again!||You're the same as all the other humans, brother! You won't even try to understand me!
+044.5.111 Brother. Why don't you join us instead?
+044.5.112 That's the one thing I can't do.||I don't care what other people do, but I couldn't stand being ruled by the darkness.
+044.5.113 Why...? Can't I beat the humans? But next time, for sure...
+044.5.114 HUMANS STOLE OUR LAND! WE WILL HAVE REVENGE!
+044.5.115 I WILL NOT FORGET THIS GRUDGE!
+044.5.116 HUMANS SHOULD JUST KEEP QUIET AND BE EATEN!
+044.5.117 ...YOU ARE GOOD. BUT DO NOT THINK THERE WILL BE A NEXT TIME!
+044.5.118 To think that mere humans would defy us!
+044.5.119 Curse you, humans...
+044.5.120 H-how dare you...
+044.5.122 <9:22>! We will stop your ambition!
+044.5.123 Oh...? Then let me see you do it.
+044.5.124 We cannot let you have Alhazard!
+044.5.125 So you've come, Descendant of Light! But I won't lose!
+044.5.126 Kh...||Are the Empire and the power of darkness simply too strong for us...?||We must fall back for now, and rebuild our forces.
+044.5.127 I'm against the Empire's rule by power, but...||But I'm even more against being ruled by the darkness!
+044.5.128 If I'd only been a little stronger...||There's nothing for it but to fall back...
+044.5.129 Either way, I'm gonna do all that I can!
+044.5.130 Tch, I'm no match for 'em! I'm gettin' out!
+044.5.131 Damn it! I can't move any more...
+044.5.136 Ah?! These waves...
+044.5.137 So you show yourselves at last, Descendants of Light.
+044.5.138 <9:22>! So you were alive...?
+044.5.139 You're too late... Alhazard has been revived, as you can see.||I'll defeat you all together!
+044.5.140 Alhazard is in the hands of darkness, and Langrisser is in the hands of the Empire...||Do we have any chance of winning?
+044.5.141 Anyway, we've gotta give it a try!
+044.5.142 You're right...||If we just stand by and watch the battle, one of them will get both swords. We have to prevent that, no matter what!
+044.5.143 That is right.||We must defeat them both, the Empire and the darkness.
+044.5.144 To think that the Descendants of Light are still active...||Well, no matter. For now, taking Alhazard comes first.
+044.5.148 <9:11>! How long do you have to go on hating people before you're satisfied?||Hatred only breeds more hatred. Can't you even see that any more?!
+044.5.149 But, brother... It was the humans who persecuted me first!
+044.5.150 Exactly. Humans are selfish creatures who think only of themselves.
+044.5.151 Shut up! You keep out of this!
+044.5.152 Don't torment me any more!
+044.5.153 <9:11>!
+044.5.157 The rust peeled away, and a splendid shield appeared.

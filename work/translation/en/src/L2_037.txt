@@ -1,0 +1,108 @@
+037.5.000 Listen, everyone! This place is about to become a battlefield.||Run, quickly, before you get caught up in it!
+037.5.001 What will you do, Lady <9:3>?
+037.5.002 I'm going to stay here and hold up the imperial army.||I can't let those people get Langrisser.||I'm sorry... for turning your town into a battlefield.
+037.5.003 Lady <9:3>...
+037.5.004 Look after everyone, so that they don't get caught up in the fighting. Now go, quickly!
+037.5.005 Yes, ma'am! I'll see them safely out of the village!
+037.5.006 Hm!
+037.5.007 Lady <9:3>! The enemy!
+037.5.008 All right! Everyone, to your positions!
+037.5.009 What's this? Looks like an ambush.
+037.5.010 What do we do? There are still villagers who haven't gotten away.
+037.5.011 Just cut them all down together. It's nothing to worry about.
+037.5.012 Don't.||Our aim is to bring peace to this age of war. Shedding blood needlessly goes against His Majesty's wishes.
+037.5.013 You're right. Let's make sure the soldiers don't lay a hand on the villagers.
+037.5.014 So you've come, <2>!||As a Descendant of Light, I can't let you people have Langrisser!
+037.5.015 We're going to get Langrisser! Fight me, <9:3>!
+037.5.016 Still, this is hard ground to fight on.
+037.5.017 Movement is limited in street fighting. You must take that into account when you command your soldiers.
+037.5.018 You're right. We'd better be careful with the cavalry in particular.
+037.5.019 ...And then there are those Serpent Knights on the water. They're trouble.
+037.5.020 Naval units? Just lure them onto land, and then finish them off.
+037.5.022 What's this? Two generals of the Empire together, and you're having a hard time?
+037.5.023 General <9:13>!? They may not look it, but they're surprisingly tough.
+037.5.115 General <9:13>.||Your child will be born any day now. At such an important time, shouldn't you be at Eliza's side?
+037.5.024 Hmph!||If I, <9:13> of the Flame Dragon Army, abandoned my comrades when they were in danger, I couldn't face my child when it's born.||I'm joining this fight!
+037.5.025 General <9:13>...
+037.5.026 Hmph! It's not as if I've forgiven you lot!||But! If it's His Majesty's will, I'll follow it, even if I have to swallow my own feelings. That's what a soldier is.||But let me tell you just one thing!||If you ever drag our army down, I'll cut you down! Until then, we're comrades!
+037.5.027 Hey there, boys! I've heard all about you.||From now on, we're comrades, so let's get along! Wa ha ha!
+037.5.028 <9:13> has joined you!
+037.5.029 ...Hmph. I don't mind strong people. They make things easy for me.
+037.5.030 He's a little scary, though.
+037.5.031 It's good to have him on our side.
+037.5.032 For General <9:13> to turn up, too... That's bad news.||But I won't let it get me down! I'll never let you pass!
+037.5.033 I am a water spirit. I shall grant you a mysterious power.||What is it you wish for?
+037.5.034 Raise AT and DF
+037.5.035 Raise MP
+037.5.036 Raise magic resistance
+037.5.037 AT went up by 1 point! DF went up by 1 point!
+037.5.038 MP went up by 5 points!
+037.5.040 Put away your sword, <9:3>! I don't want to hurt you!
+037.5.041 That's my line! If you surrender now, I'll forgive you!
+037.5.042 ...There's no other way. Here I come!
+037.5.043 ...<2>, why did you go and join the Empire?
+037.5.044 It's all... It's all for the sake of peace!
+037.5.045 Are you saying you can't make peace together with us? How can you say that?!
+037.5.046 I never thought... that it'd end like this...
+037.5.047 <9:3>, surrender before you get hurt!
+037.5.048 D-don't you make fun of me! Did you think the likes of you could beat me!?
+037.5.049 Sorry, it was no good...
+037.5.050 Take me lightly and you'll get hurt!
+037.5.051 You're in my way! Move!
+037.5.052 Tch, damn it! Sorry!
+037.5.053 Heh, it's useless...
+037.5.054 Woman or not, I will show no mercy! Prepare yourself!
+037.5.055 How careless of me...
+037.5.057 Hmph, what a lively little princess.
+037.5.058 I wonder, can you people beat me?
+037.5.059 How dare you! There's no helping it. We're falling back!!
+037.5.060 I'm going to fight in earnest!
+037.5.061 Here I come, little girl!
+037.5.062 Strength isn't everything in swordsmanship!
+037.5.063 Ngh! Not yet...
+037.5.064 <9:13>! If anything were to happen to you, I could never face Eliza.||Fall back for now!
+037.5.065 <9:13>! Please fall back.||And lend us your strength again next time!
+037.5.066 I'm sorry, everyone... I'll take you up on that and fall back.
+037.5.067 I'm really sorry. To drive you out of the town you know so well...
+037.5.068 Not at all. It's you who's asking us, Lady <9:3>, so this much is nothing.||But they won't come and cut us down while we're running away, will they...?
+037.5.069 It's all right.||<2> would never lay a hand on you.||The Empire is our enemy, but they're not just invaders. It seems that they wish for peace, too, the same as us.||Now, hurry and go!
+037.5.071 You've saved us. Please stay safe too, Lady <9:3>!
+037.5.072 You don't have to worry! Take care!
+037.5.073 Thank you very much.
+037.5.074 ...Phew. I'll pray that you win, Lady <9:3>.
+037.5.075 Thank you, I'll do my best!
+037.5.076 Goodbye, Lady <9:3>. Please take care...
+037.5.077 Now I'm the only one left.||If I'd known this would happen, I'd have studied the art of war more.||...No use saying that now. I'll just do everything I can!
+037.5.078 ...Ugh, I don't think I can go on. It looks like there's nothing for it but to fall back...
+037.5.079 Hm?! It seems I came too late.
+037.5.080 I'd have liked to show what I can do, too.
+037.5.081 This isn't enough for me. Now, let's set out right away and look for the enemy!
+037.5.082 <9:13>. I thank you for your help.||But for Eliza's sake, too, you should hurry back.
+037.5.083 General <9:13>. The battle's over now.||Please go and be with Eliza.
+037.5.084 That's right. A woman can't resist that kind of thoughtfulness.
+037.5.085 M-mm... But then, I'd be leaving all the trouble to you...
+037.5.086 Do not worry about it. It is for a child who will carry the Empire's tomorrow.
+037.5.087 ...I'm sorry, everyone. As soon as the child is born, I'll come running to join you.||Until then, leave a few of the enemy for me!
+037.5.088 <9:13> has left the group.
+037.5.091 Lord <9:18> has discovered Baldea Castle!
+037.5.092 I see, so he found it. Good work.
+037.5.093 Baldea Castle. The time has finally come to get our hands on Langrisser...
+037.5.094 We set out at once! Show us the way!
+037.5.096 Don't let the enemy through!
+037.5.097 I can... still... fight...
+037.5.098 Guard the villagers until they've gotten out of the village!||Be careful they don't get caught up in the fighting!
+037.5.100 My duty here is done. I'm off to fight the enemy!
+037.5.101 I'm counting on you! We can't spare even a single soldier now!
+037.5.102 Yes, ma'am! Understood!
+037.5.103 I'll send every last one of you to the next world!
+037.5.104 Kh, you're good...
+037.5.105 Uwoooh!
+037.5.106 I'm not... going to die... in a place like...
+037.5.107 You're making fun of me! But you won't get through here!
+037.5.108 We'll go for the enemy's weak spot and charge all at once! Follow me!
+037.5.111 Let's go! Drive them out of this village!
+037.5.112 I-impossible...
+037.5.113 Oh no...
+037.5.114 I-is this as far as I go...?
+037.5.116 It looks like the first group's gotten out. One more to go...
+037.5.117 It looks like the villagers have all gotten out safely now...

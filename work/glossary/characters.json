@@ -1,0 +1,1539 @@
+{
+ "note": "Names as stored in the name lists of the two games (text group 1), in list order. \"unknown\" gender: use neutral wording. Game II names are spoken of by token <9:n>, n = position - 1.",
+ "sources": [
+  "script of both games",
+  "https://langrisser.fandom.com/wiki/Langrisser_I"
+ ],
+ "characters": [
+  {
+   "game": 1,
+   "jp": "レディン",
+   "en": "Ledin",
+   "nickname": "",
+   "gender": "male",
+   "position": "prince of Baldea, hero of I",
+   "personality_voice": "earnest, direct"
+  },
+  {
+   "game": 1,
+   "jp": "ナーム",
+   "en": "Narm",
+   "nickname": "",
+   "gender": "female",
+   "position": "knight of the royal knights of Baldea",
+   "personality_voice": "brisk, formal to the prince"
+  },
+  {
+   "game": 1,
+   "jp": "クリス",
+   "en": "Chris",
+   "nickname": "",
+   "gender": "female",
+   "position": "cleric on pilgrimage",
+   "personality_voice": "polite, gentle"
+  },
+  {
+   "game": 1,
+   "jp": "テイラー",
+   "en": "Taylor",
+   "nickname": "",
+   "gender": "male",
+   "position": "sailor, later admiral of Baldea",
+   "personality_voice": "blunt seafarer"
+  },
+  {
+   "game": 1,
+   "jp": "ジェシカ",
+   "en": "Jessica",
+   "nickname": "",
+   "gender": "female",
+   "position": "court mage of Baldea; reborn in II",
+   "personality_voice": "formal, few contractions"
+  },
+  {
+   "game": 1,
+   "jp": "アルバート",
+   "en": "Albert",
+   "nickname": "",
+   "gender": "male",
+   "position": "knight of Fort Anzel",
+   "personality_voice": "courteous, calm"
+  },
+  {
+   "game": 1,
+   "jp": "ホーキング",
+   "en": "Hawking",
+   "nickname": "",
+   "gender": "male",
+   "position": "lord of Salrath",
+   "personality_voice": "dignified"
+  },
+  {
+   "game": 1,
+   "jp": "ランス",
+   "en": "Lance",
+   "nickname": "",
+   "gender": "male",
+   "position": "the Black Knight, captain of the Dalsian Imperial Guard",
+   "personality_voice": "proud, formal"
+  },
+  {
+   "game": 1,
+   "jp": "ソーン",
+   "en": "Thorne",
+   "nickname": "",
+   "gender": "male",
+   "position": "warrior from Salrath",
+   "personality_voice": "plain"
+  },
+  {
+   "game": 1,
+   "jp": "ヴォルコフ",
+   "en": "Volkoff",
+   "nickname": "",
+   "gender": "male",
+   "position": "veteran knight, guardian of Ledin",
+   "personality_voice": "elder, gruff"
+  },
+  {
+   "game": 1,
+   "jp": "イルザック",
+   "en": "Ilzak",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "コッセル",
+   "en": "Kossel",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "サー・ガリウス",
+   "en": "Sir Galius",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ディゴス",
+   "en": "Digos",
+   "nickname": "",
+   "gender": "male",
+   "position": "emperor of Dalsis",
+   "personality_voice": "imperious"
+  },
+  {
+   "game": 1,
+   "jp": "ゼルド",
+   "en": "Zeld",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ド・モトフ",
+   "en": "De Motov",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "カ・イロウ",
+   "en": "Ka Irou",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ライアス",
+   "en": "Lyas",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "レティシア",
+   "en": "Leticia",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "アントノフ",
+   "en": "Antonov",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "セリア",
+   "en": "Celia",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ベルヌーイ",
+   "en": "Bernoulli",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ネルウィー",
+   "en": "Nelwy",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ザルダフ",
+   "en": "Zaldaf",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "スカルディス",
+   "en": "Scaldis",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ガルヴェス",
+   "en": "Galves",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "モーガン",
+   "en": "Morgan",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "キルヒナー",
+   "en": "Kirchner",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ディスタン",
+   "en": "Distan",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "アーザム",
+   "en": "Arzam",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "リスラム",
+   "en": "Lisram",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "一般兵",
+   "en": "Soldier",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "指揮官",
+   "en": "Commander",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "司祭",
+   "en": "Priest",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "村人",
+   "en": "Villager",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "海賊",
+   "en": "Pirate",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "自警団",
+   "en": "Militia",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ナーギャ",
+   "en": "Nagya",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "アドン",
+   "en": "Adon",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "サムソン",
+   "en": "Samson",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "バラン",
+   "en": "Baran",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "帝国軍指揮官",
+   "en": "Imperial Commander",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ウェアウルフ",
+   "en": "Werewolf",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ゲルギャザー",
+   "en": "Gelgather",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "スキュラ",
+   "en": "Scylla",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ストーンゴーレム",
+   "en": "Stone Golem",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "リッチ",
+   "en": "Lich",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "リビングアーマー",
+   "en": "Living Armor",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "バンパイアロード",
+   "en": "Vampire Lord",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ゴースト",
+   "en": "Ghost",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ケルベロス",
+   "en": "Cerberus",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "マスターディーノ",
+   "en": "Master Dino",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ワイバーン",
+   "en": "Wyvern",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "グレートドラゴン",
+   "en": "Great Dragon",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ミノタウロス",
+   "en": "Minotaur",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "クラーケン",
+   "en": "Kraken",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "サキュバス",
+   "en": "Succubus",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "デーモンロード",
+   "en": "Demon Lord",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "兄貴",
+   "en": "Aniki",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "魔女",
+   "en": "Witch",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "神官",
+   "en": "Cleric",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "帝国兵",
+   "en": "Imperial Soldier",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ファイアス",
+   "en": "Fias",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ロック",
+   "en": "Roc",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ネクロマンサー",
+   "en": "Necromancer",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ニコリス",
+   "en": "Nicolis",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ヒーディアス",
+   "en": "Hidias",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "フェニックス",
+   "en": "Phoenix",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "カオス",
+   "en": "Chaos",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "god of chaos",
+   "personality_voice": "immense, archaic"
+  },
+  {
+   "game": 1,
+   "jp": "ルシリス",
+   "en": "Lushiris",
+   "nickname": "",
+   "gender": "female",
+   "position": "goddess of light",
+   "personality_voice": "formal, no contractions"
+  },
+  {
+   "game": 1,
+   "jp": "ドラフィム",
+   "en": "Drafim",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "オーザ",
+   "en": "Oza",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "イェルムンガルド",
+   "en": "Jormungandr",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ラーカス",
+   "en": "Larcus",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "モルガン",
+   "en": "Molgan",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "リーアップ",
+   "en": "Riap",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "アルファーン",
+   "en": "Alfarn",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "マツニス",
+   "en": "Matsunis",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ラミスローゼ",
+   "en": "Ramisrose",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ボーゼル",
+   "en": "Bozel",
+   "nickname": "",
+   "gender": "male",
+   "position": "Prince of Darkness",
+   "personality_voice": "archaic menace"
+  },
+  {
+   "game": 1,
+   "jp": "オーギタンス",
+   "en": "Ogitans",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "アクトラクト",
+   "en": "Actract",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ツダーク",
+   "en": "Tsudark",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ハイスギット",
+   "en": "Heisgit",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "テールホーン",
+   "en": "Tailhorn",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ゼルヴィス",
+   "en": "Zelvis",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "モンスター",
+   "en": "Monster",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "バレンツ",
+   "en": "Barents",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "ルキワード",
+   "en": "Luciward",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "アキセル",
+   "en": "Axel",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "イフリート",
+   "en": "Ifrit",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "レーサス",
+   "en": "Resas",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 1,
+   "jp": "シカ族",
+   "en": "Shika Tribe",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "deer people",
+   "personality_voice": "cry \"Shika!\""
+  },
+  {
+   "game": 2,
+   "jp": "エルウィン",
+   "en": "Elwin",
+   "nickname": "",
+   "gender": "male",
+   "position": "traveling swordsman, hero of II",
+   "personality_voice": "plain, calm"
+  },
+  {
+   "game": 2,
+   "jp": "リアナ",
+   "en": "Liana",
+   "nickname": "",
+   "gender": "female",
+   "position": "priestess of light, twin of Lana",
+   "personality_voice": "gentle"
+  },
+  {
+   "game": 2,
+   "jp": "ラーナ",
+   "en": "Lana",
+   "nickname": "",
+   "gender": "female",
+   "position": "priestess of darkness, twin of Liana; the Dark Princess while controlled",
+   "personality_voice": "polite; cold when controlled"
+  },
+  {
+   "game": 2,
+   "jp": "シェリー",
+   "en": "Cherie",
+   "nickname": "",
+   "gender": "female",
+   "position": "princess of Kalxath",
+   "personality_voice": "lively"
+  },
+  {
+   "game": 2,
+   "jp": "ヘイン",
+   "en": "Hein",
+   "nickname": "",
+   "gender": "male",
+   "position": "apprentice mage",
+   "personality_voice": "boyish"
+  },
+  {
+   "game": 2,
+   "jp": "スコット",
+   "en": "Scott",
+   "nickname": "",
+   "gender": "male",
+   "position": "knight of Salrath, adopted son of Loren",
+   "personality_voice": "polite"
+  },
+  {
+   "game": 2,
+   "jp": "キース",
+   "en": "Keith",
+   "nickname": "",
+   "gender": "male",
+   "position": "captain of the fliers of Kalxath",
+   "personality_voice": "formal, \"Princess\""
+  },
+  {
+   "game": 2,
+   "jp": "アーロン",
+   "en": "Aaron",
+   "nickname": "",
+   "gender": "male",
+   "position": "old swordsman, teacher of Cherie",
+   "personality_voice": "elderly"
+  },
+  {
+   "game": 2,
+   "jp": "レスター",
+   "en": "Lester",
+   "nickname": "",
+   "gender": "male",
+   "position": "pirate, raised by Jessica",
+   "personality_voice": "drawl; \"Lady Jessica\""
+  },
+  {
+   "game": 2,
+   "jp": "ロウガ",
+   "en": "Rohga",
+   "nickname": "",
+   "gender": "male",
+   "position": "mercenary, half-brother of Sonya",
+   "personality_voice": "rough"
+  },
+  {
+   "game": 2,
+   "jp": "ソニア",
+   "en": "Sonya",
+   "nickname": "",
+   "gender": "female",
+   "position": "half-demon, serves Bozel",
+   "personality_voice": "bitter; calls Rohga \"brother\""
+  },
+  {
+   "game": 2,
+   "jp": "レオン",
+   "en": "Leon",
+   "nickname": "",
+   "gender": "male",
+   "position": "captain of the Blue Dragon Knights",
+   "personality_voice": "knightly, formal"
+  },
+  {
+   "game": 2,
+   "jp": "バルガス",
+   "en": "Vargas",
+   "nickname": "",
+   "gender": "male",
+   "position": "general of the Flame Dragon Army",
+   "personality_voice": "gruff"
+  },
+  {
+   "game": 2,
+   "jp": "イメルダ",
+   "en": "Imelda",
+   "nickname": "",
+   "gender": "female",
+   "position": "general of the Ice Dragon Navy",
+   "personality_voice": "haughty"
+  },
+  {
+   "game": 2,
+   "jp": "エグベルト",
+   "en": "Egbert",
+   "nickname": "",
+   "gender": "male",
+   "position": "leader of the Black Dragon Mages",
+   "personality_voice": "formal, cool, no contractions"
+  },
+  {
+   "game": 2,
+   "jp": "エスト",
+   "en": "Est",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "parasite monster; keep the wording neutral",
+   "personality_voice": "ALL CAPS, plain"
+  },
+  {
+   "game": 2,
+   "jp": "オスト",
+   "en": "Ost",
+   "nickname": "",
+   "gender": "male",
+   "position": "parasite monster",
+   "personality_voice": "ALL CAPS, plain"
+  },
+  {
+   "game": 2,
+   "jp": "レアード",
+   "en": "Laird",
+   "nickname": "",
+   "gender": "male",
+   "position": "second-in-command of the Blue Dragon Knights",
+   "personality_voice": "loyal"
+  },
+  {
+   "game": 2,
+   "jp": "ジェシカ",
+   "en": "Jessica",
+   "nickname": "",
+   "gender": "female",
+   "position": "great sorcerer, reborn since I",
+   "personality_voice": "formal, few contractions"
+  },
+  {
+   "game": 2,
+   "jp": "ダークプリンセス",
+   "en": "Dark Princess",
+   "nickname": "",
+   "gender": "female",
+   "position": "Lana under the spell of Bozel",
+   "personality_voice": "cold"
+  },
+  {
+   "game": 2,
+   "jp": "ベルンハルト",
+   "en": "Bernhardt",
+   "nickname": "",
+   "gender": "male",
+   "position": "emperor of Rayguard",
+   "personality_voice": "regal, no contractions"
+  },
+  {
+   "game": 2,
+   "jp": "ボーゼル",
+   "en": "Bozel",
+   "nickname": "",
+   "gender": "male",
+   "position": "Prince of Darkness",
+   "personality_voice": "archaic menace"
+  },
+  {
+   "game": 2,
+   "jp": "謎の騎士",
+   "en": "Mysterious Knight",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "バルドー",
+   "en": "Baldo",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ゾルム",
+   "en": "Zorm",
+   "nickname": "",
+   "gender": "male",
+   "position": "officer of the Black Dragon Mages / Flame Dragon Army",
+   "personality_voice": "rough"
+  },
+  {
+   "game": 2,
+   "jp": "モーガン",
+   "en": "Morgan",
+   "nickname": "",
+   "gender": "male",
+   "position": "officer of the Black Dragon Mages",
+   "personality_voice": "shrieking"
+  },
+  {
+   "game": 2,
+   "jp": "ギナム",
+   "en": "Ginam",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "クレイマー",
+   "en": "Kramer",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "セイガル",
+   "en": "Seigal",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "フォルガー",
+   "en": "Folger",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "一般兵",
+   "en": "Soldier",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "指揮官",
+   "en": "Commander",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "司祭",
+   "en": "Priest",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "村人",
+   "en": "Villager",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "海賊",
+   "en": "Pirate",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "自警団",
+   "en": "Militia",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ローレン",
+   "en": "Loren",
+   "nickname": "",
+   "gender": "male",
+   "position": "lord of Salrath",
+   "personality_voice": "fatherly"
+  },
+  {
+   "game": 2,
+   "jp": "アドン",
+   "en": "Adon",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "サムソン",
+   "en": "Samson",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "バラン",
+   "en": "Baran",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "帝国軍指揮官",
+   "en": "Imperial Commander",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ウェアウルフ",
+   "en": "Werewolf",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ゲルギャザー",
+   "en": "Gelgather",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "スキュラ",
+   "en": "Scylla",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ストーンゴーレム",
+   "en": "Stone Golem",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "リッチ",
+   "en": "Lich",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "リビングアーマー",
+   "en": "Living Armor",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "バンパイアロード",
+   "en": "Vampire Lord",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ゴースト",
+   "en": "Ghost",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ケルベロス",
+   "en": "Cerberus",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "マスターディーノ",
+   "en": "Master Dino",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ワイバーン",
+   "en": "Wyvern",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "グレートドラゴン",
+   "en": "Great Dragon",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ミノタウロス",
+   "en": "Minotaur",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "クラーケン",
+   "en": "Kraken",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "サキュバス",
+   "en": "Succubus",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "デーモンロード",
+   "en": "Demon Lord",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "兄貴",
+   "en": "Aniki",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "魔女",
+   "en": "Witch",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "神官",
+   "en": "Cleric",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "帝国兵",
+   "en": "Imperial Soldier",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ファイアス",
+   "en": "Fias",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ロック",
+   "en": "Roc",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ネクロマンサー",
+   "en": "Necromancer",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "リデル",
+   "en": "Riddell",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "エヴァンゼ",
+   "en": "Evanze",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "フェニックス",
+   "en": "Phoenix",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "カオス",
+   "en": "Chaos",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ルシリス",
+   "en": "Lushiris",
+   "nickname": "",
+   "gender": "female",
+   "position": "goddess of light",
+   "personality_voice": "formal, no contractions"
+  },
+  {
+   "game": 2,
+   "jp": "レディン",
+   "en": "Ledin",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ジークハルト",
+   "en": "Sieghart",
+   "nickname": "Sieg",
+   "gender": "male",
+   "position": "king of Elthlead, \"Sieg\"",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "イェルムンガルド",
+   "en": "Jormungandr",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "カミラ",
+   "en": "Camilla",
+   "nickname": "",
+   "gender": "female",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "カニヲ",
+   "en": "Kanio",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "ウッキー",
+   "en": "Ukkie",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "アキターン",
+   "en": "Akitarn",
+   "nickname": "",
+   "gender": "unknown",
+   "position": "",
+   "personality_voice": ""
+  },
+  {
+   "game": 2,
+   "jp": "エリザ",
+   "en": "Eliza",
+   "nickname": "",
+   "gender": "female",
+   "position": "wife of Vargas",
+   "personality_voice": ""
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+020.5.000 Welcome to El Sallia. My name is <9:69>. On earth, they call me the Goddess of Light.
+020.5.001 This world is about to fall under the threat of darkness.
+020.5.002 And so I have waited, all this time, for someone with courage like yours to appear.
+020.5.004 Now then, <2>. Please answer my questions.
+020.5.005 Yo, welcome to the world of Masaya! The name's O-ba. At Masaya, they call me Loli-ba, y'know.
+020.5.006 Right now this world's, like, forever on the eve of the master disc.
+020.5.007 So I've been, like, waiting all this time for somebody brave like you to show up, y'know.
+020.5.008 To test whether you can truly save this world, I would like to ask you some questions.
+020.5.009 Now then, <2>. Please answer my questions.
+020.5.010 When the world stands on the brink of ruin, what will save us?
+020.5.011 The almighty gods
+020.5.012 A wealth of knowledge
+020.5.013 One's own strength
+020.5.014 What do you seek in the troops under your command?
+020.5.015 Ample numbers
+020.5.016 Perfect discipline
+020.5.017 High morale
+020.5.018 What strength should the ideal army have?
+020.5.019 My own strength matters more
+020.5.020 An ironclad defense
+020.5.021 The power to crush any foe
+020.5.022 How do you see those who belong to the darkness?
+020.5.023 Wicked enemies
+020.5.024 Objects of worship
+020.5.025 Beneath my notice
+020.5.026 What do you mean to live for in this world?
+020.5.027 To protect those I love
+020.5.028 To better myself
+020.5.029 To make my dreams come true
+020.5.030 At this moment, an allied scouting party is surrounded.||<8>But your own unit is in danger as well.||<8>What orders do you give your unit?
+020.5.031 Order a retreat
+020.5.032 Call for aid and hold out
+020.5.033 Go to the scouts' rescue
+020.5.034 What will you spend your whole life seeking?
+020.5.035 Knowledge
+020.5.036 Wealth
+020.5.037 Power
+020.5.038 If you gained immense power, what would you use it for?
+020.5.039 To protect the people
+020.5.040 To rule over everything
+020.5.041 To uphold justice
+020.5.042 What is love to you?
+020.5.043 Something shared
+020.5.044 Something received
+020.5.045 A source of infinite power
+020.5.046 What do you wish for in this world?
+020.5.047 Love, hope and courage
+020.5.048 Freedom to live as I please
+020.5.049 Unity and order
+020.5.050 What quality does the ruler of a nation need?
+020.5.051 Charisma
+020.5.052 Decisiveness
+020.5.053 The drive to act
+020.5.054 What does it take to become a hero?
+020.5.055 An indomitable spirit
+020.5.056 Leadership
+020.5.057 Courage
+020.5.058 What makes a man?!
+020.5.059 All-embracing love
+020.5.060 A burning soul
+020.5.061 A body like steel
+020.5.062 When battle begins, what ability do you demand of yourself?
+020.5.063 Deep tactical knowledge
+020.5.064 Cool judgment
+020.5.065 Immense power
+020.5.066 What would your ideal unit be like?
+020.5.067 A small, elite force
+020.5.068 A great host of the weak
+020.5.069 I need no one but myself
+020.5.070 Lastly, what do you fight for?
+020.5.071 To win fame
+020.5.072 To defend my homeland
+020.5.073 To protect those I love
+020.6.000 If you like, I can explain the tactics particular to this world.
+020.6.001 Would you like an explanation?
+020.6.002 Let me teach you the basics of battle.||Units fall into two broad types: <9:32>s and mercenaries.||<9:32>s are you, and those who will join you in time.||Mercenaries are soldiers you hire with money, for one stage only.||Before you sortie, have each <9:32> hire mercenaries and prepare for battle.
+020.6.003 Shall I explain command range as well?
+020.6.004 In battle, keep your mercenaries fighting near the <9:32> who hired them.||The area flashing blue around a <9:32> is called the command range.||Your own mercenaries who fight within this range receive bonuses to their attack and defense.
+020.6.005 Shall I explain how mercenaries recover HP?
+020.6.006 Mercenaries next to their <9:32> recover 3 HP at the start of the turn.||Other than that, only magic can restore a mercenary's HP.||Take note: as HP falls, so does the number of attacks.
+020.6.007 Shall I explain how <9:32>s recover HP?
+020.6.008 A <9:32> can recover 3 HP by using the Heal command.||This also restores 2 MP.
+020.6.009 Shall I explain how units match up?
+020.6.010 Every unit has an attribute.||Attributes make attacks stronger or weaker. The basics are as follows...||Infantry beat lancers, but are weak to cavalry. Lancers beat cavalry, but are weak to infantry.||Cavalry beat infantry, but are weak to lancers.||Sailors excel at fighting on water, and also move quickly through it.||Fliers can fly and move far, but are weak to archers...||Archers strike from a distance and beat fliers, but are easily wiped out when attacked directly.||Consider all this well when you position your <9:32>s and hire mercenaries.
+020.6.011 Shall I explain the special cases for gaining experience?
+020.6.012 When mercenaries defeat an enemy, the experience goes to the <9:32> who hired them.||Also, when a <9:32> is defeated, any mercenaries left in that unit are wiped out as well.||However, you gain no experience for mercenaries lost that way.||So when you can afford to, defeat all the enemy mercenaries before you take out the <9:32>.
+020.6.013 Shall I explain how to position <9:32>s?
+020.6.014 Before you sortie, you must place every <9:32> on the map.||Once you place a <9:32>, that name darkens.||Note that on some stages the positions are decided from the start.||In that case you cannot change where a <9:32> stands, but you can still hire mercenaries and equip items.
+020.6.015 You should now understand the basic tactics.||And on the first stage, be sure not to forget to hire mercenaries.
+020.6.016 Now then, I look forward to your deeds.

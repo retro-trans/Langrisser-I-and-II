@@ -1,0 +1,276 @@
+003.5.000 So this is the Forest of the Dead...||These woods run deep.
+003.5.001 My prince, this forest is dangerous. Let's get through it quickly.
+003.5.002 Agreed.||But something doesn't feel right.
+003.5.003 This is bad!||We're surrounded by monsters!
+003.5.004 What?!||Since when do they move as a group?!
+003.5.005 Here they come!||Be careful!
+003.5.006 Ordinary attacks barely hurt them!
+003.5.007 Don't spread out! Keep our forces together and fight as one!
+003.5.008 These things are weak to fire!||All forces, charge! Scatter them in one go!
+003.5.009 <2>!||We're here to help you!
+003.5.010 <9:2>!||What are you doing here?!
+003.5.011 The monsters are running away!
+003.5.012 Are we safe? But why were there monsters...?
+003.5.013 Prince <2>!||Are you unharmed?!
+003.5.014 Thank you. You saved us.
+003.5.015 My name is <9:8>.||By order of Lord <9:6>, I have come to serve under your command.
+003.5.016 It's good to have you with us.
+003.5.017 <2>.||The people of Salrath asked me to give you this Cross, in thanks for saving them from the bandits.
+003.5.018 Um... <2>... would you let me come and fight alongside you, too?
+003.5.019 No, it's too dangerous!
+003.5.020 Please!||I promise I won't slow you down...
+003.5.021 ...All right, <9:2>.||From now on, we fight together.
+003.5.023 Obtained a Devil Axe!
+003.5.024 Obtained Chain Mail!
+003.5.025 Why?!||These things aren't supposed to have minds!
+003.5.026 We were so close to Baldea... Is this where my strength runs out...?
+003.5.027 Nngh!
+003.5.028 I've taken too many wounds...||My prince, I must fall back for now.
+003.5.029 I'm not about to die in a creepy forest like this!
+003.5.030 I can't go on.||Take care of the rest!
+003.5.031 Roast those monsters alive!
+003.5.033 Aargh!||What a nuisance they are!
+003.5.034 I went and found their weakness, and it did us no good?
+003.5.035 <2>!||Leave the gels to us!
+003.5.036 Thank you, <9:2>.
+003.5.037 Eek, that's disgusting!||Stay away from me!
+003.5.038 Eek! It's all sticky!||Yuck!!
+003.5.039 <9:2>, don't push yourself!||We'll handle the rest!
+003.5.040 All right.
+003.5.041 Bshh!
+003.5.046 We've defeated all the monsters!||Let's march straight on to Baldea Castle!
+003.5.048 Good.||We'll go on to defeat <9:13> and take back Baldea Castle!||Still, that was a hard fight.||<9:8> and <9:2>, you truly saved us.
+003.5.049 We only did what was right.||By order of Lord <9:6>, I have come to serve under your command, Prince <2>.
+003.5.051 Prince <2>!||Are you unharmed?!
+003.5.052 By order of Lord <9:6>, I have come to serve under your command, Prince <2>.
+003.5.055 Obtained a Cross!
+004.5.011 Yes, Captain!
+004.5.000 The enemy is approaching!
+004.5.001 Good. All forces, form up, and be quick about it!
+004.5.003 Heh heh heh.||So these are the remnants of Baldea. I'll scatter them!
+004.5.004 Once we get past here, Baldea Castle is right before us.
+004.5.005 But the enemy is waiting for us, too.
+004.5.006 Even so, we can't turn back here.||Everyone, don't die!
+004.5.008 <9:17>, take the right flank.
+004.5.009 <9:18>, go around the left flank and surround them!
+004.5.012 Once you've spread out, command your own units. I'll move as the enemy does!
+004.5.013 Take down the enemy <9:32>! Then their troops will fall apart!
+004.5.015 I never thought they'd be this tough...
+004.5.016 These remnants of Baldea are giving us plenty of fun.||This is how a battle should be!
+004.5.017 Stay on your guard, everyone!
+004.5.018 You're going to let us through!
+004.5.019 To be beaten before we could even take back Baldea Castle...
+004.5.020 I will get Prince <2> to Baldea, even if it costs me my life!
+004.5.021 Let me show you what a veteran's sword can do.
+004.5.022 So the Dalsis Empire has a unit this strong, too.
+004.5.023 I have to be of some help to <2>, even a little.
+004.5.024 <2>, I'm sorry to be such a burden.
+004.5.025 Ah! Oh no!
+004.5.026 It wasn't supposed to go like this...
+004.5.027 Let's go!
+004.5.028 Kh!||I can't fight any more.
+004.5.029 Heh...||It's time I put an end to them.
+004.5.030 They're better disciplined than I expected. Don't let your guard down!
+004.5.031 I am the Black Knight, <9:7> of Kalxath!||You lot are no match for me!
+004.5.032 You there! Who are you?!
+004.5.033 I am <2>.||Prince of Baldea!
+004.5.034 I'll pay you back for this one day.||Farewell!
+004.5.035 Wait!
+004.5.036 My prince!||Look out!
+004.5.038 <9:9>!
+004.5.039 A poisoned arrow!||It's an ambush! They must still be close! Find them, quickly!
+004.5.040 <9:9>, are you all right?||Hold on!
+004.5.041 My prince, it seems this is as far as I go.
+004.5.042 D-don't say that!
+004.5.043 My prince...||Become a great king.
+004.5.044 <9:9>!||Wake up! <9:9>!
+004.5.045 <9:17>! Don't push yourself too hard!
+004.5.046 I know, Captain!
+004.5.047 W-waaagh!
+004.5.048 You've done all you can!||Get back, <9:17>! I'll settle the score for you!
+004.5.049 Y-yes, sir!
+004.5.050 Do you really think you can beat us?!
+004.5.051 Ah!
+004.5.052 <9:18>!||Don't push yourself, get back!
+004.5.053 I can still fight!
+004.5.054 That's an order.||Stay back for now!
+004.5.055 Lord <9:7>...
+004.5.056 I've no grudge against you, but this is fate.||Now die!
+004.5.057 A fine stroke of the sword...||Gufh!
+004.5.058 We cannot afford to lose!
+004.5.059 May the Dalsis Empire last forever!
+005.5.000 So this is Baldea Castle!
+005.5.001 <9:9>, I wish you could have seen it, too...
+005.5.003 Right!||Let's go! Follow me!
+005.5.004 The enemy is on the move!
+005.5.005 As if they could take this castle.||The fools. Turn the tables on them!
+005.5.006 As you command!
+005.5.007 Father, <9:9>...||Please watch over us as we fight.
+005.5.008 I'll have this castle back!
+005.5.009 To think that the castle I grew up in will be my grave. Fate is cruel...
+005.5.010 This is for the king and <9:9>!
+005.5.011 I won't let you people have your way any longer!
+005.5.012 Ugh!||T-to come all this way...
+005.5.013 Lady <9:1>, you can't go on.||Please fall back for now!
+005.5.014 We've come this far. I can't back down now!
+005.5.015 Damn it!||The enemy's no pushover!
+005.5.016 Fall back!||Leave the rest to me!
+005.5.017 So this is the castle where <2> lived...||We have to take it back, no matter what.
+005.5.018 Hyah!
+005.5.020 That's enough, <9:2>!||Get back!
+005.5.021 Guhah!
+005.5.022 This is the end for you!||As if the likes of you could beat <9:14>!||Ha ha ha!
+005.5.023 I never thought you'd do this well...||Impressive... Gufh! G-glory to the Dalsis Empire!
+005.5.024 Search the castle!||See if anyone is being held here!
+005.5.026 <9:3>! You're all right!
+005.5.027 I've lived on in shame...||Forgive me.
+005.5.028 No, there's nothing to forgive.
+005.5.029 <2>.
+005.5.030 <9:4>!||Thank goodness, you're safe.
+005.5.031 There's no time for that!||Emperor <9:13> has stolen Langrisser!||That sword held an ancient evil sealed away.||That is why it was hidden, even as people said it gave boundless power.
+005.5.032 This is terrible.||And if the sword has been stolen, then...
+005.5.033 It is only a matter of time before the evil revives.
+005.5.034 If we don't get Langrisser back fast and seal up that evil thing, we're in trouble.
+005.5.035 Does <9:13> know about this?
+005.5.036 He most likely does not.||The only ones who knew were our late king and I, his court mage.
+005.5.037 That's bad.||This evil power, whatever it is, might be after Langrisser as well.
+005.5.038 Then we have to do something before that happens...
+005.5.039 We must march on Dalsis at once.
+005.5.040 Father, watch over us.||We will protect the peace of the world.
+005.5.041 Terrible news!||Fort Anzel is under attack by the Dalsian army!
+005.5.042 What?! We leave for Fort Anzel immediately!
+005.5.043 You remnants of Baldea! Prepare yourselves!
+005.5.044 You won't lay a finger on Lord <9:14>!
+005.5.045 I won't forget this!||I'll make you pay for it, you'll see!
+005.5.046 You shall not pass, even if it costs me my life!
+005.5.047 I have no regrets about my life...
+005.5.048 Now die!
+005.5.049 Waaagh!
+005.5.050 Lord <9:14>!
+005.5.052 Charge!
+005.5.053 Lord <9:14>!
+005.5.054 We cannot afford to lose!
+006.5.053 Gufh!
+006.5.005 Who is defending Fort Anzel?
+006.5.006 It's Sir <9:5>'s unit.
+006.5.007 That's him, all right. He's holding out well.
+006.5.008 Good. Let's scatter the enemy!
+006.5.009 Even for Sir <9:5>, this must be close to his limit.
+006.5.010 Hurry!||We have to save <9:5>!
+006.5.011 <2>!||You won't have your way here!
+006.5.012 <9:7>! Stay out of my way!
+006.5.013 I think not. I'm going to pay you back for last time.||Here I come!
+006.5.014 It's the prince!||The prince has come to save us! Hang on just a little longer, everyone!
+006.5.015 Hold on, <9:5>!||I'll save you, I swear!
+006.5.016 Hold on, <9:5>!||We're coming to help you!
+006.5.017 Out of my way!
+006.5.018 I'm sorry, <9:5>. To think I'd fall before you...
+006.5.019 I won't let you have your way any longer!
+006.5.021 Lady <9:1>, please fall back!
+006.5.022 If you don't want to die yet, then be good and step aside!
+006.5.023 Damn! They got my arm!||I leave the rest to you!
+006.5.024 We have to hurry, or <9:5> will be in danger!
+006.5.025 Oh no!
+006.5.027 They knew my name when I was a pirate. Now you'll learn why!
+006.5.028 Tch! Losing to this lot? How pathetic.
+006.5.029 I will not forgive you!
+006.5.030 Aah!
+006.5.031 Don't flinch!||Not one step back! Hold out until the prince arrives!
+006.5.032 Sir <9:5>!||We can't hold any longer!
+006.5.033 Kh, then we have no choice.||Fall back and make it a war of endurance!
+006.5.034 Not yet!||I can't lose yet!
+006.5.035 Kh!||Is this the end?!
+006.5.036 <2>!||Fort Anzel has fallen...
+006.5.037 A-<9:5>...
+006.5.038 Enough! How long are you going to waste on one tiny fort?!||I'll show you how it's done!
+006.5.039 Damn! I will not lose!
+006.5.040 I-impossible!||Gufh!
+006.5.041 Tch! The attack has failed.||We're withdrawing!
+006.5.042 <9:5>!||Is <9:5> here?!
+006.5.043 I am here, my prince.
+006.5.044 Are you all right?||I'm sorry I was so late.
+006.5.045 This is nothing at all.
+006.5.046 According to our scouts, the enemy army has been seen falling back.
+006.5.048 They couldn't take this place, so the units behind mean to pull out!
+006.5.050 All right, we go straight after them!
+006.5.051 Lure them onto the water!||Don't fight on land! We'd be at a disadvantage!
+006.5.052 Now, prepare yourself!
+006.5.054 Get a good taste of my cavalry's charge!!
+006.5.055 Now die!
+006.5.056 C-curses...
+006.5.057 You think the likes of you can beat me?! You're too soft, too soft!
+006.5.058 Th-this can't be happening...
+006.5.059 Insolent pest!
+006.5.060 Gwaaagh!
+006.5.061 Gooo!
+006.5.063 Prepare yourself...
+006.5.064 Tch!||To lose to you lot again!
+006.5.065 You're not getting away!
+006.5.066 Damn it!
+006.5.067 You're not ready for this yet. Get back!
+006.5.068 Y-yes, sir.
+006.5.000 Argh! It still hasn't fallen?!||Press the attack! Crush them!
+006.5.002 So the enemy's serious, too...
+006.5.003 It's no good! There are too many of them!||We'll be wiped out at this rate!
+006.5.004 Don't talk like that! The prince will come to save us!||Keep fighting until then!
+007.5.000 <2>!||We've found the enemy.
+007.5.001 It'll be trouble if they escape into the deep forest beyond.||Let's hurry after them.
+007.5.002 Right.||Go for the enemy <9:32>! Surround and crush him!||Let's go, everyone!
+007.5.003 That <9:21>!||He couldn't even take one little fort like that!||Thanks to him, we're retreating without a single battle.
+007.5.004 Bad news!||Enemy pursuers are closing in!
+007.5.005 Oh no!||If they catch us here, we'll be wiped out.||Third and Fourth Units, be the rear guard and cover the main force's retreat!
+007.5.007 Main force, hurry and prepare to fall back.||We retreat as soon as we're ready!
+007.5.008 The enemy is rushing about!
+007.5.009 Damn!||They've noticed us!
+007.5.010 All forces, retreat!
+007.5.011 The enemy is fleeing to the forest in the northwest! After them! Don't let them get away!
+007.5.012 Cover our allies' retreat!
+007.5.013 We'll cover you!||Hurry, now's your chance!
+007.5.014 Much obliged!||Everyone, we're almost to the forest! Keep at it!
+007.5.015 Enemy reinforcements have appeared!
+007.5.016 <9:7>?!||Don't flinch! We're breaking through!
+007.5.017 Hurry, they're getting away!||Cut off their retreat with everything we've got!
+007.5.018 Not a chance!||I'll get away, whatever it takes!
+007.5.019 Just a bit more!||We're safe once we reach the far shore! All forces, keep up!
+007.5.020 Yeah!
+007.5.021 This is bad!||Don't let them cross to the far shore! We'll lose them!
+007.5.022 Wah ha ha ha haaa!||There's no point in chasing us now! Be good and give up!
+007.5.023 It seems they got away.||Good, we're withdrawing, too!
+007.5.024 <2>.||Looks like I win this time.||Farewell!
+007.5.025 Damn you, <9:7>!||We were so close...
+007.5.026 Oh no!||Did we let them escape...?
+007.5.027 Obtained a Masaya Sword!
+007.5.028 You're not getting away!
+007.5.029 It seems your luck ends here.
+007.5.030 <9:7>...!||We were so close...
+007.5.031 I chased them too far...||Everyone, I'm sorry...
+007.5.032 Now do you see how foolish it was to defy us?!||Wah ha ha ha ha!
+007.5.033 My prince!||Take care of the rest!
+007.5.034 Kh! You're good!
+007.5.035 You've got some cheek, pointing a sword at me!
+007.5.036 Damn! My weapon's had it!||I leave the rest to you!
+007.5.038 Eek!
+007.5.039 You're not getting away from me!
+007.5.040 Hmph!||You beat me, eh? Not bad at all!
+007.5.041 You cannot escape from me!
+007.5.042 I can fight no more.||I will fall back for a while!
+007.5.043 Don't let them get to the forest!||Hit them fast!
+007.5.044 I let my guard down...
+007.5.045 ...Gufh!
+007.5.047 W-why?!!||Gufh!
+007.5.048 Damn it!||I'm not getting beaten in a place like this!
+007.5.049 Gugyaaah!
+007.5.050 Nwooogh!
+007.5.051 You're a persistent lot!||I'll turn the tables on you!
+007.5.052 L-long... live... the Dalsis Empire!
+007.5.053 They've been wiped out...||<2>, remember this! You won't have your way forever!
+007.5.054 It's over, then...
+007.5.055 My prince, word has come from Baldea Castle. All is ready for the invasion of Dalsis.
+007.5.056 I see.||You'd better be ready, <9:13>!||I swear I'll defeat you!
+007.5.057 Don't let them have their way any longer!||Come on, <9:17>!
+007.5.059 Heh!||You're too slow!
+007.5.060 Tch!
+007.5.061 Kh!||They got my horse!
+007.5.062 I won't lose again!
+007.5.063 Ugh! My leg...
+007.5.064 Get back, <9:17>!

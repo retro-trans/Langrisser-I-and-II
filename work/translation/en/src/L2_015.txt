@@ -1,0 +1,108 @@
+015.5.011 Her role must be to break the seal and pour in the power of darkness.
+015.5.000 The Dark Rod and the priestess of the seal are both here. All is ready...||We shall now perform the ritual to unseal Alhazard! Ai Alhazard! Ai Alhazard!
+015.5.001 <9:15>, stop this!
+015.5.002 ...Oh? You have sniffed us out already?
+015.5.003 You must know how dangerous it is to release Alhazard!
+015.5.004 That depends on the one who uses it. Even the power of light, if put to evil use, is just the same...||Stand there and watch as a magnificent power is released.
+015.5.005 So this is the Temple of Darkness... What an eerie place.
+015.5.006 Look at the altar!
+015.5.007 Aah! It's <9:1> and <9:2>!
+015.5.008 Most likely the priestess of light and the priestess of darkness...
+015.5.009 A priestess of light sealed away the sword of darkness... That makes sense.
+015.5.010 Then what's the priestess of darkness for?
+015.5.012 If we stand around here, the ritual'll be over.
+015.5.013 You're right.||We'll defeat <9:15> before the seal on Alhazard is broken! Let's go, everyone!!
+015.5.014 I must concentrate on the ritual.||Do not let them near the altar until the ritual is over!
+015.5.015 Yes, my lord. Leave it to us...
+015.5.017 The ritual of release is over, and the seal on Alhazard is broken.||Now, all that remains is to deliver it to His Majesty.
+015.5.018 Stop this, <9:15>!||If the magic of the sword takes hold of <9:21>, it will create a new <9:22>.
+015.5.019 That would be so for an ordinary man. You still don't know His Majesty's strength.||A force of will that repels even darkness... His Majesty should be able to control even the power of Alhazard.
+015.5.020 This is a serious problem.||At this rate, Alhazard will pass to <9:21>.
+015.5.021 Everyone! Beat the enemy, quickly, and go after <9:15>!
+015.5.022 O demonic power that sleeps in the sword!
+015.5.023 ...Light shall lose its power, and the bonds that bind the darkness shall come undone.||Now the sword shall regain all the power that lies hidden within it!||Ia Hast, Khufark, Ubgram, Ai Al Hajiv!
+015.5.024 No! The seal!
+015.5.025 This is bad! The seal on Alhazard's coming undone!
+015.5.026 Kh, haah... ...Th-this is... the dark demon sword, Alhazard...
+015.5.027 <9:15>! What have you done?!
+015.5.028 Oh no! Get that sword!
+015.5.029 ...I must bring this Alhazard to His Majesty.||All of you, do not let them leave here alive!
+015.5.030 ...Understood.
+015.5.032 There is a place filled with dark red water.||Suddenly, a voice speaks directly into your mind...||"...Hold out thy hand... ...Thou shalt gain one thing, and lose one thing..."||Will you search the water?
+015.5.034 You searched, but found nothing...
+015.5.036 Obtained Odin's Shield!
+015.5.038 Kh, it's no good... With Alhazard about to be revived... No...
+015.5.039 S-sorry...
+015.5.040 Owww! How could you do that?!
+015.5.041 Is this as far as I go...? I'll fall back for now. If you'll excuse me!
+015.5.042 Everyone... sorry... Stop that <9:15> somehow, will ya...?
+015.5.043 It looks like I'm too old for fighting...||<2>, look after the princess, will you?
+015.5.044 Yeah, I will.
+015.5.045 I have to... get stronger...
+015.5.046 <9:15>!||Even with <9:22> defeated, it is far too dangerous to release the power of Alhazard.
+015.5.047 You must know how terrible the power of darkness is.
+015.5.048 You feared the return of the darkness, so why would you do such a thing?!
+015.5.049 Heh... Before a great undertaking, my own feelings are of no importance...||I am merely taking the best course to reach my goal.
+015.5.050 You have changed, <9:15>... How very sad...
+015.5.051 Ahh... <9:15>...
+015.5.052 Heh heh heh! Now I shall take my leave. Farewell, Descendants of Light.
+015.5.053 I-impossible! But it is already too late!
+015.5.054 Here I come!
+015.5.055 Die!
+015.5.057 You mean to challenge me? How amusing. I'll take you on.
+015.5.058 O-oh no!
+015.5.059 Now, here I come!
+015.5.060 Strong... Too strong...
+015.5.061 Here I come! Take my magic!
+015.5.062 Power... I want more power...
+015.5.063 Lord <9:15>... I'm very sorry...
+015.5.064 Hmph! So that's all you've got!
+015.5.065 Lord <9:15>...
+015.5.066 It's no good... I can't hold out any longer...
+015.5.067 We managed to save <9:1> and <9:2>, but...||To think we let them release Alhazard...
+015.5.068 Mm... mmm.
+015.5.069 You've come to, <9:1>!
+015.5.070 Ahh... <2>!
+015.5.071 I'm so glad you're safe...
+015.5.073 <9:2> looks like she's all right, too.
+015.5.074 It looks like <9:2> is all right, too.
+015.5.075 ...Wh-what was I...?
+015.5.076 It seems <9:15>'s spell has been broken.
+015.5.077 So <9:15>'s spell is broken...?
+015.5.078 Sister! <9:2>!
+015.5.079 <9:1>? Is it really you, <9:1>?
+015.5.080 <9:2>, I thought I'd never see you again...
+015.5.081 I didn't know <9:1> had a sister.
+015.5.082 Come to think of it, why am I here?
+015.5.113 <9:22> was controllin' ya.||And after <9:22> went down, <9:15> put a spell on ya.
+015.5.083 <9:22>... did...?||That's right. When I was still little, <9:22>, the Prince of Darkness, carried me off, and I was torn away from <9:1>...||Ah! What about Alhazard?!
+015.5.084 <9:15> took it... But we don't know where he is now.
+015.5.085 It's all right. If I search for the waves of Alhazard, I can find the place right away.
+015.5.087 It seems <9:21> is in Velzeria.||I can feel strong waves of darkness from there...
+015.5.088 They say that a god of chaos sleeps beneath Velzeria Castle.||It wouldn't be strange if Alhazard had been moved there.
+015.5.089 Then let's hurry to Velzeria!
+015.5.090 No. Breaking the seal on Langrisser comes first.||Only the holy sword of light, Langrisser, can defeat the dark demon sword, Alhazard.||And that sword's true power is still asleep.
+015.5.091 What? You mean it gets even stronger than this?
+015.5.092 It gets even stronger than this?
+015.5.093 Wow...
+015.5.094 But...||to break the seal, we need the Holy Rod, which is in the ruins of Elrad.
+015.5.095 Please let me help, too.||Even if I was being controlled, I hurt people who had done nothing wrong...||Please, let me do that much, at least.
+015.5.096 Don't let it bother ya. Nobody's gonna blame ya for it.
+015.5.097 I'm sorry.
+015.5.098 <9:2> has joined you!
+015.5.099 All right, let's get the Holy Rod first.
+015.5.100 Now then, I think I'll leave the rest to the youngsters.||It looks like I'm too old for fighting...
+015.5.101 Whaaat?! You're going home already? It's gonna be lonely without you.
+015.5.102 Teacher <9:7>. Leave the rest to us, and have a good, long rest.
+015.5.103 Do your best, everyone.
+015.5.104 <2>. Take good care of the princess, will you?
+015.5.105 <9:7> has left the group!
+015.5.106 I will. Take care of yourself, too, <9:7>.
+015.5.107 ...I'm sorry, but I think I'll go home now.||It looks like I can't win against my age. If I stay any longer, I'll only drag you all down.
+015.5.108 ...I see. That's a shame.
+015.5.109 Teacher, I'll do my part, so don't you worry.
+015.5.110 <2>, take good care of the princess, will you?!
+015.5.112 Thank you for everything. Take care of yourself, too, <9:7>.
+015.5.114 All forces! Kill every one of these Descendants of Light!
+015.5.116 Aah! He got away!
+015.5.117 We have to go after him, quickly...||But before that, saving <9:1> and <9:2> comes first!||We'll wipe out the enemy, and fast! Let's go!

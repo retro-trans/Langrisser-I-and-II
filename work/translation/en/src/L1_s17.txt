@@ -1,0 +1,149 @@
+017.5.000 So these ruins are Velzeria...
+017.5.001 Here at last? I grew tired of waiting.
+017.5.002 If you don't want to die, get out of our way!
+017.5.003 That I cannot do.||You see, I am a little different this time.||Allow me to show you the new power Lord <9:65> has granted me.
+017.5.006 What?!
+017.5.008 O eternal earth!||With the life I now grant you, become the arms and legs of <9:37>!||Godis, Zalas, Momochi!
+017.5.009 What?! The pillars! The pillars are turning into giants!
+017.5.011 Be careful!||Those are golems!
+017.5.014 Uhya hya hya hya...||You have kept me well entertained.
+017.5.015 Everyone, I'm sorry...
+017.5.016 Kh! What a monster!||Don't bother with the golems! Take down <9:37>!
+017.5.017 I won't let you get in our way!
+017.5.018 Oh no...
+017.5.019 Why, you!
+017.5.021 Nooo!
+017.5.022 <2>, I'm sorry.
+017.5.023 You're going to get out of our way!
+017.5.024 Tch!||That was careless of me.
+017.5.025 Do you intend to challenge me?
+017.5.029 I won't let you do as you please with this world!
+017.5.030 I let my guard down too far...
+017.5.031 Let's see if you can dodge my attack.
+017.5.032 <9:37>!||Because of the monsters you control, I lost someone who can never be replaced.||You will pay for that crime!
+017.5.033 W-wait!||Spare me, and I'll give you other beautiful women, as many as you like.
+017.5.034 Die, you fiend!
+017.5.039 GUEEEE!
+017.5.041 It is about time you finished them off.
+017.5.044 Heh heh heh...||Die!
+017.5.045 Wh-whaaat?!
+017.5.046 So this is the end...
+017.5.047 I shall take your life!
+017.5.048 Ugyaaaaagh!
+017.5.049 Now, my darling golems.||Trample them flat.
+017.5.050 Eeek!||What are the golems doing?! Hurry up and get rid of them!
+017.5.051 Go to hell!
+017.5.052 Eeeek!||Help me! I don't... want... to... die...
+017.5.056 <2>!||A huge enemy army is coming this way!
+017.5.058 What?!||The enemy is desperate, too. All right, we're going in, fast!
+017.5.059 <2>, I'll hold them here.
+017.5.060 <9:7>!||It's too dangerous, even for you!
+017.5.061 I'll be fine, <9:1>.
+017.5.062 Please.||Come back alive!
+017.5.063 Now go, quickly!||Listen, all of you: don't die!
+017.5.064 Don't you die, either, <9:7>.
+017.5.065 Farewell!
+018.5.000 This seems to be the underground temple.
+018.5.001 Hm?! We're surrounded!
+018.5.002 What fools...||You walked right into my trap.
+018.5.003 Why don't you just give up?!||You want to end up like <9:37>?!
+018.5.004 <9:37>?||Hmph! I can replace the likes of him as often as I please!||I need only cast my spell on any human who happens to be around.
+018.5.005 You're the lowest kind of human there is!
+018.5.006 Human desire gives rise to tremendous power, you see.||Come to think of it... I once had a man called <9:13>, of the Dalsis Empire, steal Langrisser for me.||He never even noticed he was being controlled. Isn't that amusing?
+018.5.007 Because of you... Do you know how many people have suffered because of you?!
+018.5.008 Say what you like!||Well then, farewell to you all!
+018.5.009 Hurry!||Don't let them cast their spells!
+018.5.010 You fools!||Dance in the palm of my hand until you die!
+018.5.012 You fools!||Now do you see how powerless you are?
+018.5.013 Damn it!||Is this the end...?
+018.5.015 Do I still need more practice with the sword?
+018.5.016 You bastard!
+018.5.017 It's no good!||They got my leg!
+018.5.018 Even I get angry sometimes!
+018.5.020 I won't go down that easy!
+018.5.021 Kh...||That was careless!
+018.5.022 I will not let you have your way any longer.
+018.5.025 It seems this is as far as I go...
+018.5.026 I won't let you do as you like with this world!
+018.5.028 You dare to challenge me?!
+018.5.029 W-why...?||Did I lose?!
+018.5.030 Argh! You impudent pests!
+018.5.031 No, impossible!||Waaah!
+018.5.032 Huh?!||You're going to fight me?
+018.5.033 Waaah!||Stop iiit!
+018.5.034 I shall grant you eternal sleep with my own hands!
+018.5.035 L-Lord <9:79>...
+018.5.036 Now you shall die.
+018.5.037 This can't be happening...
+018.5.038 Very well...||I shall kill you, just as you wish.
+018.5.039 Gyaaah!
+018.5.040 I'll slaughter you all right here!
+018.5.041 Ugh!||I've lost...
+018.5.042 I'll make you all my servants.||The world of darkness is such fun!
+018.5.043 It's too late, even if you defeat me. Lord <9:79> already has... the power of darkness...||Ugh! Gufh!
+018.5.044 My prince, we have not a moment to lose!
+018.5.046 <2>, there are stairs going down!
+018.5.048 All right, we'll split into two groups!||We won't let <9:79> have his way!
+019.5.000 This seems to be the deepest part.
+019.5.001 You have done well to come this far, for mere humans.
+019.5.002 <9:79>!||We'll defeat you and seal you away, so that you never revive again!
+019.5.003 Heh!||The power of darkness brought me back, and I have surpassed humanity!||Go ahead and try, if you can.||Fwa ha ha ha ha!
+019.5.004 This is the last battle! All forces, charge!
+019.5.005 I will seal the power of darkness away here!
+019.5.006 It's a wonder you got this far with so little strength.
+019.5.007 When we were only one step away... Curses...
+019.5.008 We're going to win this battle, no matter what!
+019.5.009 To be wounded at a time like this...||I'm falling back for now.
+019.5.011 Damn. Take care of the rest!
+019.5.013 Eeek!||<2>!
+019.5.014 Don't push yourself!||Get away from the front line!
+019.5.016 You're not getting away!
+019.5.017 Damn! Now, of all times!||I'm falling back for now!
+019.5.018 We cannot lose here!
+019.5.019 I can fight no more.||I will fall back for a while!
+019.5.020 Your ambition ends here, too!
+019.5.021 To be unable to move now... Everyone, I'm sorry!
+019.5.023 It's no use... I'll fall back for now.
+019.5.024 I won't let you go any further!
+019.5.025 I won't die!||I... G-gufh!
+019.5.026 Do you think you can defy the god of darkness and live?!
+019.5.027 God of darkness!||I offer you my body!
+019.5.028 Prepare yourself!
+019.5.029 You did well to beat me!||But you'll never leave here alive!||Fwa ha ha ha ha...
+019.5.030 Don't get cocky!
+019.5.031 Kh, how could I...||Gufh!
+019.5.032 You cannot possibly beat me!
+019.5.033 Even if you beat me, you are all fated to die anyway...||Gugyaaah!
+019.5.034 I have you! Die!
+019.5.035 God of darkness!||Grant these people a terrible death!
+019.5.036 I will make the power of darkness my own and become a god!
+019.5.037 Savor my true power to the full!
+019.5.038 Back to the darkness, <9:79>!
+019.5.039 Heh! You're too late.||All the power of darkness is being released, this very moment. Fwa ha ha ha...
+019.5.040 Wh-what?!||What's this shaking?
+019.5.041 Impossible!||I... I... Waaah!
+019.5.042 My name is <9:68>.||From this moment on, I shall fulfill the mission laid upon me.
+019.5.043 Is th-this the true form of the power of darkness?!
+019.5.045 I am a power created along with the world, to keep the world forever in <9:68>.
+019.5.046 What do you mean by that?
+019.5.047 I destroy matter, to preserve the evolution of the world, and <9:68>.
+019.5.048 We won't let you do that!
+019.5.050 Defiance of the laws of the world is not permitted.||All that hinders the preservation of <9:68> shall be destroyed.
+019.5.051 We won't let you!||I'll seal you away with Langrisser!
+019.5.052 Descendant of Light who bears Langrisser.||Come, try and see whether you can stop me.
+019.5.053 I shall destroy you!
+019.5.054 This is the end!||Disappear forever, <9:68>!
+019.5.055 I will not vanish. Not ever.
+019.5.056 What?!
+019.5.057 I am one expression of the thing called the world.||Since the distant past, I have presided over its side of chaos.
+019.5.058 Then what we've been fighting is... the world?!
+019.5.059 But we cannot accept chaos. Only law leads the world to peace.
+019.5.060 Law, the other power that makes up the world, leads toward stability.||But all that lies at its end is stagnation.||From that which does not move, nothing is ever born.
+019.5.061 Are you saying that creation needs chaos?
+019.5.062 I am.||But humans, in their folly, use the power of chaos for their own selfish desires.
+019.5.063 We're not like that!
+019.5.064 So be it.||Humans hold both powers within them, law and chaos.||It is well enough to believe in law, which appears as light.
+019.5.065 Are you... a god?
+019.5.066 Girl, the answer to that lies in people's hearts.||If they take law or chaos to be a god and seek after it, the balance will crumble,||and the powers of the world will appear in this world once more as gods.||But for now, the scales tip to neither side.||I shall go to sleep once again.||Farewell, Descendants of Light...
+002.5.048 Gehuh!
+014.5.043 GIEEEE!

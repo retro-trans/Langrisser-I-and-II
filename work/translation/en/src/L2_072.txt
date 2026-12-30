@@ -1,0 +1,144 @@
+072.5.001 What in the world could there be in a place like this...?
+072.5.002 Still, there's no harm in looking around. The enemy could be hiding here.
+072.5.003 As long as it's fun, it's fine by me...
+072.5.004 Ah! There's someone over there!
+072.5.005 Looks like somebody's come!
+072.5.006 Who in the world could it be?
+072.5.007 They must be people with nothing to do. Coming to a cave like this, so far off the main plot.
+072.5.008 They must be what people commonly call "maniacs."
+072.5.009 They're saying whatever they like about us...
+072.5.010 ...To call me, of all people, a maniac...!
+072.5.011 What's a maniac? Something to eat?
+072.5.012 Don't ask me!
+072.5.013 I think they're fighting with each other...
+072.5.014 That old lady looks hysterical, after all.
+072.5.015 Old... old... (Snap!)||You brats! You're all getting a spanking!
+072.5.016 Hold it!
+072.5.017 You won't lay a finger on our young ladies!
+072.5.018 If you simply must...
+072.5.019 Then we, the Golden Netherworld Juniors...
+072.5.020 will take you on!
+072.5.021 Heh...! Come at me!
+072.5.022 Ahh... More maniacs, and these ones make no sense, either...
+072.5.023 I told you, don't call people maniacs!
+072.5.024 We just have to fight them, right? That's easy, isn't it?
+072.5.025 As if I could run from an enemy's challenge...
+072.5.026 Honestly, what hot-blooded men!
+072.5.027 If you've got questions, ask my fist! I'm up first!
+072.5.029 Listen, boys, don't you go and die on me!
+072.5.030 And if, by some wild chance, something goes wrong...
+072.5.031 let's meet again at the River Styx!
+072.5.032 They're getting all worked up...
+072.5.033 I wonder if it's all right to leave it to them...
+072.5.034 Hmmm...
+072.5.035 All of a sudden, warp!
+072.5.036 What? It moved all of a sudden!
+072.5.037 And again, and again, warp!
+072.5.038 ...It's back again. What does it mean?
+072.5.039 And again, and again, and again, warp...||Just kidding! It's not going to move any more!
+072.5.040 Here they come! Don't let your guard down, everyone!
+072.5.041 I know!
+072.5.042 To think you'd make it this far! Kaiser Knuckle, lend me your strength!||Give me the strength to protect everyone!
+072.5.043 ...There he goes again with the weird words.
+072.5.044 ...Kaiser... Knuckle??
+072.5.045 You won't lay... a finger on our young lady!
+072.5.046 Huh? If we attack with bows or magic, we can beat her without touching her, you know.
+072.5.047 Sh... shut up!
+072.5.048 Well... I don't... really mind...
+072.5.049 I'm going to get this stage over with!
+072.5.050 Uhh, how pathetic! To people like these... ...
+072.5.051 Just between us, they really wanted to do the Twelve Temples here.||It's a secret! ...Well then, I guess I'll get going!
+072.5.052 You wanted to do the Twelve Temples, too, didn't you?
+072.5.053 ? <9:4>... Who are you talking to?
+072.5.054 Huh?||...It's nothing! Now, back to the battle, back to the battle!
+072.5.055 What's the sword we're looking for?
+072.5.056 Correct!
+072.5.057 I told you! What have you been playing at, all by yourself!?
+072.5.058 Now, back to work, back to work!
+072.5.059 <9:4>, the budding sorcerer. Born in a certain village in Salrath.||...Farewell, <9:4>! Magic star! ...Just kidding!
+072.5.060 Shut up and lie down!
+072.5.061 ...Don't say it yourself...
+072.5.062 Kh, in a place like this...
+072.5.063 I'll do the narration for you!||<9:10>, the lone mercenary. He travels on, in search of his sister.||Farewell, <9:10>. Strongest of warriors!
+072.5.064 <9:10>, don't push yourself! If you die in a hidden stage like this, who's going to look for your sister?!
+072.5.065 Sorry. I'm going to take a rest!
+072.5.066 How could this be...? To lose to such senseless people...
+072.5.067 <9:12>, the young general of the imperial army. Hard on himself and kind to others, he is admired by many.||Farewell, <9:12>! Blue prince...!
+072.5.068 How trite...
+072.5.069 They got... me...?
+072.5.070 I knew it. You can't underestimate maniac power... Mm-hmm...
+072.5.071 I told you, don't call people maniacs! That's it, I can't go along with this any more!
+072.5.072 Please fall back! We can't lose your strength in a place like this!
+072.5.073 ...You're kind... boy... ...
+072.5.074 How could this be...? In a hidden stage like this, everyone's been wiped out but me!||Is this all that I'm good for as a commander? Or is this the balance that the creators wanted?
+072.5.075 Hee hee hee... I dunnooo!
+072.5.076 I can't lose... For everyone's sake, and for my sister's, I can't lose!||He who rules the left, rules the world! Arrow Therios!
+072.5.077 You can't win! You'd better give up!
+072.5.078 As if I could give up! I can't lose! Roar, my super blow!||Winning the Rain-Arrow!
+072.5.079 Sis... I'm going to rest for a bit... Is that all right...?||Farewell, Ryu... Someday... Someday, again...
+072.5.080 This is just the time to put my power to use! Uryaah!
+072.5.081 Uwah! They got me!
+072.5.082 Are you all right, <9:50>?
+072.5.083 No... Now that it's come to this, I'll have to use my last resort!
+072.5.084 I leave the rest to you!
+072.5.085 I wonder if I can do it, too...? Take this!
+072.5.086 I knew it was no good. Now that it's come to this, it's time for my last resort!
+072.5.087 Then I leave it to you!
+072.5.088 Uhh... They're picking on me...!
+072.5.089 <2>... ...That hurts.
+072.5.090 <9:4>... ...That hurts.
+072.5.091 <9:10>... ...That hurts.
+072.5.092 <9:12>... ...That hurts.
+072.5.093 <9:14>... ...That hurts.
+072.5.094 Waaah! They're going to beat me!||All right! If it's come to this, <9:50>, Sorcerer, it's time for you-know-what!
+072.5.095 Size isn't what wins a fight!||Take this! Typhoon Bolt!
+072.5.096 What's the matter, shorty?!
+072.5.097 Don't underestimate me! I've seen through your move!
+072.5.098 Don't you underestimate me, either! I've got more than one move!||Spiral Hurricane!
+072.5.099 Take this! Typhoon Bolt!
+072.5.100 You think you can beat me? Me, the brawling champion?!
+072.5.101 Everyone, don't you forget my name... My name... is Stone...||Farewell, Stone... Brawling champion!
+072.5.102 You're pretty good!
+072.5.103 Heh... You must not value your life, to challenge me...||Die to this melody! Mach Upper!
+072.5.104 I do not want to hurt a woman as beautiful as you...
+072.5.105 Oh, you say the nicest things. But you know, here's my answer!
+072.5.106 ...Then I have no choice. I will show you my finest move!||Let us settle this beautifully, in an instant! Mach Lavender!
+072.5.107 Goodbye... everyone... I leave the rest... to you...||Farewell, young warrior... River...
+072.5.108 Even if my right arm won't move, I'll beat the likes of you with ease!||This is my ace in the hole! Ultra Rolling Thunder!
+072.5.109 Will you be good, and clear the way?
+072.5.110 I can't. I made a promise to a friend. Learn what I can really do!||Secret art! Full Moon Rip!
+072.5.111 Give it up... Did you think your attacks could hit me?||This is the Godlike Defense!
+072.5.112 Listen... all of you... Don't you lose...||Farewell, Tiger... King of the jungle...
+072.5.113 Did you see that?! This is the Godlike Defense!
+072.5.114 I'm counting on you, Sword!
+072.5.115 Heh... I never thought that even I would end up fighting...||I'll show you the proof that I'm a genius! Cosmic Magnum!
+072.5.116 Heh... You look like you've got some backbone.
+072.5.117 Hrm? What's this wall of fighting spirit!?
+072.5.118 Heh. This is the Supreme Zone...||Your attacks won't reach inside this Supreme Zone...
+072.5.119 So what?!||Hrnngh!!!!
+072.5.120 What?! You can make a Supreme Zone, too!?
+072.5.121 You idiot! It's guts! Guts! Now we're even!
+072.5.122 Heh. Whatever becomes of me, I'll protect the one I love to the end.||Farewell, Sword... Superstar!
+072.5.123 Thank you for your support, short as it was...||The Golden Netherworld Juniors have hereby achieved total defeat in their conquest of the world!!
+072.5.124 It seems to be hollow under the floor. Will you look into it?
+072.5.125 Obtained the Assault Suit!
+072.5.126 Darkness!
+072.5.127 Depravity!
+072.5.128 Despair!
+072.5.129 Radical Princess, dark... up!
+072.5.130 Nailed it!
+072.5.131 What? She transformed?
+072.5.132 What's going on?
+072.5.133 Whew! She's so cool!
+072.5.134 Tch! That little girl!
+072.5.135 ...I can't keep up with this...
+072.5.136 Now! The real match starts here!
+072.5.137 Don't underestimate me, now that I've transformed!
+072.5.138 Mgyuu... I guess it was no use after all. Goodbye, everyone!
+072.5.139 All right, we beat the witch!
+072.5.140 What in the world was the point of that?
+072.5.141 Ah, that was fun!
+072.5.142 Well, I'm completely worn out...!
+072.5.143 We've wasted time we didn't need to. Let's hurry on ahead.
+072.5.144 All right, let's go!
+072.5.145 I'm done for! Run!

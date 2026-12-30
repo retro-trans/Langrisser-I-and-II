@@ -1,0 +1,175 @@
+000.5.000 Eeek!
+000.5.001 Hey, woman! If you don't want to die, answer my question!||A girl called <9:1>. Is that the house she lives in?
+000.5.002 Y-yes...
+000.5.003 !?
+000.5.004 Lord <9:12>! We've found the girl we're after!
+000.5.005 Good. Well done.
+000.5.006 Let us hurry. If we linger, the local lord may come with his troops.
+000.5.007 Right.
+000.5.008 Hurry, <9:24>. It will be trouble if the lord shows up.
+000.5.009 Yes, sir!
+000.5.010 B-big trouble, <2>!
+000.5.011 What's wrong, <9:4>?
+000.5.012 Soldiers from the Rayguard Empire are attacking the edge of the village!
+000.5.013 The edge of the village?!||Isn't that where your childhood friend lives?
+000.5.014 That's right!||So we've gotta hurry, or she'll be in danger! Please, lend me a hand!
+000.5.015 All right. Let's go, now!
+000.5.016 This is bad, <2>. The Imperials are trying to carry <9:1> off!
+000.5.017 But why?||No, we'll think about it later. We have to hurry!
+000.5.018 <9:65>!||They really are tough! Let's keep our troops healed as we fight, until the lord gets here!
+000.5.019 Kh, yeah.||Not even pikemen can put a dent in 'em...||They say they're the mightiest knights on the continent. Looks like that rumor's no lie.
+000.5.020 Eva...
+000.5.021 <9:65>...
+000.5.022 We're coming to save you!
+000.5.023 Please, run away!
+000.5.024 <9:1>! I'm coming to save you!
+000.5.025 <9:4>! It's dangerous, run away!
+000.5.026 Good, the operation is over. We return to headquarters.
+000.5.027 <2>... Was that your name, boy?!||All that big talk, and you couldn't do a thing. Ha ha ha...
+000.5.028 Kh, this wasn't supposed to happen...
+000.5.029 This is bad, <2>! They're gonna get away with <9:1>!
+000.5.030 All right, let's all go for that <9:32> they call <9:24>.
+000.5.031 At this rate, they'll carry <9:1> off.||All right, let's all go for that <9:32> they call <9:24>.
+000.5.032 There is a small clearing in the forest, where cute little elves are dancing merrily.||One of the elves holds out a nut to you.
+000.5.033 Will you eat the nut?
+000.5.034 Your magic resistance went up!
+000.5.035 You open a drawer in the dresser and find a red potion.
+000.5.036 Will you drink it?
+000.5.037 You feel power welling up inside you!||AT went up by 1 point!
+000.5.038 Kh... Is this the end...?
+000.5.039 That's far enough!
+000.5.040 Oh, please! Don't worry about me, just run!||For people who have nothing to do with this to get hurt because of me... I can't...
+000.5.041 Hold on! We'll save you, I promise.
+000.5.042 Don't think you can go on doing whatever you like!
+000.5.043 I'm done for... <2>, take care of the rest!
+000.5.044 You imperial soldiers! Get out of this village!
+000.5.045 Heeelp!
+000.5.046 Lord <9:12>! What of the villagers? They've seen what we're doing.
+000.5.047 No needless killing. Our mission is not murder.
+000.5.048 You, secure <9:24>'s line of retreat!
+000.5.049 Yes, sir!
+000.5.050 To all units! There will be no needless killing!
+000.5.051 Have no fear. Our mission is not murder.
+000.5.052 ...Y-yes...
+000.5.053 Hey! Move it! You're in my way!
+000.5.054 Eeek! Heeelp!
+000.5.055 Stop, <9:24>! Don't do as you please!
+000.5.056 <9:66>, let's go!
+000.5.057 Yes, we'll have to manage this ourselves.
+000.5.058 I'll protect this village!
+000.5.059 Don't mess with me!
+000.5.060 <9:66>... I'm sorry...
+000.5.061 No!||<9:65>, don't die! We... we promised, didn't we?!||That we'd be together... forever and ever...
+000.5.063 Eeek!
+000.5.064 <9:66>! Hang on!
+000.5.065 ...I'm sorry. Our promise... It looks like I can't keep it...
+000.5.066 What're you talking about?! You'll be fine, it's not a deep wound.
+000.5.067 <9:65>...||I love you... Rid... dell...
+000.5.068 Evaaaaa!
+000.5.069 I'll never forgive you...||You're the one I'm gonna kill with my own two hands!
+000.5.070 Right, we move to support <9:24>!
+000.5.072 <9:18>, follow me! We'll sweep the enemy away!!
+000.5.074 I-impossible!! That I, captain of the Blue Dragon Knights, should lose...
+000.5.075 Why?! Why would the Blue Dragon Knights be after just one woman?!
+000.5.076 The details of our operation are strictly confidential.
+000.5.077 I've heard the Blue Dragon Knights aren't just strong, but value chivalry above all else.||So why are you doing this?!
+000.5.165 Don't you speak as you please when you know nothing!||We aren't doing this because we want to!||It's only because His Majesty <9:21> commands it that we carry out an operation like this!!
+000.5.078 Follow Lord <9:12>! Let's go!
+000.5.079 Be careful, <9:18>. The enemy is made up of pikemen.
+000.5.080 We'll attack in waves to open a breach, then go for the <9:32>.
+000.5.082 Lord <9:12>!
+000.5.083 Don't push yourself! I'll do the rest!!
+000.5.084 You may have pikemen, but we Blue Dragon Knights will not flinch!
+000.5.085 Interesting! Let's see you try!
+000.5.086 So you're <9:1>.||If you don't wanna get hurt, you'll come along with us to the Empire.
+000.5.087 Wh-what do you want with me...?
+000.5.088 Forgive our sudden visit.||I am <9:12>, leader of the Blue Dragon Knights of the Rayguard Empire.||For reasons of our own, we have come to fetch you.
+000.5.089 To fetch me...?
+000.5.090 His Majesty <9:21> awaits you. Will you not come with us to the imperial capital?
+000.5.091 If I go with you, will you promise not to hurt the villagers?
+000.5.092 Of course. I meant it so from the first.||Carrying off a woman is dishonor enough. I will not add to it the shame of killing unresisting villagers.||However... anyone who turns a sword on us will be cut down, whoever they are.
+000.5.093 I understand... Then I'll go with you.
+000.5.094 ...Forgive me. You have my thanks.
+000.5.095 Let's go, girl! Hurry up and come along!
+000.5.096 Hmph, what a bore. An operation where I can't use my sword is no fun at all!||Well, while I'm here, why don't I give those girls over there a good scare?!
+000.5.097 Stop! You promised!
+000.5.098 Shut up!||Now that I've got you, promises like that ain't none of my business!
+000.5.099 Good. Escort her to headquarters. But do it courteously.
+000.5.100 Yes, sir... I'll be careful from now on.
+000.5.101 Wait! I won't let you do as you please in this village!
+000.5.102 Lord <9:12>. The village militia is here!
+000.5.103 That was fast... But we needn't worry about a mere militia.||We carry on with the operation!
+000.5.104 What?!! I'll make you sorry you came with so few horsemen!
+000.5.105 Heh, how foolish...
+000.5.106 Come on, be good and follow me!
+000.5.107 Ow! I'll come along, so don't pull so hard!
+000.5.108 Tch! Pretty cheeky for a prisoner, girl!
+000.5.109 What fools, getting in the way of the great <9:24>!||I was just itching for some more action. Let's have a good long play, you and me!!
+000.5.110 No way... Lord <9:12>!
+000.5.111 What?! They got <9:24>...?
+000.5.112 <9:18>!
+000.5.114 Let's go! We must take that girl to the imperial capital, whatever it takes!
+000.5.116 What?! We've failed?
+000.5.117 In my own domain, such lawless... Hm?!
+000.5.118 Amazing... It looks like those people beat the Blue Dragon Knights all by themselves!
+000.5.119 Yes, so it does. It seems we've come a little too late.
+000.5.120 I will not tolerate such lawless conduct in my domain.
+000.5.121 Let's drive out the Empire's knights!
+000.5.122 It's the lord's army!
+000.5.123 Enemy reinforcements!
+000.5.124 The odds are against us... We have no choice. Fall back!
+000.5.126 Enemy reinforcements?! The odds are against us. Retreat!
+000.5.127 Lady <9:1>... I will come for you again.
+000.5.128 It looks like it's over.
+000.5.129 Thank you for saving me.||I'm <9:1>, a priestess of the Temple of Light. Would you tell me your name?
+000.5.130 I'm <2>. I'm just a traveler with nowhere to go...
+000.5.131 <2>. Thank you so very much, sir.||I really don't know how I can ever thank you...
+000.5.132 No, please. More importantly, are you hurt?
+000.5.133 I'm fine. But what about you, sir...?
+000.5.134 I'm fine.||But being called "sir" is embarrassing. Just call me <2>.
+000.5.135 Then please call me <9:1>, too.
+000.5.136 That's <2> for you! You're so strong! That was cool!
+000.5.137 Thank you for saving me, too, <9:4>.
+000.5.138 By the way, is anyone hurt?||If you stay here, there's no telling when those people might come back.||For now, let us take shelter at my manor in Salrath.
+000.5.139 You're right. Let's head there at once.
+000.5.140 Hold on a minute!||Sorry... We weren't much help to you...
+000.5.141 That's not true.||We could only fight because you drew the cavalry away.
+000.5.142 It's good of you to say so.||I know, take this with you. It's not much of a thank-you, but still.
+000.5.143 Obtained 100P!
+000.5.144 Thanks. That's kind of you.
+000.5.145 Don't mention it.||The world's a rough place these days. It's best to have a bit of money on you...
+000.5.146 You're right...
+000.5.147 C'mon, let's get going.||It's getting dark, and I'm hungry.
+000.5.148 Oh, <9:4>, really...
+000.5.149 Let's be on our way.
+000.5.150 Then I'll show you to the manor.
+000.5.151 I'll secure Sir <9:24>'s line of retreat!
+000.5.152 ... This is your first battle, isn't it?||I'm sorry that it had to be one like this, where we carry off a girl.
+000.5.153 Please don't let it trouble you. It's an honor just to fight at your side, Lord <9:12>.
+000.5.154 Forgive me. But don't push yourself.
+000.5.155 Damn it! I'll take these ones down, at least, all by myself...
+000.5.156 Calm down. If you lose your cool, you won't survive on the battlefield.
+000.5.157 Don't push yourself. Bring your wounded men back to your side.||That way, their strength should recover little by little. Above all, take good care of your soldiers.
+000.5.158 Understood!
+000.5.159 Here I come!!
+000.5.160 I won't lose!
+000.5.161 L-Lord <9:12>, I'm sorry...
+000.5.162 Tch! To think I let him die...
+000.5.163 Heh... You're not bad.||But how long can you keep it up?!
+000.5.164 Kh! Damn you, you slippery little pest!
+000.5.166 What do you want?! If you don't wanna die, get outta my way!
+000.5.167 It's all right, <9:18>.||Whatever we may say, what we're doing is shameful.||But this operation must succeed, no matter what.||I'm sorry, but you will have to die here.
+000.5.169 How awful! Why would you do such a thing...?
+000.5.170 Shut up, girl! D'you have to get hurt, too, before you understand?!
+000.5.171 That's enough!! You fool!||I told you there would be no needless killing!||I will never allow you to do such a thing again! I have no need in my unit for anyone who breaks discipline!!
+000.5.172 ...Yes, sir! I-I'm very sorry.
+000.5.173 How... How awful...
+000.5.174 I've had enough! Don't hurt the villagers any more!
+000.5.175 I told you! Anyone who defies us will be cut down...
+000.5.176 No...||Everyone in the militia!||I'm begging you! Please don't defy the people of the Empire.||...If I just go to the imperial capital, this will all be over...
+000.5.177 ...I'll never forgive 'em...
+000.5.178 ...Foolish...
+000.5.179 I... will fight...
+000.5.180 I can't forgive the people who took the one I love from me!
+000.5.182 We show no mercy to those who get in our way... That's all there is to it!
+000.5.183 No...

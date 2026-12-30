@@ -1,0 +1,127 @@
+019.5.040 ...||Sad to say, that is the way of the battlefield. There are times when even parents, children, brothers and sisters must cross swords.
+019.5.000 Y-Your Majesty!
+019.5.001 Th-the Blue Dragon Knights have been wiped out...||The Imperial Guard, who were defending the castle gate, have also... been wiped out, and the gate has been breached.
+019.5.002 I see... You have done well.
+019.5.003 Yes, Your Majesty...||Ugh!
+019.5.004 To think that <9:12> of all men was beaten...||Prepare to meet them, quickly! The enemy is almost upon us!
+019.5.005 You have done well to come this far. That is Langrisser for you.
+019.5.006 You're wrong about that!
+019.5.007 It's because we all believed in each other as we fought that we could come this far.||That's why Langrisser lent us its strength, too...
+019.5.008 That's right! That's what the power of light is!
+019.5.009 How can a man like you not see that?!||<9:21>!
+019.5.010 Don't make me laugh! I have won everything by power.||With mighty power, people are drawn to it and gather. Gold, too, will gather.||There is nothing you can't have. Yes... Not even the world!||I am great enough for it! And so is Alhazard!
+019.5.011 How foolish...||You are wrong, <9:21>!
+019.5.012 Fwa ha ha ha... Howl all you like, you beaten dog!||Once I take Langrisser from you, there will be nothing left to threaten me.||Come forth! My servants of darkness!
+019.5.013 We can't lose, no matter what! On this sword of light!
+019.5.014 Unification by power is the one sure way to build peace!||If your power is weak, neither people nor gold will gather, and you will be betrayed...||This world needs a single king, one with mighty power!
+019.5.015 W-wait! You will not lay a finger on His Majesty!
+019.5.017 Do not push yourself, <9:12>. Don't throw your life away for nothing.
+019.5.018 No! I am the leader of the Blue Dragon Knights of the Rayguard imperial army!||Please let me carry out that duty to the very end!
+019.5.019 ...I thank you for your loyalty.
+019.5.021 <9:21>! This is the end! Your ambition dies here, too!
+019.5.022 Interesting. Try it!
+019.5.023 To be beaten, after making it this far...
+019.5.024 Kh...
+019.5.025 <9:12>!||Do you still mean to fight?! Can't you see there's no point in fighting any more?!
+019.5.026 I told you! I will fight to the end!
+019.5.027 I'll take you down!
+019.5.028 Sorry, everyone. I'm done for...
+019.5.029 There's nowhere left to run! Prepare yourself, <9:21>!
+019.5.030 Ugh, this is the worst! Why do I have to get beaten at a time like this?!
+019.5.031 That's far enough! The Empire's history ends here.
+019.5.032 I wonder about that. Do not think that the likes of you can defeat me.
+019.5.033 Kh... Did I let my guard down...?
+019.5.034 I ain't got a grudge against ya or anythin', but you're gonna die here!
+019.5.035 Sorry! They caught me off guard...
+019.5.036 Alhazard is a thing that must not be awakened...||I will seal it away once again!
+019.5.037 Then you will have to defeat me!
+019.5.038 I'm sorry. I'm falling back for now...
+019.5.039 <9:12>...||If you mean to fight no matter what, then I have to defeat you...
+019.5.041 Now, hand over Alhazard!
+019.5.042 Don't make me laugh! What can a woman's slender arms do?!
+019.5.043 Eek! I can't let them beat me here...
+019.5.044 It is time we put an end to the war between light and darkness...
+019.5.045 I am sorry. I am falling back.
+019.5.046 Here I come! I'll put an end to this war!
+019.5.047 Whoa! Was it no good...?
+019.5.048 Here I come, <2>!
+019.5.049 Stop it, <9:12>! There's no point in serving the Empire any longer!
+019.5.050 If you're a man, you can't lightly change the path you've set for yourself!||And I am not serving the Empire. I've simply staked everything on His Majesty!
+019.5.051 Please, no more! You can't go on like this!
+019.5.052 I know that I can't! But I cannot just stand and watch in silence.||Until this body stops moving... I swore I'd fight for His Majesty to the very, very end. And I always keep a knight's oath!
+019.5.053 Gufh!
+019.5.054 <9:12>! There's no point in fighting any more!
+019.5.055 Do you mean to show me mercy?! I can still fight!
+019.5.056 Give it up. You can't have any strength left to fight with.
+019.5.057 Well done, <9:12>. I have seen for myself how you fought.||That is enough. Fall back.
+019.5.058 ... Yes, Your Majesty!
+019.5.059 Do not get carried away because you defeated <9:12>.||Unless you defeat me, the Empire will not fall. Nor will you have Alhazard...||If you would defeat me, come at me as if your lives depend on it.||But we will be the ones to win in the end...
+019.5.060 No... We're going to win this battle! We have to win!
+019.5.061 <9:15>! Your way of thinking is mistaken!
+019.5.062 There is but one truth. But the paths that lead to it are countless...||Is that not so?
+019.5.063 Heh heh heh... You must not value your lives...
+019.5.064 Do not think ill of me, Lady <9:19>.||It is your own fault for having come this far...||Now we have no choice but to fight. Prepare yourself!
+019.5.065 Y-Your Majesty... Forgive me...
+019.5.066 <9:15>. That is enough. Fall back.
+019.5.067 But, Your Majesty. The battle is clearly going against our army...||I can still use the spell of teleportation just once more. Please, you must withdraw.
+019.5.068 <9:15>. I never withdraw, whatever happens!||I have gained infinite power! There is no way that I can lose!||If I should die here, it only means that my own ability went no further than that!||<9:15>, you are the one to withdraw! You cannot fight with that wound.
+019.5.069 Forgive me. May fortune be with you in battle...
+019.5.070 Now! I will not run! Come at me!
+019.5.071 I shall make you my servants for all eternity.
+019.5.072 Are you saying that I... that I, king of the undying... will perish...?||Gwaaaagh!
+019.5.073 I-impossible...
+019.5.074 Eeek!
+019.5.076 Your Majesty!
+019.5.077 I'm so... sorry...
+019.5.078 GYAAAAAAAA!
+019.5.080 Kh... Heh heh heh, that was splendid. That is Langrisser for you...
+019.5.081 That's not it! We could only beat you because we had everyone's strength!
+019.5.082 That... that is exactly what the power of the holy sword Langrisser is.||The heart of a single person is weak. Envy, doubt, grudges, and betrayal...||Hearts like these, and many more, bring about needless conflict. How could one who can't even trust himself trust others...?||Conflict among people will never die out. From the days when I was a mere soldier, I have seen it until I was sick of it. And so I thought...||If someone, anyone, could rule this world... If there were an absolute ruler, there would be no more war.||That is why I wanted power, the power to overwhelm everything.
+019.5.084 But my way... rule by power can never bring real peace.||Heh heh... In the end, the weak one who couldn't trust others may well have been me.
+019.5.085 Emperor. The war is over.||From now on, for the sake of all the people of the continent, join us and...
+019.5.086 Stop! I may admit my defeat, but I am the proud ruler of Rayguard!||I will not die by your sword! And rather than accept mercy from an enemy, I will choose my own death!||Alhazard! Show me the last of your power!
+019.5.087 No! The sword's magic is running wild!
+019.5.088 The sword's magic is running wild!
+019.5.089 Your Majesty! I'll go with you!
+019.5.090 ...<9:12>. It is not yet time for you to die.||You must live, and see the Empire to its end!
+019.5.091 If I were to live on in a world without you, Your Majesty, what meaning would there be in it?||I have served you all this time, taking your ideal as my own.
+019.5.092 ...I want to hold true to my own ideal to the end. Even if that is the road to death...
+019.5.093 Your Majesty! Please, let me stay at your side to the very end!
+019.5.094 Heh... ...Do as you like.
+019.5.096 <2>...||I can leave this continent to you all with an easy mind. I'm counting on you. Farewell!
+019.5.098 <9:2>, I'm sorry... I want to stay with the ideal I believed in to the very end...
+019.5.099 <9:12>... I'm going, too. With you...
+019.5.100 Sister!?
+019.5.101 ...Forgive me. I can't answer your feelings.||Thank you. And... goodbye, <9:2>...
+019.5.102 Leooon!
+019.5.103 Obtained Alhazard!
+019.5.104 Y-Your Majesty...
+019.5.105 I never thought the Descendants of Light could go this far...||No, it is impossible! Why?! Why have we been beaten?!||Are you saying that I... that I was wrong...?
+019.5.134 No... His Majesty, beaten...?||It's over! The Empire is finished, too!
+019.5.106 ...<9:12>...
+019.5.107 After such a long war, all that's left in the end is this Alhazard... How sad it is...
+019.5.108 Does a king need power after all...?
+019.5.109 Even so, you mustn't use the power of darkness for it.||Darkness was the enemy of us humans in the first place.
+019.5.110 Maybe Alhazard was born from people's greed.
+019.5.111 But now the fighting's over, too, right?
+019.5.112 Now, let's put an end to this age of war.
+019.5.113 ...!||M-my head... hurts...
+019.5.114 <9:1>? What's wrong?
+019.5.115 ...So strong... such deep sorrow... and violent hatred...
+019.5.116 <9:1>! What's the matter?! <9:1>!
+019.5.117 Everyone, be careful!||I sense evil waves... and powerful ones, too!
+019.5.118 Eeek!
+019.5.119 Alhazard was stolen!
+019.5.120 So this is Alhazard...||Heh heh heh... Now I can revive Lord <9:68>.||And... the power that I wanted, too...
+019.5.121 !!||<9:11>!
+019.5.122 Now I can destroy the humans, and this world, too. Everyone, everyone can just die!||Ah ha ha ha ha!
+019.5.123 Let us hurry!||If we follow the evil waves to their source, we'll know where she is!
+019.5.124 All right! Take us there, quickly!
+019.5.125 <9:15>. It is true that the power of each one of us may be small.||But by believing in each other and joining our strength as one, we can create a great power...||That is the power of light.
+019.5.126 I...||When I realized that the day of <9:22>'s return was near, I thought to join forces with the Descendants of Light and defeat him.||But the power of the Descendants of Light was all too weak...||It was then that I met His Majesty, in his younger days.||His Majesty could gain a power beyond <9:22>'s, and destroy him.
+019.5.127 And I believed that unification under a single nation was the way to build a peaceful world without conflict.
+019.5.128 That is why I have helped His Majesty in his wish to unify the continent!
+019.5.129 So that's it...||That's why you left Lady <9:19> to me when she'd only just been reborn, and went off.
+019.5.130 Now that <9:22> and <9:21> have both fallen, there is no reason for you to fight us!||<9:15>! Study magic together with us, once more.
+019.5.131 It is true that I no longer have a reason to fight.||But I am one who once abandoned his teacher. I have no right to call you by that name.||Lady <9:19>, take care of yourself. Farewell, Descendants of Light...||I shall quietly watch over the world that the Descendants of Light build on this continent.
+019.5.133 Tch, always gotta look cool, don't ya...?

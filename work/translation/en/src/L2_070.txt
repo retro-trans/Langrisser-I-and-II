@@ -1,0 +1,84 @@
+070.5.015 Now it's our turn!||Go, my big brother's apostles! Hnngh!
+070.5.000 So this is the Temple of Muscle...
+070.5.001 Hey, <2>. I really don't think we need to look around in here.
+070.5.002 I agree with <9:4>.||The imperial army could be getting its hands on the holy sword even as we speak.
+070.5.003 Eeek! What's that?!
+070.5.004 Hnnngh!
+070.5.005 Nrryaah!
+070.5.006 Nnnnngh!
+070.5.007 <9:39>! Train that body harder!
+070.5.008 I'm sorry, big brother!
+070.5.009 Welcome to the Temple of Muscle!||Hnngh!
+070.5.010 We've been waiting for you!||Hraah!
+070.5.011 I'm sorry to do this to you, but you're going to die here.||We're going to break out of this moldy cave, and remake the world into a big brother world of love and flesh!||Nworyaah!
+070.5.012 This is bad, <2>!||At this rate, he'll take over the world!
+070.5.013 You're right.||I can't let people like these change our world.||Let's go, everyone!
+070.5.014 I'd rather not...
+070.5.017 How do you like this?! Hrnngh!
+070.5.018 Bleagh... That's gross...
+070.5.019 Hrm, you there, boy! You haven't been training your body!||Twenty push-ups while it's assembling! Fifteen sit-ups while it's linking!||And up to the fourth floor at a run!
+070.5.020 ...? I have no idea what you're talking about.
+070.5.021 Yes, that is how true men talk.
+070.5.022 Zero!
+070.5.023 This is bad! Get down!
+070.5.024 I can't take any more!
+070.5.025 Nwoooooh!
+070.5.026 Ooh!
+070.5.027 What was that? They destroyed themselves??
+070.5.028 They held that pose for too long, so they must have burst a blood vessel.
+070.5.029 <9:1>, you're strangely calm about this...
+070.5.030 One!
+070.5.031 Two!
+070.5.032 Start the countdown! Three!
+070.5.033 This is bad!
+070.5.034 World Extinction Beam, energy at 128 percent!
+070.5.035 Whaaat?!||128 percent, right off the bat? That's not fair!
+070.5.036 World Extinction Beam, start charging energy!
+070.5.037 A strange stone is set in an eerie relief in the shape of a man.||Will you touch it?
+070.5.038 The stone took on a golden glow. Obtained a Rune Stone!
+070.5.039 Drops of water stand out on the surface of a relief that looks like a man. Will you lick it?
+070.5.040 You feel your body growing harder.||DF went up by 1 point!
+070.5.041 A relief in the shape of a man is wet, as if it were sweating. By the smell, it really is sweat.||Will you touch it anyway?
+070.5.042 AT went up by 1 point!||...The stench has soaked into you...
+070.5.043 The relief spoke to you.||"...Who am I? ...Say it..."||What will you answer?
+070.5.044 God
+070.5.045 Uminin
+070.5.046 Umineko
+070.5.047 "...Wrong..."||The relief fell silent.
+070.5.048 "...Correct..."||AT went up by 2 points!
+070.5.050 A heavy-looking lump of iron lies where <9:40> stood.||When you pick it up, it is very heavy. It looks as if it would build up your muscles.||Will you take it with you?
+070.5.051 Obtained the Iron Dumbbell!
+070.5.052 To lose to people like these...
+070.5.053 Hah hah hah!||Boy, train that body harder!||Wryaah!
+070.5.054 If I don't train my body, I'll never beat big brother...
+070.5.055 Nooo! No more bulging, twitching muscles!
+070.5.056 It's all right, miss. It's only hard at first. Hmph!
+070.5.057 Nooo! Stay away! Stay awaaay!
+070.5.058 I want to get this big brother out of my head...
+070.5.059 I can't take this!
+070.5.060 I have awakened, too!
+070.5.061 Crocodile... From today... you are free...
+070.5.062 How manly. I'm in l-o-v-e.
+070.5.063 Je t'aime!
+070.5.064 Senorita!!
+070.5.065 I... I'm done for!
+070.5.066 Look at meee!
+070.5.067 Big brotherrr!
+070.5.068 Build up!
+070.5.069 You'll never put a scratch on this body of steel, trained to the very limit!
+070.5.070 I... I am beautiful...
+070.5.071 You're my enemy, but... N-nice... body...
+070.5.072 It's no gooood!
+070.5.073 I... I'm done for...
+070.5.074 I'm Adooon!
+070.5.075 Samsooon!
+070.5.076 I'm Samsooon!
+070.5.077 Adooon!
+070.5.078 Hrmmm...||Not bad, boys! <9:38>, <9:39>, get ready to fire the World Extinction Beam!
+070.5.079 Okaaay, big brother!
+070.5.080 World Extinction Beam? I don't really get it, but it sounds like an awesome weapon!
+070.5.081 Anyway, we have to do something before they fire that World Extinction Beam!
+070.5.082 World Extinction Beam? I don't really get it, but we have to do something.
+070.5.083 Phew, is it over...?
+070.5.084 <2>!||That's why I said there's nothing in a place like this!
+070.5.085 N-now, let's pull ourselves together and get going.

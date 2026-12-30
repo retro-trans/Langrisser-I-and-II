@@ -1,0 +1,89 @@
+047.5.000 Come on, hurry up and get off! There are people waiting behind you!
+047.5.001 Honestly. We finally get the sword back, and there's no time to rest.
+047.5.002 But now that we've taken out <9:22>, it's a load off my mind.
+047.5.003 Don't let your guard down. A cornered rat will even bite a cat.
+047.5.004 It seems that those very rats have appeared...
+047.5.005 They're our enemies, but that is well done. To strike before we've even finished disembarking.
+047.5.006 I've been waitin' for ya, <2>... And you, <9:15>!
+047.5.008 <9:8>. Allow me to thank you.||For watching over Lady <9:19> all this time...
+047.5.009 ...<9:15>. You sure are a strange one.||Thankin' a man you're about to fight to the death.||How about you tell me now? The reason you left Lady <9:19>.
+047.5.010 To destroy the darkness. That is the reason I left Lady <9:19>.
+047.5.011 So to destroy the darkness, ya founded a nation with <9:21> and started a war?
+047.5.012 When I learned of <9:22>'s revival, I thought of ways to destroy the darkness.||And the conclusion I came to was to suppress the forces of darkness with overwhelming military might, without relying on the Descendants of Light.||I could have waited with Lady <9:19> for the Descendants of Light to appear. But I do not have the time.||That is why I simply took the way that was certain. ...I need hardly tell you the result.
+047.5.013 Yeah. You destroyed the darkness, all right.||But because you people went and tried to unify the continent, the whole place got dragged into war!
+047.5.014 Even if we had left things alone, war would have broken out all over the continent.||Then we need only pacify the continent, and prevent the wars to come.
+047.5.015 ...You always were smart.||You can see far ahead and make your plans. I'll give ya that.||But that's a coward's logic, steerin' clear of whatever you can't do yourself!||If you really want peace, then think up a way that doesn't start a war!
+047.5.016 ...Hm. Here they come!
+047.5.017 It's so hard to fight, being attacked in a place like this.
+047.5.018 I'll cover us with my magic, so get into formation!
+047.5.019 You're right. Anyway, let's hurry and get the soldiers off the ships!
+047.5.020 Keep the enemy pinned down!||We can't afford to lose here!
+047.5.021 Yes, sir! We won't let them get to Lady <9:19>!
+047.5.023 This is bad. They're pretty good.||Boys! Put your backs into it!
+047.5.024 Hey, <9:15>. There's just one last thing I wanna ask ya...
+047.5.025 I do not mind. Ask. Think of it as a parting gift for the next world.
+047.5.026 Goin' by the records, the world always falls into chaos as an omen of the darkness's return.||But accordin' to Lady <9:19>, it's really the other way around. It's because the world falls into chaos that the darkness appears.||Did you know that?
+047.5.027 Indeed. How could I not?
+047.5.028 Then ya knew that, and ya still went ahead with the Empire's invasion?||So didn't you just make the darkness appear all the sooner?
+047.5.029 I believe I told you before. Even if we had left things as they were, an age of war would have come in time.||It is true that our Empire has brought the flames of war to the whole continent, but that is only for a time, until the continent is pacified.||Moreover, compared to the ways of other nations, our Empire keeps the victims to a minimum.||This, too, can be done only because our Empire has a strength without equal.
+047.5.030 So you're sayin' the Empire's invasion is for justice?||There ain't no damn justice in war!
+047.5.031 We simply think differently.||Merely chasing after ideals will never bring peace, however long you wait. That is my own conclusion.||In fact, our Empire has destroyed the darkness, and is about to take most of the continent into its hands.||You are about the only ones left. The only fools who still resist us!
+047.5.035 Surrender, <9:8>!
+047.5.036 You've gotta be kiddin' me! As if I'd lose!
+047.5.037 When we've finally gotten both Langrisser and Alhazard...
+047.5.038 Ow, ow, ow! If I go on like this, I'll die...
+047.5.039 Damn it! How careless of me!
+047.5.040 The wound is deeper than I thought. There's no helping it, I'm retreating.
+047.5.041 If you get in my way, you'll get hurt!
+047.5.042 I'm a little tired. I'll leave the rest to you.
+047.5.043 Just a little more! Just a little more, and the Empire's victory is certain!
+047.5.044 Nwoogh! I haven't rampaged nearly enough...
+047.5.045 Bow down before my power!
+047.5.046 When you suddenly disappeared, you'll never know how much Lady <9:19> grieved.
+047.5.047 My, my... But people always part in the end.||The only difference is whether it is late or soon.
+047.5.048 Tch! Can't ya ever be honest?!
+047.5.049 Perhaps I should fall back. I must save my strength until I fight Lady <9:19>...
+047.5.050 Now I know how empty it is when people who once opened their hearts to each other have to fight.||But if this is the last time, and a peaceful world will come of it...
+047.5.051 Eeek! I'll get you for this later!
+047.5.052 I don't wanna let you go any farther. For your own sake, too.
+047.5.053 What? What do you mean?!
+047.5.054 If ya wanna hear it, then beat me first!
+047.5.055 <9:15>!||A man like you... Why didn't ya look for a way to destroy the darkness without startin' a war?
+047.5.056 It is not that I did not look. But it is impossible for me. For me, there is no more...
+047.5.057 Gufh!||...Heh heh heh, looks like I blew it...
+047.5.058 <9:8>...
+047.5.059 ...<9:15>.||I dunno if what you're doin' is right or wrong.||...But ya know, back in the old days, I used to think of you as my big brother.||So let me tell ya somethin', as your brother...
+047.5.060 Please don't fight Lady <9:19>...
+047.5.061 <9:8>. That is the one thing I cannot promise.||If Lady <9:19> means to fight, then I shall fight as well.
+047.5.062 Yeah...? That's just like you.||Looks like ya haven't changed completely after all...
+047.5.063 By the way, <2>...||You'd better not go any farther than this.
+047.5.064 What do you mean, <9:8>?
+047.5.065 You promised. Let me hear the reason.
+047.5.066 If ya go on ahead, you'll have to fight a painful battle... So you'd better stay here...||...Damn it... My eyes... are goin' dim...||I still... had things... to talk about... with <9:15>, too... ...So... long...
+047.5.067 Go on ahead and wait for me in hell. I do not have long myself. I shall be there before long.
+047.5.068 <9:8>. I'm sorry...
+047.5.069 What will you do, <2>? Will you follow his advice and stay here?
+047.5.070 No. <9:8> fought <9:15>, too.||Whatever may happen, I'm going on.||I'll go on the way that I believe in. I don't want to regret it later!
+047.5.071 I see... Then let us go on.
+047.5.072 Farewell, <9:8>...
+047.5.073 Now, see if you can take my aerial attack!
+047.5.074 I don't want to die!
+047.5.075 You men attack from the sky, and smoke 'em out!
+047.5.077 I'll feed you to my dragon!
+047.5.078 Ugwaagh!
+047.5.079 This port will be your graveyard!
+047.5.080 Gyaah!
+047.5.081 Now that it's come to this, all we can do is fight as if our lives depend on it!
+047.5.082 I'll knock you into the sea!
+047.5.083 Th-they're strong!
+047.5.084 O-ocean. I'm coming home to you...
+047.5.086 I'll fill you full of holes!
+047.5.087 So this is... as far as I go.
+047.5.088 Blood... The blood... won't stop...! ...Uwaaagh...
+047.5.089 There's no need to trouble Captain <9:8> with this!
+047.5.090 To think that I'd lose to the likes of you!
+047.5.091 You don't know your place!
+047.5.092 Captain <9:8>...
+047.5.094 Damn it! So now it's just me!||If that's how it is, then I'll take as many of ya to hell with me as I can!
+047.5.095 How dare ya do that to my sailors!
+047.5.096 Don't think you can stop us with no more than this!

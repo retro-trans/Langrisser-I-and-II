@@ -1,0 +1,598 @@
+000.0.000 Which data will you load?
+000.0.001 Save the game?
+000.0.002 Yes
+000.0.003 No
+000.0.004 Buy it anyway?
+000.0.005 Your item bag is full.
+000.0.006 Please discard something.
+000.0.007 Choose an item to discard.
+000.0.008 Discard <2>?
+000.0.009 Discarded <2>.
+000.0.010 Kills
+000.0.011 Retreats
+000.0.012 sleeping 
+000.0.013 You cannot summon any more.
+000.0.014 <2>
+000.0.016 Magic Arrow
+000.0.017 Blast
+000.0.018 Thunder
+000.0.019 Fireball
+000.0.020 Meteor
+000.0.021 Blizzard
+000.0.022 Tornado
+000.0.023 Turn Undead
+000.0.024 Earthquake
+000.0.025 Heal 1
+000.0.026 Heal 2
+000.0.027 Force Heal 1
+000.0.028 Force Heal 2
+000.0.029 Sleep
+000.0.030 Mute
+000.0.031 Protection 1
+000.0.032 Protection 2
+000.0.033 Attack 1
+000.0.034 Attack 2
+000.0.035 Zone
+000.0.036 Teleport
+000.0.037 Resist
+000.0.038 Charm
+000.0.039 Quick
+000.0.040 Again
+000.0.041 Decline
+000.0.042 Stone
+000.0.043 Valkyrie
+000.0.044 White Dragon
+000.0.045 Salamander
+000.0.046 Iron Golem
+000.0.047 Demon Lord
+000.0.048 Not enough MP
+000.0.049 Obtained|<2>!
+000.0.050 <2>|equipped|<2>.
+000.0.051 GAME OVER
+000.0.052 <2>
+000.0.053 Level up!
+000.0.054 AT 
+000.0.055 DF 
+000.0.056 MP 
+000.0.057 +1!
+000.0.058 +2!
+000.0.059  learned!
+000.0.060 Can now hire <2>!
+000.0.061 Class change available
+000.0.062 Class Change
+000.0.063 <2>unit: <2>.
+000.0.064 Mercenaries
+000.0.065 Magic & Summons
+000.0.066 <2> slot
+000.0.067 Weapon
+000.0.068 Other
+000.0.069 Allied 
+000.0.070 Inactive 
+000.0.071 Enemy 
+000.0.072 NPC 
+000.0.073 Positions are fixed in this scenario.
+000.0.074 |will be the new class.|Is this all right?
+000.0.075 Buying
+000.0.076 Selling
+000.0.077 <2>: no items held.
+000.0.078 Gold
+000.0.079 You don't have enough money.
+000.0.080 You can't carry any more items.
+000.0.081 Items held
+000.0.082 That name cannot be used
+000.0.083 You have nothing to sell.
+000.0.084 Bought <2>.
+000.0.085 Sold <2>.
+000.0.086 <2> cannot equip this.
+000.0.087 You haven't placed all commanders.
+000.0.088 Game saved.
+000.0.089 You can only view the map.
+000.0.090 Ledin has not been placed.
+000.0.091 Troops are assigned to <2>,|who has not been placed.
+000.0.096 Sleipnir
+000.0.097 Fenrir
+000.0.098 Aniki
+000.0.099 Aniki (enemy)
+000.0.100 Cannot be used
+000.0.101 Is this all right?
+000.0.102 Press a button
+000.0.103 Infantry
+000.0.105 Lancers
+000.0.106 Cavalry
+000.0.108 Fliers
+000.0.110 Sailors
+000.0.111 Gel
+000.0.112 Demons
+000.0.116 Undead
+000.0.118 Archers
+000.0.120 Dragons
+000.0.121 Scenario <3>|<5><5>Turn <3>
+000.0.122 Total|<5><5>Turn <3>
+000.0.123 No Memory Card found
+000.0.124 The Memory Card was removed
+000.0.125 There is no save data
+000.0.126 There is not enough free space
+000.0.127 The Memory Card is faulty
+000.0.128 Failed to save the data
+000.0.129 Failed to load the data
+000.0.130 Formatting
+000.0.131 Formatting complete
+000.0.132 Formatting failed
+000.0.133 The card was not formatted
+000.0.134 The Memory Card|is not formatted.|Format it now?
+000.0.135 The save
+000.0.136 has failed
+000.0.137 Saving...
+000.0.138 Loading...
+000.0.139 Checking the Memory Card
+000.0.140 petrified 
+000.0.141 Up to <3> may sortie
+000.0.142 Memory Card contents<5>
+000.0.143 No Memory Card is inserted
+000.1.001 Ledin
+000.1.002 Narm
+000.1.003 Chris
+000.1.004 Taylor
+000.1.005 Jessica
+000.1.006 Albert
+000.1.007 Hawking
+000.1.008 Lance
+000.1.009 Thorne
+000.1.010 Volkoff
+000.1.011 Ilzak
+000.1.012 Kossel
+000.1.013 Sir Galius
+000.1.014 Digos
+000.1.015 Zeld
+000.1.016 De Motov
+000.1.017 Ka Irou
+000.1.018 Lyas
+000.1.019 Leticia
+000.1.020 Antonov
+000.1.021 Celia
+000.1.022 Bernoulli
+000.1.023 Nelwy
+000.1.024 Zaldaf
+000.1.025 Scaldis
+000.1.026 Galves
+000.1.027 Morgan
+000.1.028 Kirchner
+000.1.029 Distan
+000.1.030 Arzam
+000.1.031 Lisram
+000.1.032 Soldier
+000.1.033 Commander
+000.1.034 Priest
+000.1.035 Villager
+000.1.036 Pirate
+000.1.037 Militia
+000.1.038 Nagya
+000.1.039 Adon
+000.1.040 Samson
+000.1.041 Baran
+000.1.042 Imperial Commander
+000.1.043 Werewolf
+000.1.044 Gelgather
+000.1.045 Scylla
+000.1.046 Stone Golem
+000.1.047 Lich
+000.1.048 Living Armor
+000.1.049 Vampire Lord
+000.1.050 Ghost
+000.1.051 Cerberus
+000.1.052 Master Dino
+000.1.053 Wyvern
+000.1.054 Great Dragon
+000.1.055 Minotaur
+000.1.056 Kraken
+000.1.057 Succubus
+000.1.058 Demon Lord
+000.1.059 Aniki
+000.1.060 Witch
+000.1.061 Cleric
+000.1.062 Imperial Soldier
+000.1.063 Fias
+000.1.064 Roc
+000.1.065 Necromancer
+000.1.066 Nicolis
+000.1.067 Hidias
+000.1.068 Phoenix
+000.1.069 Chaos
+000.1.070 Lushiris
+000.1.071 Drafim
+000.1.072 Oza
+000.1.073 Jormungandr
+000.1.074 Larcus
+000.1.075 Molgan
+000.1.076 Riap
+000.1.077 Alfarn
+000.1.078 Matsunis
+000.1.079 Ramisrose
+000.1.080 Bozel
+000.1.081 Ogitans
+000.1.082 Actract
+000.1.083 Tsudark
+000.1.084 Heisgit
+000.1.085 Tailhorn
+000.1.086 Zelvis
+000.1.087 Monster
+000.1.088 Barents
+000.1.089 Luciward
+000.1.090 Axel
+000.1.091 Ifrit
+000.1.092 Resas
+000.2.000 Knife
+000.2.001 War Hammer
+000.2.002 Great Sword
+000.2.003 Wand
+000.2.004 Flame Lance
+000.2.005 Devil Axe
+000.2.006 Dragon Slayer
+000.2.007 Langrisser
+000.2.009 Iron Dumbbell
+000.2.010 Masaya Sword
+000.2.011 Orb
+000.2.012 Holy Rod
+000.2.014 Dark Rod
+000.2.015 Long Bow
+000.2.016 Arbalest
+000.2.017 Alhazard
+000.2.019 Odin's Shield
+000.2.020 Small Shield
+000.2.021 Large Shield
+000.2.022 Chain Mail
+000.2.023 Plate Armor
+000.2.024 Assault Suit
+000.2.025 Robe
+000.2.026 Dragon Scale
+000.2.027 Mirage Robe
+000.2.028 Amulet
+000.2.029 Cross
+000.2.030 Necklace
+000.2.031 Speed Boots
+000.2.032 Crown
+000.2.033 Gleipnir
+000.2.034 Rune Stone
+000.2.035 Unequip
+000.2.036 Leave as is
+000.2.037 A knife that travelers carry to
+000.2.038 defend themselves.
+000.2.039 AT+1
+000.2.040 A giant hammer, with a hooked claw
+000.2.041 on one side of its head.
+000.2.042 AT+2
+000.2.043 A very heavy two-handed greatsword
+000.2.044 as tall as a person.
+000.2.045 AT+4
+000.2.046 A staff that focuses its bearer's
+000.2.047 mind and heightens magic power.
+000.2.048 Spell range+2, spell damage+1
+000.2.049 A legendary dragon knight's lance,
+000.2.050 wreathed in searing flame.
+000.2.051 AT+6
+000.2.052 A bloodstained great axe that bears
+000.2.053 a powerful curse of ancient times.
+000.2.054 AT+8, DF-3
+000.2.055 The enchanted sword said to belong
+000.2.056 to the hero who slew a vile dragon.
+000.2.057 AT+7
+000.2.058 The legendary holy sword forged by
+000.2.059 Sieghart, king of Elthlead.
+000.2.060 AT+3, DF+1
+000.2.061 A holy sword blessed by Lushiris,
+000.2.062 AT+9, DF+2
+000.2.063 A mod+3, D mod+1
+000.2.064 A real man's item for a nice body.
+000.2.065 If a Summoner equips it...?
+000.2.066 AT+1, MV-1
+000.2.067 A slightly tacky sword with a horse
+000.2.068 and star logo. Effect unknown.
+000.2.069 AT-4, DF-3, A mod-2
+000.2.070 A crystal with a beautiful gleam,
+000.2.071 a magic stone sealed within.
+000.2.072 MPx2, spell range+3
+000.2.073 The rod of light, key to releasing
+000.2.074 the power of the sword Langrisser.
+000.2.075 Raises magic ability
+000.2.079 The rod of darkness, key to releasing
+000.2.080 the power of the sword Alhazard.
+000.2.082 A powerful bow made of yew.
+000.2.083 AT+2, MV-2
+000.2.084 Range: 1-3 squares
+000.2.085 A powerful mechanical crossbow.
+000.2.086 AT-4, MV-2
+000.2.087 Range: 1-6 squares
+000.2.088 A dark sword blessed by Chaos.
+000.2.089 AT+10, DF+1
+000.2.092 AT+12, DF+1
+000.2.094 A rainbow shield carved with an old
+000.2.095 god. If a Summoner equips it...?
+000.2.096 DF+3, D mod+1
+000.2.097 A wooden shield, its rim ironbound.
+000.2.098 <5>
+000.2.099 DF+1
+000.2.100 A big, heavy, iron-reinforced shield
+000.2.101 that gives strong protection.
+000.2.102 DF+2
+000.2.103 Armor made of metal rings woven
+000.2.104 together like a chain.
+000.2.105 DF+3
+000.2.106 Very heavy armor that covers the
+000.2.107 whole body in metal plates.
+000.2.108 DF+4
+000.2.109 A human-shaped lump of iron, said
+000.2.110 to have fallen from the sky??
+000.2.111 A+10, D+10
+000.2.112 Sturdy clothes made of thick cloth.
+000.2.114 DF+1, magic resist+10
+000.2.115 Armor made of dragon scales, both
+000.2.116 light and highly protective.
+000.2.118 A robe whose protection is raised
+000.2.119 by a mystic power.
+000.2.120 DF+2, magic resist+20
+000.2.121 A strange charm that holds the power
+000.2.122 of nature's spirits.
+000.2.123 Magic resist+15 (incl. troops)
+000.2.124 A cross that shines with dazzling
+000.2.125 light, filled with a saint's prayers.
+000.2.126 D mod+2, magic resist+20
+000.2.127 A necklace made of magic stones.
+000.2.129 Command range+2, D mod+3
+000.2.130 Magic winged boots that let you run
+000.2.131 as fast as flying.
+000.2.132 MV+2 (incl. troops)
+000.2.133 A lovely crown with a mystic power.
+000.2.134 A mod+3, D mod+2
+000.2.135 Command range+2
+000.2.136 The chain that bound the wolf Fenrir.
+000.2.137 If a Summoner equips it...?
+000.2.139 A strange stone with ancient runes.
+000.2.140 If you reach level 10 with this
+000.2.141 equipped...?
+000.3.000 Stage Select
+000.3.001 BGM
+000.3.002 Sound FX
+000.3.003 Battle Test
+000.3.004 Ally 1
+000.3.005 Ally 2
+000.3.006 Ally 3
+000.3.007 Ally 4
+000.3.008 Ally 5
+000.3.009 Ally 6
+000.3.010 Ally 7
+000.3.011 Ally Aid 1
+000.3.012 Ally Aid 2
+000.3.013 Ally Aid 3
+000.3.014 Foe 1 Leon
+000.3.015 Foe 2 Vargas
+000.3.016 Foe 3 Morgan
+000.3.017 Foe 4 Evil One
+000.3.018 Foe 5 Egbert
+000.3.019 Foe 6 Imelda
+000.3.020 Foe 7 Dark Princess
+000.3.021 Foe 8 Bozel
+000.3.022 Foe 9 Bernhardt
+000.3.023 Enemy Aid
+000.3.025 Shop
+000.3.026 Story
+000.3.027 Staff Roll
+000.3.028 Aniki
+000.3.029 Requiem
+000.3.030 Stage Clear 2
+000.3.031 Ending 2
+000.3.032 In the Cave
+000.3.033 Seaside BGM
+000.3.034 Night BGM
+000.3.035 Stage Clear 1
+000.3.036 Jessica
+000.3.037 Lushiris
+000.3.038 Liana
+000.3.039 Extra 1
+000.3.040 Extra 2
+000.3.041 Extra 3
+000.3.042 Extra 4
+000.3.043 Extra 5
+000.3.044 Extra 6
+000.3.045 Basic SFX
+000.3.046 Magic SFX
+000.3.047 Screams
+000.3.048 Spell Calls
+000.3.049 Window Open
+000.3.050 Select 1
+000.3.051 Confirm
+000.3.052 Cancel
+000.3.053 Equip
+000.3.054 Unequip
+000.3.055 Error
+000.3.056 Sword Charge
+000.3.057 Shot 1
+000.3.058 Shot 2
+000.3.059 Slash
+000.3.060 Enemy Down
+000.3.061 Battle (swords)
+000.3.062 Arrow Flight
+000.3.063 Running
+000.3.064 Horseshoes
+000.3.065 Wings
+000.3.066 Small Blast
+000.3.067 Medium Blast
+000.3.068 Large Blast
+000.3.069 Spell Fail
+000.3.070 Spell Success
+000.3.071 War Cry
+000.3.072 Thunder
+000.3.073 Zone
+000.3.074 Blizzard
+000.3.075 Magic Arrow
+000.3.076 Casting 2
+000.3.077 Spell Done
+000.3.079 EXP Up
+000.3.080 Casting 1
+000.3.081 Meteor
+000.3.083 Attack 1, 2
+000.3.084 Earthquake
+000.3.086 Force Heal
+000.3.087 Protection 1, 2
+000.3.088 Summon
+000.3.089 Turn Undead
+000.3.090 Heal 2, F. Heal 2
+000.3.091 Again
+000.3.092 Teleport
+000.3.093 Heal
+000.3.094 Fireball
+000.3.095 Sleep, Charm
+000.3.096 Decline
+000.3.097 Mute, Quick
+000.3.098 Tornado
+000.3.099 Scream: Elwin
+000.3.100 Scream: Liana
+000.3.101 Scream: Lana
+000.3.102 Scream: Cherie
+000.3.103 Scream: Hein
+000.3.104 Scream: Scott
+000.3.105 Scream: Keith
+000.3.106 Scream: Aaron
+000.3.107 Scream: Lester
+000.3.108 Scream: Dark P.
+000.3.109 Scream: Rohga
+000.3.110 Scream: Sonya
+000.3.111 Scream: Leon
+000.3.112 Scream: Vargas
+000.3.113 Scream: Imelda
+000.3.114 Scream: Egbert
+000.3.115 Scream: Est
+000.3.116 Scream: Ost
+000.3.117 Scream: M. Knight
+000.3.118 Scream: Jessica
+000.3.119 Scream: Woman 1
+000.3.120 Scream: Woman 2
+000.3.121 Scream: Woman 3
+000.3.122 Scream: Man 1
+000.3.123 Scream: Man 2
+000.3.124 Scream: Man 3
+000.3.125 Scream: Monster 1
+000.3.126 Scream: Monster 2
+000.3.127 Scream: Monster 3
+000.3.128 Scream: Ledin
+000.3.129 Scream: Narm
+000.3.130 Scream: Chris
+000.3.131 Scream: Taylor
+000.3.133 Scream: Albert
+000.3.134 Scream: Hawking
+000.3.135 Scream: Lance
+000.3.136 Scream: Thorne
+000.3.137 Scream: Volkoff
+000.3.138 Scream: Ilzak
+000.3.139 Scream: Digos
+000.3.140 Scream: Zeld
+000.3.141 Scream: Celia
+000.3.142 Scream: Nagya
+000.3.143 Scream: Nicolis
+000.3.144 Scream: Chaos
+000.3.145 Elwin
+000.3.146 Hein
+000.3.147 Lester
+000.3.148 Egbert
+000.3.149 Vargas
+000.3.150 Imelda
+000.3.151 Rohga
+000.3.152 Sonya
+000.3.153 Est
+000.3.154 Ost
+000.3.155 Liana & Lana
+000.3.156 Aaron
+000.3.157 Keith
+000.3.158 Scott
+000.3.159 Cherie
+000.3.161 Leon
+000.3.162 Magic Arrow
+000.3.163 Blast
+000.3.169 Turn Undead
+000.3.170 Earthquake
+000.3.172 Force Heal
+000.3.173 Sleep
+000.3.174 Mute
+000.3.175 Protection
+000.3.176 Attack
+000.3.179 Resist
+000.3.180 Charm
+000.3.182 Quick
+000.3.184 Valkyrie
+000.3.185 Freya
+000.3.186 White Dragon
+000.3.187 Salamander
+000.3.188 Iron Golem
+000.3.189 Demon Lord
+000.3.190 Sleipnir
+000.3.191 Fenrir
+000.3.193 Plains
+000.3.194 Wastes
+000.3.195 Road
+000.3.196 Forest
+000.3.197 Slope
+000.3.198 Hill
+000.3.199 Water
+000.3.200 Castle
+000.3.201 Floor
+000.3.202 Wall
+000.3.203 Indoors
+000.3.204 Temple
+000.3.205 Throne
+000.3.206 Bridge
+000.3.207 Rope Br.
+000.3.208 Sky
+000.3.209 Cave
+000.3.210 Lava
+000.3.211 Grave
+000.3.212 Deck
+000.3.213 River
+000.3.214 Roof
+000.3.215 Gunwale
+000.3.216 Sand
+000.3.217 Town
+000.3.218 Rift
+000.3.219 Ruins
+000.3.220 Rampart
+000.3.221 N/A
+000.3.471 Ifrit G
+000.3.476 Movies
+000.3.477 Portraits
+000.3.478 Opening 1
+000.3.479 Opening 2
+000.3.480 Liana in Love
+000.3.481 Liana Captured
+000.3.482 One of the Empire
+000.3.483 Langrisser Unsealed
+000.3.484 Ending: Light
+000.3.485 Ending: Empire 1
+000.3.486 Ending: Empire 2
+000.3.487 Ending: Empire 3
+000.3.488 Ending: Empire 4
+000.3.489 Ending: Darkness
+000.3.490 Ending: Self 1
+000.3.491 Ending: Self 2
+000.3.492 Ending: Self 3
+000.3.493 Lang I Opening
+000.3.494 Lang I Prologue
+000.3.495 Lang I Interlude
+000.3.496 Lang I Ending
+000.3.497 Alhazard Revived
+000.6.000 Victory Conditions
+000.6.001 Defeat Conditions
+000.6.002 <5>• <2> dies
+000.6.003 <5>• Ledin joins up with Narm
+000.6.006 <5>• Narm dies
+001.6.003 <5>• Chris escapes through the
+001.6.004 <5><5>gate at the upper left
+001.6.006 <5>• Chris dies
+002.6.006 <5>• All civilians are killed
+003.6.003 <5>• Ledin survives for
+003.6.004 <5><5>16 turns
+006.6.006 <5>• Albert dies
+007.6.006 <5>• Lord Zaldaf escapes
+008.6.003 <5>• Ledin reaches the start of
+008.6.004 <5><5>the highway on the map
+010.6.003 <5>• Ledin reaches the stairs
+010.6.004 <5><5>on the top floor
+012.6.006 <5>• All commanders are petrified
+013.6.006 <5>• All NPCs are killed

@@ -1,0 +1,155 @@
+008.5.000 You're a stubborn lot. Why don't you give up already and go on to the next world?
+008.5.001 Why don't you lot be the ones to give up?||Taking a tiny fort like this won't be much of a feather in your caps, now, will it?
+008.5.002 It's not about whether it's a feather in my cap.||I don't like it when there are people who won't do what I say!||If you'd just been good and done as I told you, I would've at least let you live.
+008.5.003 How could we agree to a demand like handing over all our food?||Still... Wouldn't you do well to act a wee bit more ladylike?
+008.5.004 That's none of your business!
+008.5.005 L-Lady <9:14>!
+008.5.006 <9:28>! From the look of you, you botched the operation, didn't you?!
+008.5.007 I-I'm very sorry.
+008.5.008 <9:28>!||You've got some nerve, showing yourself to me!
+008.5.009 Lady <9:14>!||Please, give me one more chance!
+008.5.010 The Ice Dragon Navy doesn't tolerate failure!||Are you prepared, <9:28>?
+008.5.011 Please wait, Lady <9:14>!
+008.5.012 L-Lady Ime... Gaah!
+008.5.013 Hmph! Useless trash!
+008.5.014 Attack, and make it quick! It'll be a nuisance if reinforcements come from Kalxath!
+008.5.016 Lady <9:14>! The enemy!
+008.5.017 Damn it! That <9:28>!
+008.5.018 The imperial army!
+008.5.019 Now that we're here, you won't have things your own way!
+008.5.020 What a lively girl.
+008.5.021 Princess! That's <9:14>, general of the Ice Dragon Navy.
+008.5.022 Oh...? I've become quite famous, haven't I?
+008.5.023 The fort hasn't fallen yet! Let's hurry!
+008.5.024 I won't let you get in my way!
+008.5.025 Now, begin the attack! Storm the fort in one go!||With the villagers in their way, the enemy can't just attack us now!
+008.5.027 You coward!
+008.5.028 Ah ha ha ha ha! I'll use any means to win, you see.||Besides, if you all go to the next world together, you won't be lonely there, will you?
+008.5.029 Damn you, <9:14>! I, <9:7>, may be old, but I won't be outdone by the likes of the imperial army!
+008.5.030 That was careless of me. To trust the word of someone like that...||All of you, hurry back to the fort!
+008.5.032 Lady <9:14>, we'll cover you!
+008.5.033 You've come at just the right time. Go and take care of that red-haired boy for me.
+008.5.035 Lady <9:14>? ...You defeated Lady <9:14>?! You must be good!||But on the honor of the Ice Dragon Navy, we can't let you live! Prepare to die!
+008.5.138 What are you dawdling for?!||The Ice Dragon Navy has no need for weaklings!
+008.5.036 Yes, ma'am! I'm very sorry.
+008.5.038 Don't mess with the Ice Dragon Navy!!
+008.5.039 What?! An ambush!
+008.5.040 A water bird flies up and lands on a stake.||It has an unusual stone in its beak. What will you do?
+008.5.041 Scare it.
+008.5.042 Hold out a hand.
+008.5.043 Ignore it.
+008.5.081 Argh! Don't you get smart with me!
+008.5.044 The startled water bird dropped the stone and flew away.||The stone sank into the water.
+008.5.045 The water bird dropped the stone into your outstretched hand and flew away.||When you washed the stone with water, it gave off a mystical light.||Obtained a Rune Stone!
+008.5.046 After a while, the water bird flew away.
+008.5.047 Now, everyone. Hurry and get away.
+008.5.049 Ah ha ha! Honestly, how pathetic...
+008.5.050 Ow, ow! I can't fight like this. Sorry I can't cover you...
+008.5.051 Prepare yourself!
+008.5.052 ...Ow, I slipped up...
+008.5.053 I'm sorry...
+008.5.054 Oh no! In a place like this!
+008.5.055 Damn it! You're pretty good!
+008.5.056 Into the fort! Hurry!
+008.5.058 I can't let a single soldier into the fort!||If you can get through this entrance, then let's see you try! I won't give one step!
+008.5.059 Master <9:7>. What will become of us...?
+008.5.060 There's nothing to worry about. Leave it to me.
+008.5.061 I suppose I've no choice. Get the civilians out!||Even I wouldn't sleep well if I killed people who can't fight back.
+008.5.062 Will you promise not to attack them in the meantime?
+008.5.063 Yes, I promise.
+008.5.064 ...Very well, then.
+008.5.065 Everyone, leave this fort and take shelter somewhere safe.
+008.5.067 I'm sorry, but you'll have to die!
+008.5.068 Am I getting old...?
+008.5.069 Teacher! Are you all right?||We'll take care of the rest! Please fall back for now!
+008.5.070 Ugh, sorry about this...
+008.5.071 Heeelp!
+008.5.072 Curse you, imperial army!
+008.5.073 Aah! What was my life for...?
+008.5.075 We can't let there be any more victims!||Hurry, everyone!
+008.5.076 Thank you very much, General <9:14>.
+008.5.077 Off with you. If you dawdle, I'll kill you!
+008.5.078 No... no... I don't... want to... die...
+008.5.079 You're getting on my nerves! Can't you kill that old geezer yet?!||Honestly, there's not one of you I can rely on! If that's how it is, I'll take him on myself!
+008.5.080 Now, I'll send you on to the next world!
+008.5.082 I-impossible. That I, so beautiful and so strong, should lose...||Argh, retreat!
+008.5.083 Are you all right, swordsman?
+008.5.084 It's nothing! I, <9:7>, may be old, but I'm still not going to lose to you youngsters!
+008.5.085 It's nothing! I'm still not going to lose to you young... Ow, ow... I suppose I am getting old...
+008.5.086 Teacher! Are you all right?
+008.5.087 Of course I am. As if I'd be beaten so easily.
+008.5.089 Well, more or less...
+008.5.090 <9:3>, I'm glad to see you looking well.
+008.5.091 T-Teacher... are you all right...?
+008.5.092 <9:3>! You haven't trained enough! Really, how pathetic...
+008.5.094 What about you? Are you all right?||It looks like we both still need a good deal more training.
+008.5.095 I'm very sorry...
+008.5.096 Ohh. So that old man is <9:3>'s sword teacher.
+008.5.097 So that old man is <9:3>'s sword teacher...
+008.5.098 Hey, <9:3>. What do you mean, "Teacher"?
+008.5.099 Teacher??
+008.5.142 <9:7> taught me the sword.
+008.5.100 But you come to visit after all this time, and...
+008.5.101 The thing is...
+008.5.103 No, no, I know without your telling me.||It's about the Rayguard Empire, I'd wager...||It looks like the Imperials have been up to no good lately. A real nuisance...
+008.5.141 ...By the way.||Looking at you lot, even this old geezer feels like swinging a sword again for the first time in a while.||Meeting here must be some kind of fate. Since we're at it, why don't you take me along with you?
+008.5.104 Still, those people from the Rayguard Empire...||It looks like the Imperials have been up to no good lately. A real nuisance...
+008.5.105 That's reassuring.
+008.5.106 <9:7> has joined you!
+008.5.107 Hey. We ain't got time to take it easy.||Even while we're standin' here, Langrisser might be fallin' into the Empire's hands.
+008.5.139 What? Langrisser? You mean the holy sword Langrisser?
+008.5.140 Yeah, that's about the size of it. Anyway, I can tell ya the details while we walk.||Let's go, everyone.
+008.5.108 Let's hurry! The Empire might be after Langrisser, too.
+008.5.109 This place is gonna be your grave!
+008.5.110 Gwaaah! We can't lay a scratch on them...
+008.5.111 Lady <9:14>!
+008.5.112 We're completely beaten...
+008.5.113 I don't wanna die yet...
+008.5.114 Gaah!
+008.5.115 Let's go! Kill them all!
+008.5.116 C-curses...
+008.5.117 It's time for you to die!
+008.5.118 S-strong... You're so strong...
+008.5.119 Charge!
+008.5.120 Why...? Why can't we win...?
+008.5.121 Cover Lady <9:14>! Charge!
+008.5.122 Nwoooh, damn it!
+008.5.124 Phew... It looks like I can finally take a breather.
+008.5.125 Teacher!
+008.5.126 Oh, <9:3>! Has your swordplay gotten any better?
+008.5.127 Yes! Since you're here, Teacher, please watch how I fight.
+008.5.128 Hmm. I was just getting tired. It's the first time I've fought in ages.||I'll take a good, long rest...
+008.5.129 It's tiring, fighting for the first time in ages.||I think I'll rest for a while.
+008.5.130 You're good! But you shall not pass!
+008.5.131 That's awful! How could you do such a thing?!
+008.5.132 I'd heard that <9:14> was a ruthless general who would use any means to win, but this...
+008.5.133 What good will that do?! Stop it at once!
+008.5.134 Ah ha ha ha!||Where do you think you are? This is a battlefield.||Only the strong survive on a battlefield... Those without power have no right to live.
+008.5.135 Don't you think so? You there, red-haired boy.
+008.5.136 Power is for protecting the weak!||Someone like you has no right to talk about power!
+008.5.137 My, my, what a spirited boy.||Well, never mind. I'll just send the lot of you on to the next world together!
+008.5.143 I just can't get to sleep...
+008.5.144 Ah! Elwi... in?
+008.5.146 <2>...||I'm sorry. This late at night...
+008.5.147 Never mind that. What's wrong? Calling me out to a place like this?
+008.5.148 U-um...
+008.5.149 Huh?||Sorry, I didn't catch that.
+008.5.150 <2>...||Wh-what do you think of me?
+008.5.151 (...!!)
+008.5.152 When I think of you, <2>, my heart feels so full...||I wanted to tell you how I feel...
+008.5.154 I'm sorry...||...I'm bothering you, aren't I...?
+008.5.155 I love you, <9:1>.
+008.5.156 I'm sorry...
+008.5.157 I don't know...
+008.5.158 That's not true! I just looove you, too!
+008.5.159 <2>!
+008.5.160 <9:1>?
+008.5.161 I'm sorry. The tears won't stop...
+008.5.163 Yahooey!
+008.5.165 <9:1>...||I'm happy you feel that way, but I don't care for you one little bit, y'know.
+008.5.166 Oh, no... Boo-hoo-hooey...
+008.5.168 (Grin.)
+008.5.169 I don't really know what to say, it's so sudden.||Could you give me a little more time?
+008.5.170 Okay... I understand...||I'll be waiting...
+008.5.171 Well, let's get some rest.
+008.5.172 Yes...

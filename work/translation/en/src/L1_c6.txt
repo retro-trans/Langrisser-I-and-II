@@ -1,0 +1,22 @@
+000.6.002 <5>• <2> dies
+000.6.003 <5>• Ledin joins up with Narm
+000.6.004 <5>• Defeat all enemies
+001.6.003 <5>• Chris escapes through the
+001.6.004 <5><5>gate at the upper left
+003.6.003 <5>• Ledin survives for
+003.6.004 <5><5>16 turns
+004.6.003 <5>• Defeat Lance, the Black Knight
+005.6.003 <5>• Defeat Zeld, the occupier
+006.6.003 <5>• Defeat Bernoulli
+007.6.003 <5>• Defeat Lord Zaldaf
+008.6.003 <5>• Ledin reaches the start of
+008.6.004 <5><5>the highway on the map
+009.6.003 <5>• Defeat Kirchner
+010.6.003 <5>• Ledin reaches the stairs
+010.6.004 <5><5>on the top floor
+011.6.003 <5>• Defeat Digos
+014.6.003 <5>• Defeat the dragons
+016.6.003 <5>• Defeat every enemy
+016.6.004 <5><5>except Bozel
+017.6.003 <5>• Defeat Nagya
+018.6.003 <5>• Defeat Nicolis

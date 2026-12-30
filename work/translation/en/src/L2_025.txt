@@ -1,0 +1,63 @@
+025.5.000 It's an enemy interception force! Their ships are faster than ours, so we can't get away!
+025.5.011 It's true, bowing my head to the army of darkness doesn't suit me.||But His Majesty's last wish was that we should serve <9:22> after he was gone...||If it weren't for that, I'd never follow the likes of them!
+025.5.001 Let's fight them! There's no other way!
+025.5.002 Now, boys! I won't let you go any farther!
+025.5.003 <9:14> of the Ice Dragon Navy! Are you here to avenge <9:21>?
+025.5.004 Not really, no!||It's just that it's a problem for us if you go to Velzeria.||So you're going to die right here!
+025.5.005 We can't let that happen.||We have to find <9:22> and stop the revival of Alhazard!
+025.5.006 I'm telling you, that's the problem!
+025.5.007 Now, a battle on the water is what the Ice Dragon Navy does best! Kill every last one of them!
+025.5.008 Yes, ma'am! Leave it to us!
+025.5.009 This is the end for you!||Don't think you'll ever set foot on land alive again! Ah ha ha ha!
+025.5.010 Why?! Why would you do anything to help <9:22>?!
+025.5.012 That's crazy! You'd follow the army of darkness for the sake of a dead man's last wish?!
+025.5.013 I don't need to answer you any further!||But let me just tell you that we'll have the last laugh.
+025.5.014 <2>! There's no time to waste!||If we don't hurry...
+025.5.015 I know!||The Ice Dragon Navy, just when we have to hurry. What bad luck.
+025.5.016 You lot! What do you think you're doing, letting the enemy aboard so easily?!
+025.5.017 I'm very sorry!
+025.5.018 We'll strike back at once!
+025.5.019 Push them back!
+025.5.020 Boy! You've done well to make it here!||But I wonder how long that devil's luck of yours will hold out.
+025.5.021 Don't take me lightly!
+025.5.022 Is this as far as I go...?
+025.5.023 They got me... They really are strong...
+025.5.024 I can't go on... I'm worn out...
+025.5.025 Oh no! How careless of me!
+025.5.026 Damn it! To think I'd lose a battle on the water...
+025.5.027 Ugh... My old ailment...
+025.5.028 Oh no?! And with my father's art of war...!
+025.5.029 Don't you relax just because I'm the only one left.||I'll show you what a general of the Empire is really made of!
+025.5.030 Count yourself lucky that you get to die by my hand!
+025.5.032 Gyaaaah! H-how can I... so beautiful...||die out... on the sea... like... this...
+025.5.033 <9:14> of the Ice Dragon Navy... She was a tough opponent...
+025.5.034 Hey! Look at that! I can see land!!
+025.5.035 Land! I can see land!
+025.5.036 We've made it to Velzeria.
+025.5.037 It looks like we've made it to Velzeria...
+025.5.038 So we're finally going into the enemy's stronghold.
+025.5.039 I doubt the enemy will just let us pass, either.||From here on, we'll have to brace ourselves.
+025.5.040 Everyone... Velzeria is right in front of us! Don't let your guard down!
+025.5.041 You're all going to die here!
+025.5.042 Lady <9:14>!
+025.5.043 Aah! Oh no!
+025.5.044 Ah...
+025.5.045 There's no need to be in such a hurry to die...
+025.5.046 Hee hee hee... However you hurry, you can't stop the revival of Alhazard...
+025.5.047 The enemy can't move the way they want to.||Use your mobility, and strike them where they're weak!
+025.5.048 Yes, ma'am! Leave it to me!
+025.5.050 I'll feed you to the sharks!
+025.5.052 Lady <9:14>! Gufh!
+025.5.053 Ugh! I'm falliiing!
+025.5.054 Th-they got me!
+025.5.055 I-I'm very sorry.
+025.5.056 I'll protect Lady <9:14> myself!
+025.5.057 C-curses...
+025.5.058 For Lady <9:14>'s sake, I'll throw this life away!
+025.5.059 S-strong!
+025.5.060 Y-you're pretty good...
+025.5.061 The battle is already decided. There's no point in fighting any more!
+025.5.062 Hah! Don't be stupid, boy!||There isn't a general in the Empire who'd sacrifice only her soldiers' lives, and then live on in shame herself!
+025.5.063 <9:21> is already dead!||There can't be any point in going on with a battle you can't win!
+025.5.064 And I'm telling you!||To revive Alhazard was His Majesty's will!
+025.5.065 What do you mean?||Now that the emperor's dead, why do you need Alhazard?

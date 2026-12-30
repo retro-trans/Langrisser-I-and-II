@@ -1,0 +1,63 @@
+065.5.001 There is no need to worry. I never thought that boy would go so far.
+065.5.016 How dare you kill <9:13>!||I'll bring up the rear in <9:13>'s place! We'll slaughter them all!
+065.5.018 Not yet! Don't let your guard down yet!||We have to buy time for His Majesty and the others to escape!
+065.5.020 Just a little more... If I can buy just a little more time, they won't be able to follow us...
+065.5.023 Is this all right, <2>? If we take this long, we'll lose sight of the emperor!
+065.5.025 Oh ho ho ho! Playtime is over now! Bye-bye, boys!
+065.5.029 They've broken through at the bridge?! Please hurry, Your Majesty!
+065.5.032 Boy! I won't let you go any farther!
+065.5.033 Are you all right, <9:13>? You seem to be having a lot of trouble.
+065.5.034 Hmph! I am not!
+065.5.035 Don't push yourself. Fighting suits me better than running around, too.
+065.5.036 ...Thank you.
+065.5.037 Don't mention it!
+065.5.038 It looks like <9:14>'s staying, too.
+065.5.039 So we have to take on <9:14>, and not just <9:13>.
+065.5.040 It'll be all right! We've got Langrisser, after all!
+065.5.052 Forgive me, <9:13>. I leave the rest to you.
+065.5.054 Forgive me, <9:14>. I leave the rest to you.
+065.5.055 Please rest easy.
+065.5.058 There is no need to worry, Your Majesty. In the name of the Ice Dragon Navy, we will finish them off without fail!
+065.5.062 Someone! Get His Majesty somewhere safe, quickly!
+065.5.064 <9:12>, take care of His Majesty.
+065.5.065 <9:12>, take care of His Majesty.
+065.5.067 Go on ahead, <9:12>! Secure the road for His Majesty!
+065.5.068 Go on ahead, <9:12>! Make the road safe for His Majesty!
+065.5.069 Heh. I meant to do that without being told.||I leave the rest to you...
+065.5.070 I'd expect no less of you, to catch up with us...||But I won't lose!
+065.5.074 Tch! <9:14>... I leave the rest to you...
+065.5.075 Right, leave it to me, and hurry up and fall back.
+065.5.078 General <9:14>, I pray for your success in battle!
+065.5.079 I don't mean to be beaten so easily. Never mind me, take care of His Majesty!
+065.5.086 Ungh, th... this is nothing...||I'm... General <9:13>... of the Flame Dragon... Army...||Uh... kuhh... Eliza... Take care of... our daughter... ...
+065.5.087 <9:13>! ...Pushing yourself like that, you fool!
+065.5.088 I won't let you do any more! You'll fight me!
+065.5.141 They got Lord <9:13>! Work with General <9:14> and avenge him!
+065.5.089 They got Lord <9:13>!? Let's work with General <9:14> and avenge him!
+065.5.091 ...Forgive me.
+065.5.092 We shall not forget you...
+065.5.093 Now, <9:13>. Let's give these boys their punishment!
+065.5.094 Right! Cover me well!
+065.5.095 Come on! You go, too!!
+065.5.096 Y-yes, ma'am!
+065.5.097 Prepare yourself, boy. I'm going to avenge <9:13>!
+065.5.098 Now! Here I come!
+065.5.101 Now, I'll give you plenty of punishment!
+065.5.102 You won't get away! Prepare yourself!
+065.5.103 <9:14>!
+065.5.104 I'm sorry... ...<9:13>... For being so useless...
+065.5.105 I'll avenge you. Sleep in peace...
+065.5.106 ...Yes.
+065.5.108 I won't forgive you, you brats! I, <9:13>, will strike you down!
+065.5.109 Kuhh!||...With this wound... I don't think... I can be saved...||...Everyone... Take care of... His Majesty...
+065.5.110 <9:14>, you fought splendidly...||I shall not let the time you bought us go to waste...
+065.5.115 You and His Majesty built this Empire together. So you protect it well.||We'll manage here somehow.
+065.5.134 Hah hah! So now I'm the only one left to defend this place!||But you know, boy. I can't run away!
+065.5.135 Why? Why do you go so far to fight?
+065.5.136 Being a general is hard, too. Show weakness just once... Let them look down on you, and you're finished.||And all the more so when you're a woman...
+065.5.137 You'll wear yourself out, being on edge like that!
+065.5.138 I feel at ease now. I don't have to put on a show any more.
+065.5.140 Now! Let's have our last battle!
+065.5.144 Farewell, General <9:13>... General <9:14>...
+065.5.145 So that's the end of the Rayguard Empire's Flame Dragon Army, and the Ice Dragon Navy, too.
+065.5.146 The fierce general <9:13>. The clever general <9:14>...||They died like true warriors.

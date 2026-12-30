@@ -1,0 +1,111 @@
+061.5.000 The enemy's caught up! They've come alongside!
+061.5.001 On the pride of the Ice Dragon Navy, drive them back!
+061.5.002 This is the end of the Empire!
+061.5.003 You can't run any more! Or do you want to jump into the sea?
+061.5.004 I think it'd be a little hard to swim in armor!
+061.5.005 So <9:13> has fallen... They are quite good.
+061.5.006 His Majesty has been put to sleep with medicine for his treatment...||If they attack us now, we won't last a moment.||...<9:18>! We'll hold them here!
+061.5.007 Yes, Lord <9:12>!
+061.5.008 Don't you butt in! Even <9:13> put his body on the line! The Ice Dragon Navy will take them on!||<9:15>! While I'm holding them off, you think of how to get out of here!
+061.5.009 ...Hm. Leave it to me.
+061.5.010 I'm not letting you get away again!
+061.5.011 It isn't my way of fighting, but if we're buying time, it can't be helped.||There's no need to force yourselves to make the first move! Match whatever the enemy does!
+061.5.012 Understood!
+061.5.013 The rest of you, go for the enemy's weak spots, and slow them down!
+061.5.014 We'll at least give their front line a beating!
+061.5.015 ...Take care of His Majesty, <9:15>.
+061.5.016 This has turned into a hard fight...
+061.5.017 Lady <9:14>! We've just come back from scouting!
+061.5.018 Hrmm, what's this?!
+061.5.019 You've come back at a good time!||You men attack them from behind!
+061.5.021 Damn it! Reinforcements, at a time like this?!
+061.5.022 It's about time for them to come for us.||But we might not last that long...
+061.5.023 It's about time for them to come for us.||If things keep going this well, it looks like we'll manage to hold out.
+061.5.024 I have kept you waiting, <9:14>. You have done well to hold out this long. We are ready.
+061.5.025 Ah ha ha ha! So it was worth all the effort.||I had fun, boys! Now go and play in the water by yourselves!
+061.5.112 O you who govern time and space...||By our ancient covenant, carry these people to that place...
+061.5.026 <2>. By the time you get back to the continent, I shall be waiting with a great force.||I look forward to that day.
+061.5.027 Damn it! Did we take too long...?!
+061.5.028 <9:14>! This is the end for you, too!
+061.5.029 Hah! Don't get cheeky with me!||I can't afford to die yet!
+061.5.030 For me to be beaten...
+061.5.031 Uwah! They got me...
+061.5.033 Eek!
+061.5.034 GUOOH!
+061.5.035 GUACK!
+061.5.036 This is payback, <9:12>!
+061.5.037 <9:12>. I really do not want to fight you... Surrender!
+061.5.038 ...So we have to fight after all.
+061.5.039 Kh, my strength...
+061.5.040 I-I can still fight...!
+061.5.041 <9:1>! Don't push yourself! Fall back!
+061.5.042 ...All right. If that's what you want...
+061.5.043 Wh... when did you...?
+061.5.044 Hrm, this is bad!
+061.5.045 So what are we going to do, <9:15>?
+061.5.046 We have no choice but to use the spell of transference.
+061.5.047 Doesn't that put a strain on the body?||It might be a little hard on His Majesty right now.
+061.5.048 Thanks to the treatment, His Majesty has recovered a good deal.||He has always had a strong body. He should be able to bear it now.
+061.5.049 Either way, there is nothing else we can do.
+061.5.050 You're right. It's the only way we've got. We'll just have to try it.
+061.5.051 That is how it is. Then I shall begin...
+061.5.052 Right. I'm counting on you.
+061.5.053 This is bad, <2>! They mean to get away by teleporting!
+061.5.054 They mean to get away by teleporting?!
+061.5.055 It looks like it's going to take a while before everyone's away.||I suppose it can't be helped...
+061.5.056 Now, <9:12>. It is your turn.
+061.5.057 Please send <9:18> first. I don't mind going later.
+061.5.058 But, Lord <9:12>!
+061.5.059 Go on ahead and protect His Majesty. That is an order...
+061.5.061 Now, <9:18>. You are next.
+061.5.062 Now, I wonder how long I can hold out...||...Heh, this isn't like me. All right! We'll fight as if we meant to wipe them out!
+061.5.063 <9:12>. It is your turn.
+061.5.064 Won't you send the other soldiers before me? I can still fight well enough.
+061.5.065 You cannot have forgotten your duty.||You are the captain of the Blue Dragon Knights, the guard that protects His Majesty.||If you do not protect him, who will carry out that duty? <9:18> is not strong enough for it yet.
+061.5.067 Go, <9:12>. I will hear no objections.
+061.5.068 ...All right. Send me.
+061.5.069 I have kept you waiting, <9:14>. I shall send you with my spell at once.
+061.5.070 Hah! What kind of joke is that?!||You must be about out of strength for spells by now! If you've got enough left to send me, then go yourself!
+061.5.071 A strategist is always supposed to stick by His Majesty's side, isn't he?||You said much the same to <9:12>, so you must know what you should do.
+061.5.072 A strategist is always supposed to stick by His Majesty's side, isn't he?||If you aren't there, who's going to do it?
+061.5.073 ...Forgive me... As soon as I have restored my magic, I shall come for you...
+061.5.074 Now, with that nag out of the way, it's time I got serious!
+061.5.075 Ungh... This is bad. I must hurry...
+061.5.109 Nnngh, at least let me take His Majesty, <9:12> and <9:18> with me...
+061.5.110 Nnngh, at least let me take <9:12> and <9:18> with me...
+061.5.111 Nnngh, at least let me take <9:12> with me...
+061.5.076 <9:14>. I leave the rest to you... I shall come for you, without fail...
+061.5.077 Why did you come before me? If you hadn't, I wouldn't have had to use my sword...
+061.5.078 <2>! I won't let you lay a hand on His Majesty! Prepare yourself!
+061.5.079 What's the matter? You're wide open! Is that all you've got, <2>?!
+061.5.084 Lady <9:14>, I'm so... sorry...
+061.5.085 You're going to die, boy.
+061.5.086 I can't afford to die until <9:15> has sent everyone off!
+061.5.087 General <9:14>!
+061.5.088 Kh! We'll never make it in time...
+061.5.089 Ah ha ha ha! You fools! What are you looking so pale for?! I've got plenty left in me!
+061.5.090 <9:15>! What are you doing?! Hurry up and go!||Do you mean to let my fight go to waste?
+061.5.091 ...Hm. I shall hurry...
+061.5.092 O you who govern time and space...||By our ancient covenant, carry me and those whom I wish to that place...
+061.5.093 Kh... kuhah... This... isn't like me...||Dying so that my comrades can get away...||...But... maybe it's all right... just this once, at the end...||...I expect that bald <9:13>'s in hell, too... Maybe this time I'll become... the queen of hell... ...
+061.5.094 So that's the end of the Ice Dragon Navy, too...
+061.5.095 We've got no time to catch our breath. We have to go after the ones who got away by magic!
+061.5.096 But where did <9:21> and the others go?
+061.5.113 There is no need to worry. I have an idea of where they went, from the spell that <9:15> chanted.
+061.5.097 Do you know where it is?
+061.5.114 The Empire has fled to Twin Castle.||Long ago, a king possessed by the power of Langrisser lived in that castle...
+061.5.098 Twin Castle...||I think that was the royal castle of the Dalsis Empire.
+061.5.099 That's where this ship is headed. Let's hurry!
+061.5.100 You're right.||There's no need to give them any more time.
+061.5.101 All right! We're heading for Twin Castle!
+061.5.102 And I was unbeatable on the water...!
+061.5.103 T-to the likes of you...
+061.5.104 My cavalry...
+061.5.105 I won't let you touch His Majesty with your filthy hands! Here I come!
+061.5.106 Uguhahh! To lose to the people of darkness...
+061.5.107 Are we just not in the same class...?
+061.5.108 Why can't I win...?
+061.5.115 O you who govern time and space...||By our ancient covenant, carry this one to that place...
+061.5.116 ...Right. I'll be waiting, so don't let me down.
+061.5.117 O you who govern time and space...||By our ancient covenant, carry my own body to that place...
+061.5.118 I can't afford to die until <9:15> comes for me!

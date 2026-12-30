@@ -1,0 +1,415 @@
+{
+ "note": "Terms with one fixed rendering. Items, spells, classes and menu words: see the text groups 0, 2, 3 and classes.json.",
+ "terms": [
+  {
+   "kind": "place",
+   "jp": "エルサリア",
+   "en": "El Sallia"
+  },
+  {
+   "kind": "place",
+   "jp": "バルディア",
+   "en": "Baldea"
+  },
+  {
+   "kind": "place",
+   "jp": "ダルシス",
+   "en": "Dalsis / Dalsian"
+  },
+  {
+   "kind": "place",
+   "jp": "サルラス",
+   "en": "Salrath"
+  },
+  {
+   "kind": "place",
+   "jp": "カルザス",
+   "en": "Kalxath"
+  },
+  {
+   "kind": "place",
+   "jp": "エストール",
+   "en": "Estoll"
+  },
+  {
+   "kind": "place",
+   "jp": "エルスリード",
+   "en": "Elthlead"
+  },
+  {
+   "kind": "place",
+   "jp": "レイガルド",
+   "en": "Rayguard"
+  },
+  {
+   "kind": "place",
+   "jp": "ヴェルゼリア",
+   "en": "Velzeria"
+  },
+  {
+   "kind": "place",
+   "jp": "レイテル",
+   "en": "Raytel"
+  },
+  {
+   "kind": "place",
+   "jp": "ラール川",
+   "en": "Lahr River"
+  },
+  {
+   "kind": "place",
+   "jp": "ワール川",
+   "en": "River Whirl"
+  },
+  {
+   "kind": "place",
+   "jp": "エルラード",
+   "en": "Elrad"
+  },
+  {
+   "kind": "place",
+   "jp": "アンゼル",
+   "en": "Anzel"
+  },
+  {
+   "kind": "place",
+   "jp": "ヴァルク",
+   "en": "Valk"
+  },
+  {
+   "kind": "place",
+   "jp": "ツインキャッスル",
+   "en": "Twin Castle"
+  },
+  {
+   "kind": "place",
+   "jp": "死霊の森",
+   "en": "Forest of the Dead"
+  },
+  {
+   "kind": "place",
+   "jp": "イェレス",
+   "en": "Yeless"
+  },
+  {
+   "kind": "place",
+   "jp": "ライリム",
+   "en": "Lylim"
+  },
+  {
+   "kind": "place",
+   "jp": "闇の神殿",
+   "en": "Temple of Darkness"
+  },
+  {
+   "kind": "place",
+   "jp": "神々の遺跡",
+   "en": "Ruins of the Gods"
+  },
+  {
+   "kind": "group",
+   "jp": "光輝の末裔",
+   "en": "Descendants of Light"
+  },
+  {
+   "kind": "group",
+   "jp": "闇の末裔",
+   "en": "Descendants of Darkness"
+  },
+  {
+   "kind": "group",
+   "jp": "光輝の軍勢",
+   "en": "forces of light"
+  },
+  {
+   "kind": "group",
+   "jp": "闇の軍勢",
+   "en": "forces of darkness"
+  },
+  {
+   "kind": "group",
+   "jp": "青竜騎士団",
+   "en": "Blue Dragon Knights"
+  },
+  {
+   "kind": "group",
+   "jp": "炎竜兵団",
+   "en": "Flame Dragon Army"
+  },
+  {
+   "kind": "group",
+   "jp": "氷竜兵団",
+   "en": "Ice Dragon Navy"
+  },
+  {
+   "kind": "group",
+   "jp": "黒竜魔導師団",
+   "en": "Black Dragon Mages"
+  },
+  {
+   "kind": "group",
+   "jp": "光竜近衛騎士団",
+   "en": "Light Dragon Imperial Guard"
+  },
+  {
+   "kind": "group",
+   "jp": "帝国軍",
+   "en": "imperial army (lower case); the Empire; the Imperials"
+  },
+  {
+   "kind": "group",
+   "jp": "自警団",
+   "en": "militia (lower case)"
+  },
+  {
+   "kind": "title",
+   "jp": "闇の王子",
+   "en": "Prince of Darkness"
+  },
+  {
+   "kind": "title",
+   "jp": "光の巫女",
+   "en": "priestess of light"
+  },
+  {
+   "kind": "title",
+   "jp": "闇の巫女",
+   "en": "priestess of darkness"
+  },
+  {
+   "kind": "title",
+   "jp": "混沌の神",
+   "en": "god of chaos"
+  },
+  {
+   "kind": "title",
+   "jp": "光の女神",
+   "en": "goddess of light"
+  },
+  {
+   "kind": "title",
+   "jp": "黒騎士",
+   "en": "Black Knight"
+  },
+  {
+   "kind": "item",
+   "jp": "ラングリッサー",
+   "en": "Langrisser"
+  },
+  {
+   "kind": "item",
+   "jp": "アルハザード",
+   "en": "Alhazard"
+  },
+  {
+   "kind": "item",
+   "jp": "ダークロッド",
+   "en": "Dark Rod"
+  },
+  {
+   "kind": "item",
+   "jp": "ホーリーロッド",
+   "en": "Holy Rod"
+  },
+  {
+   "kind": "item",
+   "jp": "聖剣",
+   "en": "holy sword"
+  },
+  {
+   "kind": "item",
+   "jp": "魔剣",
+   "en": "demon sword"
+  },
+  {
+   "kind": "item",
+   "jp": "石板",
+   "en": "tablet / magic tablet"
+  },
+  {
+   "kind": "term",
+   "jp": "魔族",
+   "en": "demons"
+  },
+  {
+   "kind": "term",
+   "jp": "魔竜",
+   "en": "demon dragon"
+  },
+  {
+   "kind": "term",
+   "jp": "モンスター",
+   "en": "monsters (lower case)"
+  },
+  {
+   "kind": "term",
+   "jp": "波動",
+   "en": "waves"
+  },
+  {
+   "kind": "term",
+   "jp": "天界",
+   "en": "the heavens"
+  },
+  {
+   "kind": "term",
+   "jp": "指揮官",
+   "en": "Commander (capital, game term)"
+  },
+  {
+   "kind": "term",
+   "jp": "傭兵",
+   "en": "mercenaries"
+  },
+  {
+   "kind": "term",
+   "jp": "指揮範囲",
+   "en": "command range"
+  },
+  {
+   "kind": "term",
+   "jp": "転生の秘法",
+   "en": "spell of rebirth"
+  },
+  {
+   "kind": "unit",
+   "jp": "歩兵",
+   "en": "Infantry"
+  },
+  {
+   "kind": "unit",
+   "jp": "槍兵",
+   "en": "Lancers"
+  },
+  {
+   "kind": "unit",
+   "jp": "騎馬",
+   "en": "Cavalry"
+  },
+  {
+   "kind": "unit",
+   "jp": "飛兵",
+   "en": "Fliers"
+  },
+  {
+   "kind": "unit",
+   "jp": "水兵",
+   "en": "Sailors"
+  },
+  {
+   "kind": "unit",
+   "jp": "弓兵",
+   "en": "Archers"
+  },
+  {
+   "kind": "unit",
+   "jp": "僧侶",
+   "en": "Monks"
+  },
+  {
+   "kind": "joke",
+   "jp": "超であ",
+   "en": "Super Der"
+  },
+  {
+   "kind": "joke",
+   "jp": "聖酒ラングリッサー",
+   "en": "holy sake Langrisser"
+  },
+  {
+   "kind": "joke",
+   "jp": "飲み屋の末裔",
+   "en": "Descendants of Drunks"
+  },
+  {
+   "kind": "joke",
+   "jp": "芭留泥亜",
+   "en": "the Baldea (pub)"
+  },
+  {
+   "kind": "joke",
+   "jp": "宴会部長",
+   "en": "head of the party committee"
+  },
+  {
+   "kind": "joke",
+   "jp": "シンドO",
+   "en": "Shind-O"
+  },
+  {
+   "kind": "joke",
+   "jp": "K泉",
+   "en": "K-izumi"
+  },
+  {
+   "kind": "joke",
+   "jp": "肥D",
+   "en": "Hi-D"
+  },
+  {
+   "kind": "joke",
+   "jp": "F野",
+   "en": "F-no"
+  },
+  {
+   "kind": "joke",
+   "jp": "I塚",
+   "en": "I-zuka"
+  },
+  {
+   "kind": "joke",
+   "jp": "T良",
+   "en": "T-ra"
+  },
+  {
+   "kind": "joke",
+   "jp": "石D",
+   "en": "Ishi-D"
+  },
+  {
+   "kind": "joke",
+   "jp": "I田",
+   "en": "I-da"
+  },
+  {
+   "kind": "joke",
+   "jp": "松2",
+   "en": "Matsu-2"
+  },
+  {
+   "kind": "joke",
+   "jp": "T崎",
+   "en": "T-zaki"
+  },
+  {
+   "kind": "joke",
+   "jp": "T松",
+   "en": "T-matsu"
+  },
+  {
+   "kind": "joke",
+   "jp": "T山",
+   "en": "T-yama"
+  },
+  {
+   "kind": "joke",
+   "jp": "T村",
+   "en": "T-mura"
+  },
+  {
+   "kind": "joke",
+   "jp": "F沢",
+   "en": "F-zawa"
+  },
+  {
+   "kind": "joke",
+   "jp": "O庭",
+   "en": "O-ba"
+  },
+  {
+   "kind": "joke",
+   "jp": "S藤",
+   "en": "S-to"
+  }
+ ]
+}

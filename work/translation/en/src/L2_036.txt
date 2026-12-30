@@ -1,0 +1,160 @@
+036.5.072 <9:6>! I'll have you get out of our way!
+036.5.073 I cannot do that. I must not let you have Langrisser.||That is the mission of us of Kalxath. By rights, you should have been protecting Langrisser alongside us, but...||The princess is grieving, too... But now that it has come to this, we have no choice but to fight. I will simply carry out my mission!
+036.5.075 Clear the way!
+036.5.077 Take that!
+036.5.078 Sorry... They got me!
+036.5.079 Anyone who doesn't value his life, come and get me!
+036.5.080 Kh! I blew it!
+036.5.081 I'll thank you not to get in our way!
+036.5.082 How careless of me... It seems I pushed myself too hard.
+036.5.083 Now, here I come!
+036.5.084 My, what a handsome man.||If you can beat me, I wouldn't mind making you my pet.
+036.5.085 You've gotta be kiddin' me!
+036.5.086 Fall!
+036.5.087 Kh, oh no! Did I get too close?!
+036.5.088 You're an eyesore! Get out of my sight!
+036.5.089 Kh! I got a little too carried away.||...I'll leave the rest to you!
+036.5.090 Playing clever little tricks on us, are you?!
+036.5.091 I've gotta do <9:6>'s share, too...
+036.5.092 You can't win, even if you go on with this!||Why don't you just let us through?
+036.5.093 Nah, ya never know. Not till we drop this bridge!
+036.5.094 Raaah! I can't let ya through here!
+036.5.095 <2>. I never thought you'd join the Empire...
+036.5.096 <9:8>...
+036.5.097 Well, never mind. We've all gotta go our own way. Now, here I come!
+036.5.098 Not yet? Can't ya drop the bridge yet?
+036.5.099 A little longer. Please wait just a little longer!
+036.5.100 Make it quick... At this rate, we're in trouble.
+036.5.101 <9:8>!
+036.5.102 Sorry! It's my fault...||Now that they've crossed the bridge, the plan's a failure! We're pullin' out, boys!
+036.5.103 Ugh... Damn it! So it was too much for me on my own.||Engineers! The plan's a failure! We're retreatin'!
+036.5.104 Kh, not bad, <2>...||It won't go like this next time... Retreat, boys!
+036.5.106 Impressive. You are everything I took you for.||Let us go on joining our strength for the Empire's sake.
+036.5.107 This was for the best...||But what is it that I'm fighting for?
+036.5.108 To end the war soon
+036.5.109 For mighty power
+036.5.110 I don't really know
+036.5.125 <9:14> has joined you!
+036.5.111 That's right.||Because unifying the continent under the Empire is the shortest way to end the war.
+036.5.168 Exactly, <2>.||And for that, we must first get our hands on Langrisser before they do.
+036.5.112 You're right.||You helped the Empire because you wanted to end the war, <2>.
+036.5.113 Now, let's go! To look for that legendary holy sword.
+036.5.114 With mighty power, we can unify this continent and get rid of war.||Then it's only natural to help the Empire, which has such a strong army.
+036.5.115 That's right. The Empire is strong, no doubt about it.||For weaklings who can't do anything to go picking fights and dragging out the war... that's just stupid.
+036.5.169 And if we get Langrisser...
+036.5.170 ...That's right.||If we get Langrisser before they do, the war won't be drawn out.
+036.5.116 ...I don't know. Why am I fighting, even to the point of making enemies of my friends...?||I joined the Empire, but I still can't see what it is that I should do. If I go on like this, I'll...
+036.5.117 But listen. If the Empire wins this war, there'll be no more war.||It'll be the world without war that you wished for, won't it?
+036.5.118 But once we of the Empire pacify the continent, there will be no more war.
+036.5.119 Oh?||What's this, what's this?! There's nothing left for me to do?
+036.5.120 <9:14> of the Ice Dragon Navy...
+036.5.121 Hm? Who's that?
+036.5.122 So you're <2>. I've heard about you.||I'm <9:14> of the Ice Dragon Navy. I was told to come and help you all, but it looks like there was no need.
+036.5.123 No, it's reassuring to have another ally. I'm glad to have you with us!
+036.5.124 Nice to meet you, boy.
+036.5.126 ...Oh, before we go!||I found a strange entrance. What should we do about it?
+036.5.127 Will you explore it?
+036.5.128 Actually, I found a strange entrance a little while ago.||There may be something there that'll help the Empire. Let's go in!
+036.5.129 ...No. Right now, getting Langrisser comes first.||Let's forget about this place.
+036.5.130 Come and get me, if you're coming!
+036.5.131 I'll protect... Captain... <9:8>...
+036.5.132 I'm on my way to intercept the enemy.
+036.5.133 Don't get caught when the bridge falls!
+036.5.135 You won't get through here! If you want to pass, you'll have to beat me!
+036.5.136 Captain <9:8>. I leave the rest to you...
+036.5.137 Kh... I won't let your life go to waste.
+036.5.138 I have to protect Captain <9:8>!
+036.5.139 We won't let you have Langrisser!
+036.5.140 H-hurry... Hurry, the bridge...
+036.5.141 Even if it costs me my life, I won't let you go any farther!||Here we go! Charge!
+036.5.142 I can't let them get past here!
+036.5.143 Charge!
+036.5.144 Gahh...
+036.5.145 Attention, all flying units!||Attack from the sides of the bridge and hold back the imperial army! Let's go!
+036.5.148 I will show you the power of the Kalxath fliers!
+036.5.149 I never wanted to make an enemy of one such as you.||...But I suppose this is what war is.
+036.5.150 Gufh!||Forgive me, <9:8>. I was no help to you at all...
+036.5.151 <9:6>! Are ya all right?!||You've bought us plenty of time! Don't push yourself, just fall back!
+036.5.152 Forgive me... my friend. I will repay this debt someday, without fail!
+036.5.153 Hurry! Follow Lord <9:6>!
+036.5.154 Rot in this valley!
+036.5.156 Me, of all... Gah...
+036.5.157 Curse you! You're pretty good!
+036.5.158 I won't let you go any farther!
+036.5.159 Th-that's... the imperial army... for you.
+036.5.160 Strong! They're too strong...!
+036.5.161 Kh, they're strong...
+036.5.162 Don't push yourself! They're tough customers!
+036.5.163 ...Damn it all... Now I'm the only one left...||But I can't give up! The operation goes on to the end!
+036.5.164 Yes, sir! We'll give it everything we've got, too!
+036.5.166 Now, <2>! Come and get me!
+036.5.167 Damn it! Did they get the interceptors?||So the rest of us have to manage on our own. ...This is gonna be tough.
+036.5.172 ...It's true... You're right...
+036.5.173 What? Reinforcements?
+036.5.174 <9:8>! Has the bridge not fallen yet?
+036.5.175 Sorry. They attacked before we could finish the job!
+036.5.176 We will hold them up. In the meantime, please drop the bridge.
+036.5.177 I owe ya one!
+036.5.179 Leave the flying units to me! With my High Elves, they'll be easy to beat!
+036.5.180 Hmm...! It seems we'd better not go near that woman.
+036.5.181 All right, let's go! To get the legendary holy sword!
+036.5.000 Sheesh, <2>'s just hopeless!
+036.5.001 <9:8>! You mustn't speak so badly of him.||He must have his own way of thinking, after all...
+036.5.002 It is no use grumbling over what is past.||Now is the time to think of how to keep Langrisser safe from the Empire.
+036.5.003 That's right!||You know what'll happen if the Empire gets Langrisser, don't you?!
+036.5.004 All right, don't get so mad! I know that much.
+036.5.005 But this is a problem. How do we stop the Empire from heading for Baldea...?
+036.5.006 ...I have a good idea.||The shortest way to Baldea is across the Lylim Valley.||And the only way to cross it is by the suspension bridge.
+036.5.007 <9:6>! You don't mean...
+036.5.008 At the very least, it will buy us time.||In the meantime, if the princess and I split up and gather soldiers, we can put together a force to head for Baldea.||The question is who will lead this operation...
+036.5.009 <9:8>!?
+036.5.010 ...Hmph, just leave it to me.||If you two've got your hands full, then I've gotta do it, right?
+036.5.011 B-but...
+036.5.012 ...Don't worry about it. You and me go way back, don't we?
+036.5.013 I am in your debt, <9:8>...
+036.5.014 Hey, can't ya drop the bridge yet?
+036.5.015 Well, it's sturdier than we thought. It's taking longer than planned.
+036.5.016 If we don't hurry, the Imperials'll be here!
+036.5.017 <9:12>. Is it far to Baldea Castle?
+036.5.018 Hm...||We don't know exactly where it is yet, but we have a rough idea.
+036.5.019 So by the time we get there, this <9:18> fellow will have found it.
+036.5.020 Exactly. And for that, we must first cross this bridge.
+036.5.021 Captain <9:8>! The imperial army is here!
+036.5.022 Damn it! They're here already?!||Engineers! Get a move on!
+036.5.023 Ah, this is bad! They're trying to wreck the bridge!
+036.5.024 Tch! A clever trick!||If they drop it, we'll have to go the long way around.
+036.5.025 We can still make it. Hurry, everyone!||<9:19> and the others are after Langrisser, too! We've got no time for a detour! We'll cross the bridge in one go!
+036.5.026 There are fewer of the enemy than I thought. Let's scatter them before the bridge gets dropped.
+036.5.027 All right, we're breaking through!
+036.5.028 Here they come! Get ready to meet 'em!
+036.5.029 Leave it to us!
+036.5.030 Keep wreckin' that bridge while we hold off the enemy!
+036.5.032 If we don't cross here, <9:19> and the others will get Langrisser first.||We're getting across, even if we have to push ourselves a little!
+036.5.033 We may be short of time, but haste is dangerous.
+036.5.034 It'll be fine! All riiight, let's go!
+036.5.035 Engineers! How's the bridge comin' along?!
+036.5.036 I'm very sorry! It'll take a while longer!
+036.5.037 Yeah...? Get it done somehow, before they get us!
+036.5.039 We, too, will hold up the enemy for as long as we can!||As soon as you're ready, drop the bridge!
+036.5.040 Thanks, <9:6>. I'm countin' on ya!
+036.5.041 Engineers! How's the job goin'!?
+036.5.042 A little longer! We've finished cutting all the support ropes!||Now there are only the main ropes left!
+036.5.043 All right! Get it over with, quick!
+036.5.045 Shouldn't ya be about done by now?
+036.5.046 We're cutting the main ropes now.||Two more, and it should fall under its own weight! Please wait!
+036.5.047 All right! All units, get away from the bridge! If ya stay there, you'll go down with it!
+036.5.048 While <9:8>'s force gets ready for the fall, my fliers will hold back the enemy!
+036.5.049 What's this? Are you still having trouble? You boys are hopeless.
+036.5.050 General <9:14> of the Ice Dragon Navy.
+036.5.051 ...? Who's that?
+036.5.052 A grown woman, boy.
+036.5.053 The lady general of the Ice Dragon Navy? At a time like this...! What a damn nuisance!
+036.5.054 Now, there's nothing to worry about now that I'm here!
+036.5.055 All right! Just a little more! Let's do our best, everyone!
+036.5.056 Are you the commander that <9:12> was talking about?||Then let's see what you can do right away. Now, give me my instructions.||I'll follow your orders!
+036.5.058 The job's done! Dropping the bridge!
+036.5.059 Ha ha ha! I win! So long, <2>!
+036.5.060 Kh! Everyone, take cover! You'll get caught in the fall!
+036.5.061 <9:8>.||You are a man of naval battles, and I asked you to carry out a plan like this. I am sorry.
+036.5.062 Nah, don't worry about it. You and me go way back, don't we?||More'n that, <9:6>, I'm glad we can fight side by side like this.
+036.5.171 We will put everything we have into holding up the enemy!

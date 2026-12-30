@@ -1,0 +1,130 @@
+043.5.000 Quickly! Hurry and strengthen our defenses!
+043.5.001 We're using every soldier in the castle to prepare.
+043.5.002 The Empire's got both Alhazard and Langrisser now, right?||I bet they'll come at this place with everything they've got. ...Have we got any chance of winnin'?
+043.5.003 We are not yet out of ways to fight.||But for them, we will need a great deal of preparation.
+043.5.004 This time, the Empire has moved faster than we expected, and we are not fully prepared.||But with all our strength gathered here, we should at least be able to take them down with us, even if they are the elite of the imperial army.
+043.5.005 !? It seems the imperial army is finally drawing near...
+043.5.006 Kalxath Castle. It brings back memories...||I never thought I'd be on the attacking side this time...
+043.5.007 Gwah hah hah!||Last time, because of you, I was made to retreat when I was just one step away.||But this time, I'll take Kalxath!
+043.5.008 If we take this place, the Descendants of Light will lose their stronghold.||Failure is not permitted. His Majesty bids us keep our wits about us.
+043.5.009 Hm hm, just leave it to me!
+043.5.010 In addition, one of the aims of this mission is to capture the girl <9:1>.||If that girl should lose her life by mistake, the operation is a failure. Remember that.
+043.5.011 Capture <9:1>?
+043.5.012 Yes. It is to draw out the true power that lies hidden in Alhazard.||The seal that the light placed on the demon sword can only be broken by that girl, the priestess of light.
+043.5.013 So that's the reason.
+043.5.014 So that's why the Empire's been after <9:1>.
+043.5.015 Yes.||I shall capture the girl and send her to Rayguard with a spell. I want you to clear away the enemy soldiers in my way.||So that I can get to that girl's side...||Then again, wiping out everyone but the girl would be one way, too...
+043.5.016 All right. Now, let's go, everyone!
+043.5.017 It's finally started...||But I never thought that <2>, who defended this castle with us, would become our enemy...
+043.5.018 Looks like <9:1>'s trying to get away.||We're in trouble if she does. Hurry, let's go after her!
+043.5.019 It looks like <9:1>'s trying to get away.||...But we can't let her go!
+043.5.020 That is my teacher for you. Has she noticed what we are after...?
+043.5.021 Should we go around to the back door and get there first...? Or else...
+043.5.022 Don't rush, <2>. You must also see how the battle is going.
+043.5.023 You're right. Let's make good use of our elite units and stop <9:1>.
+043.5.024 So now only you and I are left, <9:1>.||But if we give up here, Alhazard will be released.||To save this world from the rule of darkness, let us do our best to the end.
+043.5.025 I understand. I'll do everything I can, too.
+043.5.026 Oh no, did she get away?!
+043.5.027 I can't let them break the seal on Alhazard.||That's why I can't be caught... Goodbye, everyone... Goodbye, <2>.
+043.5.028 I won't kill you. But I can't let you go!
+043.5.029 Ahh... Why has it come to this...?
+043.5.030 It's to release the power of Alhazard! You're coming with me!
+043.5.031 Don't get in my way, <9:3>!
+043.5.032 No! I'll never fall back from here!
+043.5.033 Ugh! Will it end before we've broken the seal on Alhazard...?
+043.5.034 Sorry, they got me...
+043.5.035 That's the soldiers of Kalxath for you. To think they'd catch me off guard...
+043.5.036 Tch! The soldiers of Kalxath are better than I expected!
+043.5.037 ...Overdoing it is bad for my beauty. I'm falling back!
+043.5.038 Kh, curse you... It seems this castle hates me.
+043.5.039 Do not think that you can escape from me...
+043.5.040 <9:15>! You've got some nerve showin' your face here!
+043.5.041 Heh... As spirited as ever, I see.
+043.5.042 To think that I would have to withdraw here!||Now, for the operation to succeed, you must defeat every enemy but <9:1>...
+043.5.043 Leave it to us, <9:15>! The operation will succeed, no matter what!
+043.5.044 ...I am counting on you.
+043.5.045 <9:19>, get ready to escape, too!||If you're gone, we Descendants of Light will lose the one we rely on!
+043.5.046 ...I see. Very well.
+043.5.047 Let us go, <9:1>. Stay close to me.
+043.5.048 Now, <9:1>. There is no time. Let us hurry!
+043.5.050 I can't move any more... <9:1>, go on ahead.
+043.5.051 I won't let you have your way with Kalxath!
+043.5.052 How dare you do that to <9:6>!
+043.5.053 I'll turn the tables on you!
+043.5.054 Eeek!
+043.5.055 Princess!
+043.5.056 Sorry, <9:6>...||But if I stay, I'll only be a burden to everyone. I'll fall back for now...
+043.5.057 I can't let the imperial army get any farther! I'm goin' on a rampage!
+043.5.058 I can't leave it like this!||I'm gonna avenge <9:6>!
+043.5.059 Uwoooh! This is for <9:6>!
+043.5.060 Lady <9:19>, I'm sorry! I don't think I can fight any more...
+043.5.061 Sorry, <9:6>! I couldn't avenge ya...||But next time, for sure...
+043.5.062 A-at this rate...
+043.5.063 ...Princess! Please take <9:1> and Lady <9:19>, and escape from here!
+043.5.113 Are you telling me to abandon Kalxath Castle?
+043.5.064 A castle is nothing without its people. For now, you must withdraw, and prepare to strike back!
+043.5.065 But <9:6>!
+043.5.067 I will keep them out, even if it costs me my life!
+043.5.068 <9:8>! Please... Please look after everyone.
+043.5.110 ... All right...||I won't let your life go to waste. Don't worry about the rest, just fight to your heart's content!
+043.5.069 I-is this as far as I go...?
+043.5.070 ...Princess... Please take <9:1> and Lady <9:19>, and escape from here...
+043.5.071 Princess... Please take <9:1>, and escape from here...
+043.5.114 <9:6>! Are you telling me to abandon you all and run?
+043.5.072 I'm... done for. Princess, you must all withdraw for now... and prepare... to strike back.
+043.5.075 As long as you're alive, Princess, I have no regrets...
+043.5.076 <9:8>. Please... Please look after everyone...
+043.5.077 <9:6>...
+043.5.078 Glory to Kalxath! May true peace come to this world!
+043.5.079 Uwoogh! N-not yet...||We of Kalxath... to the likes of you... won't...
+043.5.080 K-<9:6>!
+043.5.082 ...Farewell... my friend.
+043.5.084 I'm sorry... <9:6>... It's my... It's all my fault...
+043.5.085 Everyone is fighting for me...||For everyone's sake, too, I can't be caught. ...I have to hurry!
+043.5.086 Eeeek!
+043.5.087 Is the girl dead? How could this happen?!
+043.5.088 Oh no! If <9:1> is dead, then the seal on Alhazard is...!
+043.5.089 Don't think you'll get into the castle that easily!
+043.5.090 I'll make you sorry you ever attacked our Kalxath Castle!
+043.5.111 If I fall, the castle's defenses are...
+043.5.112 Not here... I can't let them... break through the center...
+043.5.091 If you want to get into the castle, you'll have to beat me!
+043.5.092 I can't let you break through here, you see... You're going to die!
+043.5.093 My perfect magic... Gufh!
+043.5.094 So you've made it this far! But I won't let you go any farther!
+043.5.095 I still... I still have...
+043.5.097 If I'd known this would happen, I'd have trained harder...
+043.5.098 I can't let you pass!
+043.5.099 As if I'd flinch from a wound like this!
+043.5.100 Now, <9:1>. There's nowhere left to run. Come with me quietly.
+043.5.101 ...Why...? <2>, why have you changed?
+043.5.102 ...<9:1>.
+043.5.103 When we first met, you were so kind... You hated fighting...
+043.5.104 That hasn't changed, even now.||I'm helping the Empire because I want to end this age of war, even one day sooner.
+043.5.105 I can't believe that!||After all, if the Empire hadn't attacked, it was peaceful enough around here!
+043.5.106 Maybe it was, around here.||But on my travels, I've seen fighting all over this continent.||To get rid of it at the root, we need a powerful, unified nation!
+043.5.107 So you really have changed...||The person you used to be would have looked for a peace born from trust, not from power...
+043.5.108 There's no point in talking any longer. <9:1>, I'm taking you with me.
+043.5.115 For <9:15> to stand on the front line himself...||Ah! Could it be...?
+043.5.116 What is it, <9:19>?
+043.5.117 <9:1>, you must run, quickly!
+043.5.118 What?
+043.5.119 <9:1>. We are escaping from here. Hurry and get ready!||The Empire is not only here to take Kalxath. They invaded Kalxath in order to capture you, too!
+043.5.120 Me...?
+043.5.121 I believe <9:15>'s aim is to capture you, and have you break the seal on the demon sword.||Now, I will protect you as far as the back door. Hurry, we must escape!
+043.5.122 Now, <9:1>! Just a little farther!
+043.5.124 Leave the castle to us, Lady <9:19>, and please escape as well!
+043.5.125 ...Very well.
+043.5.126 ...I have to hurry, or everyone will have fought for nothing.
+043.5.127 Priestess of light, you shall come with me!
+043.5.128 No! Let me go!
+043.5.129 Stop this, <9:15>!
+043.5.130 <9:1>! I'm coming to save you!
+043.5.131 Heh heh heh... You cannot escape from me.||O you who rule over time and space, by our ancient pact, carry this one to yonder land...
+043.5.132 Th-they disappeared...? But where to?
+043.5.133 Phew, now the operation's a success.
+043.5.134 Now the seal on Alhazard can be broken.||I must go to the underground temple to perform the ritual.
+043.5.135 All right, there's nothing left for us to do here. Let's hurry and move out.
+043.5.136 "All that stomping about! I'm an earth spirit, and you're disturbing my nap!"||"Hm? What's that face for? Are you saying you want something?"
+043.5.137 "Greedy fellow! I can't stand people like you!"
+043.5.138 "...I'll give you this. Take good care of that unselfish heart. I'm going back to sleep..."

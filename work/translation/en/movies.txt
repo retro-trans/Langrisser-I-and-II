@@ -1,0 +1,227 @@
+# Subtitles of the movies. [movie], then: start end text (seconds of the clip's sound). "|" forces a line break; otherwise lines break by themselves.
+# No speech: MASAYA, PSOP, OP, S_11 (music and sounds), E_J (a laugh).
+[PR]
+0.3 5.2 Since the distant past, songs have told|of the legendary secret sword Langrisser,
+5.2 8.9 said to give boundless power|to whoever holds it.
+9.1 12.5 The greedy sought the sword...
+12.5 16.0 The good fought to protect it...
+16.0 20.8 Both staked their lives,|and much blood was shed.
+26.0 29.4 But now it had long been guarded|by the royal house of Baldea,
+29.4 33.4 descendants of an ancient hero.
+33.9 37.8 The time came, though,|for that peace to crumble.
+38.4 42.3 Digos, Emperor of the Dalsis Empire,|led out a great army
+42.3 47.9 and began his invasion of Baldea|to seize Langrisser for himself.
+48.3 51.6 With the legendary secret sword in hand,
+51.6 55.5 he dreamed of conquering the world.
+72.4 75.6 Across the ages...
+75.6 79.0 a cursed sword is now set free.
+[INT]
+2.2 5.2 It seems I have lost.
+5.7 11.7 But it is power that brings peace back|to a world at war.
+12.3 16.5 There is no way but unity by force!
+16.8 20.6 What meaning is there|in unity by force?
+21.8 27.1 All this war has done is|bring an ancient evil back to life!
+27.5 32.7 Hmph. With enough power,|any evil can be sealed away.
+35.0 37.0 Say what you like...
+37.7 42.7 In the end, you people|are the same as I am.
+42.8 47.3 Unity... by force...
+50.8 54.7 We won't become conquerors|drunk on power.
+55.0 57.0 Never.
+[ED]
+0.3 4.1 The underground temple is collapsing!|Hurry, we have to get out!
+17.3 23.3 "Foolish humans use the world's power|for their own selfish desires," was it?
+26.2 28.4 But hear me, Chaos.
+28.8 33.3 As long as each and every one of us|keeps justice in our hearts,
+33.3 35.8 the world will never be destroyed.
+36.4 39.0 It must never be.
+[OP02]
+11.2 13.1 This way, Your Majesty.
+13.6 15.6 Ah... That is...
+19.9 23.4 The demon sword Alhazard,|no doubt of it...
+24.6 27.1 Your Majesty, it is dangerous!|Please wait!
+27.2 28.8 Will His Majesty be all right?
+28.9 33.4 I do not know. They say that sword|chooses its own master...
+39.8 41.5 Do not worry.
+41.7 45.2 If I cannot take Alhazard in my hand,
+45.2 48.4 then I could never have hoped|to unite the continent.
+48.5 53.3 And I, Bernhardt, would not even be fit|to be your lord!
+57.8 59.9 Bernhardt, is it?
+60.3 65.0 You should be able to break|this loathsome seal of light.
+65.0 65.9 What?
+66.0 68.8 But first, let me ask you one thing.
+69.0 74.0 If you release me, great calamity|will come upon the land once more.
+74.0 76.1 Do you desire me even so?
+76.1 80.4 Laughable! Is this world not already|full of calamity?
+80.7 84.3 So I shall unite the continent|to cut calamity off at the root,
+84.3 86.4 and build an everlasting kingdom!
+86.4 90.0 Even if a sea of blood|is shed along the way?
+90.0 91.1 Of course!
+91.1 94.3 I shall bear that sin|and walk the path of conquest!
+94.3 96.2 Very well.
+[S_04]
+6.3 8.0 Elwin?
+9.1 10.8 Liana?
+11.8 13.4 Can't you sleep?
+13.6 15.2 Ah... yeah.
+15.6 17.4 Me neither.
+17.8 21.0 I've never been in a battle before.
+22.5 25.3 But you know, I was happy.
+25.5 26.8 Huh?
+27.8 30.9 Because you protected me, Elwin.
+30.9 33.1 That made me really happy.
+33.2 35.2 Ah!
+42.6 45.6 Thank you, Elwin.
+[S_05]
+7.8 9.8 Elwin...
+14.0 16.2 What's that?! The enemy?!
+17.0 18.6 What is it?
+18.9 21.1 Lady Liana, please run!
+21.1 23.3 It's the Imperial Army! Hurry!
+24.3 27.2 After her! Don't let her get away!
+28.9 31.6 And where might you be going...
+32.3 34.7 ...priestess of light?
+34.8 36.2 Egbert!
+36.3 39.8 Useless resistance will only|bring more harm to others.
+39.8 41.8 You understand, do you not?
+[S_06]
+3.7 5.0 What's this...?
+5.0 6.7 There is no need to be nervous.
+6.8 11.2 Everyone wants a glimpse|of our Empire's new hero.
+11.2 12.1 Let's go.
+12.1 13.9 Off you go!
+27.9 30.3 So that is...
+30.6 33.4 ...Emperor Bernhardt...
+[S_07]
+0.3 3.2 Holy sword blessed by Lushiris,|goddess of light and law,
+3.2 5.8 O Langrisser!
+5.9 9.2 At the end of long years,|darkness has filled the land.
+9.2 11.6 And so we seek the light.
+11.6 16.2 Break the seal on the light|that sleeps within us,
+17.2 23.2 and grant to this sword the power|of the light that sleeps within us!
+25.7 28.7 So this is the true Langrisser!
+31.2 33.4 Descendant of light,
+33.4 38.0 wield this sword and bring us|everlasting peace!
+[S_10]
+0.3 6.4 Langrisser, this is your last duty.|Seal the demon sword Alhazard's power!
+7.2 10.7 Darkness returns to light,|and light returns to darkness...
+10.7 14.6 Go back into that eternal cycle, Alhazard!
+15.0 17.4 Together with Langrisser!
+19.4 22.7 Farewell, Langrisser.
+31.5 33.2 Look!
+34.4 37.3 The sky's clearing...
+37.5 40.0 So now peace will return, right?
+40.9 46.3 That's right. We've finally been freed|from the nightmare of Alhazard.
+46.4 51.3 No, not yet. It's not as if fighting|has vanished from this world.
+51.3 54.4 You're right. Everything starts now.
+54.6 59.1 Yeah. That's why I'll keep traveling...
+59.3 63.0 to look for a better path,|one that I can follow.
+65.2 69.0 Humans are beings who take long years...
+69.0 72.3 and grow little by little,|are they not, Jessica?
+72.3 74.2 Yes, Lady Lushiris.
+74.3 81.0 Perhaps they no longer need Langrisser,|or even us gods.
+81.0 82.0 Oh, no...
+82.0 84.0 No, it is all right.
+84.0 88.8 I will quietly watch over their future|from here.
+89.1 91.5 What will you do, Jessica?
+91.5 95.7 You have already earned the right|to live in the heavens.
+95.7 98.8 Thank you, Lady Lushiris.
+99.3 104.0 But I would like to try living|with them a little longer.
+104.7 108.0 With those people I love so dearly.
+112.4 114.4 Lady Jessica!
+117.0 121.6 Yes... People will make|their own future.
+[S_12]
+2.8 4.3 You going?
+4.5 5.7 Yeah.
+5.9 8.3 You'll come back someday, right?
+8.8 11.6 Well, that I can't tell you.
+12.2 16.6 Sonya's dead, and my heart's|gone all empty.
+17.2 22.2 I don't even know how I'm supposed|to go on living from here.
+23.2 25.2 But you know...
+25.3 29.8 If even a guy like me can find something|on the road...
+30.3 33.0 When that day comes...
+[S_13]
+13.4 16.1 Fall back! Both sides, fall back!
+16.3 19.3 The Rayguard Empire is|taking charge of this battle!
+19.4 21.5 There will be no more fighting!
+21.5 23.0 Fall back!
+25.5 28.0 Until the continent's united...
+28.0 31.6 how much longer will|this pointless fighting go on?
+31.8 33.6 We can only believe.
+33.7 36.0 In our ideals.
+36.8 39.0 Ideals, huh...
+[S_14]
+1.4 4.4 Hmm, this is no good.
+4.4 11.9 Even with the best of magical science, Alhazard's power cannot be fully sealed.
+12.0 15.4 So we have no choice|but to guard it ourselves.
+15.4 16.3 Yes.
+16.3 19.8 Losing the priestess of light|has hurt us after all.
+19.8 21.3 Right, Elwin?
+21.4 22.7 ...Yes.
+27.6 29.5 The Empire is the guardian of peace!
+29.5 32.6 What do you mean by turning|your soldiers on that Empire?!
+32.6 35.8 Don't falter! Get Alhazard,|whatever it takes!
+35.8 38.4 I knew it! You people|are after Alhazard!
+38.5 42.6 As if we'd hand Alhazard over|to the likes of you! Go!
+42.8 44.9 More fighting is pointless!
+44.9 46.2 Fall back!
+51.2 54.8 The battles over Alhazard never end.
+55.3 59.0 Until the day people no longer need|the demon sword's power...
+59.1 62.0 our fight will not be over.
+[S_15]
+0.7 3.6 I can't feel any power in it anymore.
+4.0 8.2 It has lost the blessing of Lushiris,|the goddess of light.
+9.8 11.0 Bozel!
+11.1 15.8 Now that Langrisser has lost its power,|nothing can hold us back!
+15.8 19.2 Behold the true power of Alhazard!
+21.8 23.4 No...!
+23.9 25.8 Liana!
+28.6 30.6 The sun...
+31.1 34.6 Come on out, my brethren!
+34.6 38.4 This world belongs to us now!
+[S_16]
+1.3 2.7 Go!
+7.6 9.6 All right, it's over for you.
+9.7 11.7 Give up. It's no use fighting.
+11.9 15.2 Tch, no helping it. Hein!
+15.2 16.8 Got it!
+27.8 29.6 All right, we're heading back!
+29.6 31.2 Yeah!
+37.8 41.2 I see. You did well.
+41.8 44.7 So now every country|is under our control.
+44.9 47.8 The continent is united at last.
+48.2 50.0 Yes, King Elwin.
+50.0 54.0 There won't be any battles for a while.|Take a good rest.
+54.0 55.4 Sir!
+[S_17]
+1.0 6.4 We've reached the goal we longed for,|so why does it feel so empty?
+6.5 11.6 I know why.|Because you're not here, Liana.
+14.0 16.4 Elwin...
+17.6 20.7 Liana! How...?
+21.0 23.9 Thank you, Elwin.|You kept your promise to me.
+23.9 28.2 You brought peace to the world.
+28.3 31.0 You... You forgive me?
+31.0 33.2 There's nothing to forgive.
+33.2 35.8 But I... I did that to you...
+36.3 37.6 Liana...
+37.7 39.6 Don't say anything.
+39.6 43.2 I know how you feel.
+43.3 47.0 So go on down the path you believe in.
+47.0 50.0 Don't look back yet.
+56.2 58.1 Well, I have to go.
+58.1 61.2 Huh? Wait, Liana!
+63.0 67.6 Do your best, Elwin.|I'll always be watching.
+70.0 72.0 Don't go!
+75.5 77.4 I'll protect it.
+77.4 80.2 This world that you loved.
+82.3 85.4 So watch over me, Liana.
+[S_18]
+12.9 14.5 Hey, come over here!
+14.5 16.2 Liana...
+16.4 18.6 Excuse me, what is this place?
+18.6 20.1 Oh, this place?
+20.1 25.8 That young lady takes in war orphans|and looks after them, I hear.
+25.9 27.6 An orphanage, you might say.
+27.7 30.1 So young, too. You have to admire her.
+30.1 32.0 Hold still, now.
+32.3 35.7 I see... That's just like her.
+36.2 38.4 There, all done!

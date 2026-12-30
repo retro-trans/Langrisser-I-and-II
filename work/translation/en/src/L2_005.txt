@@ -1,0 +1,120 @@
+005.5.000 It looks like this is where the Dark Rod is.||There's no sign that <9:15> has come yet, but...
+005.5.001 You who trespass on forbidden ground. Leave this place at once.||This is a holy land that no one may violate. If you dare to enter, count your lives forfeit!
+005.5.002 Hm, what are these?
+005.5.003 Ancient guardians. ...The ones who protect the Dark Rod.
+005.5.004 Is that why even <9:15> couldn't lay a hand on it?
+005.5.005 I dunno... I don't think he's the kinda guy to give up over somethin' like this...
+005.5.006 Anyway, let's get the rod before <9:15> comes!
+005.5.007 Don't let your guard down, <9:4>. We're up against ancient magical creatures. Slack off, and we'll be the ones to fall.
+005.5.008 Still... I never thought that <9:15> was your apprentice, <9:19>...
+005.5.009 Before I underwent rebirth, he studied magic under me.||But little by little, he came to desire ever stronger magic.||Then he made <9:21> emperor and built up the Rayguard Empire.
+005.5.010 When His Majesty and I join our strength, founding a country is mere child's play...||And once the seal on Alhazard is broken, His Majesty will gain infinite power.||Then even the conquest of the continent can be made real.
+005.5.011 I now regret that I ever taught you magic...||But at the least, I will put an end to that ambition of yours with my own hands!
+005.5.012 Heh heh heh... Unfortunately, I must hurry and revive Alhazard.||I have no time to play with you.
+005.5.013 Boy! So this is where you were!
+005.5.014 General <9:13>?!
+005.5.015 I've been looking for you... I will have my revenge for <9:25>!
+005.5.016 Oh, honestly!||Not just the guardians. Now General <9:13> shows up, too.
+005.5.017 Not just the guardians. Now General <9:13> shows up, too...
+005.5.018 No use griping about it. We just have to beat them!
+005.5.019 So the power of mere guardians was not enough to defeat you, after all.
+005.5.020 <9:15>!
+005.5.021 But thanks to you, the barrier seems to have come undone. I suppose I ought to thank you.
+005.5.077 <9:15>.||You, of all people, should understand how dangerous the power of Alhazard is...
+005.5.022 Power can be controlled, if the one who uses it is great enough.||Is that not so, Lady <9:19>? ...Or should I still call you Teacher?
+005.5.078 You have been bewitched by power. I will not have you call me your teacher!
+005.5.076 Whaaat?! <9:15> was your apprentice, Teacher <9:19>?
+005.5.023 That's right...||Though he up and vanished right after Lady <9:19> was reborn...
+005.5.024 Heh heh heh... Unlike you, I have no time to spare for babysitting.
+005.5.025 Tch... Looks like that nasty tongue of yours hasn't changed.
+005.5.026 "Entrance to the Temple of Muscle"? What in the world does that mean...? Oh well. It'll have to wait!
+005.5.028 You're good! But the Dark Rod will not be yours!
+005.5.029 There is a stone statue of a warrior with a crumbling head.||For some reason, the inside of the statue is hollow, and there is a switch at the back.
+005.5.030 Will you press it?
+005.5.031 When you pressed the button, there was a loud noise.
+005.5.032 Kh! Is this as far as I go...?
+005.5.033 Whoa! Ancient magic really is powerful!
+005.5.034 Wh-what?! I don't believe it! Me, beaten...?
+005.5.035 Tch! I messed up! Sorry, but I'm pulling out.
+005.5.036 Guh... Oh no! It's not like me to lose my cool like that...
+005.5.037 I'll protect Lady <9:19>! I won't let you lay a hand on her!
+005.5.038 Heh... <9:8>. Do you have the strength for that, I wonder?
+005.5.039 You've got a mouth on ya! Then take this!
+005.5.040 Damn it! You're pretty good!
+005.5.041 <9:19>, please stay back! It's dangerous!
+005.5.042 It is true that I have not yet regained the magic I once had.||But I have strength enough to support you with my spells. Watch me.
+005.5.043 <9:15>! Prepare yourself!
+005.5.044 Heh... Lady <9:19>, you ought to give up this useless struggle!
+005.5.045 Ahh... If only more of my magic had returned...
+005.5.046 I-I can fight properly, too!
+005.5.047 It wasn't supposed to be this way...
+005.5.048 Are you all right, <9:1>?! We'll handle the rest! Stay somewhere safe.
+005.5.049 I-I'm sorry... I promised I wouldn't be a burden...
+005.5.050 Heh heh heh... However much you try to stand in my way, it is useless...
+005.5.051 ...Hmph. So this is the Dark Rod.
+005.5.052 Stop, <9:15>!
+005.5.053 What a noisy one. ...? You're...!||...I see. That feathered tiara. You are a Descendant of Light.
+005.5.054 What are you talking about?
+005.5.055 "A Descendant of Light will stand in your way..."||I see. It is just as that one said.||Well, never mind... For now, I will be taking the Dark Rod!
+005.5.056 <9:15>! Stop this!!
+005.5.057 Impossible...
+005.5.058 Truly, this is a day of many fools.||But whoever you may be, no one is permitted to violate this holy temple. You shall die here.
+005.5.059 You fools who have violated forbidden ground. Atone for it with death!
+005.5.060 How reckless. To challenge me, who has lived since ancient times...
+005.5.061 How foolish you are, human!||Curse your own foolishness, and atone for the greatness of your error with death!
+005.5.062 I cannot believe it. That I should be defeated...
+005.5.063 GUH...
+005.5.064 WOOON...
+005.5.065 BSHOO!
+005.5.066 SPLAT!
+005.5.067 HYUU...
+005.5.068 SHUUUH...
+005.5.069 ZAPP...
+005.5.070 SHU...
+005.5.071 ...Just you watch, <9:25>. I'll lay their heads before your grave...
+005.5.072 This is for <9:25>! Die!
+005.5.073 Unggh...! I can't die here!||I will rise again and avenge <9:25>! I leave your lives with you until then!
+005.5.074 Hmph! You're really quite good!
+005.5.075 You are quite good, thief...
+005.5.094 The Dark Rod was stolen!
+005.5.095 Wh-what?! The D-Dark Rod has been taken?!||Nwoooooooooooh!
+005.5.096 I am released from the ancient binding spell.
+005.5.097 No! Hurry, take back the Dark Rod!
+005.5.098 It is already too late!
+005.5.099 It's no use! We won't make it!
+005.5.100 Now that I have the Dark Rod, there is no need to stay.||I must bring His Majesty word of you, and of my gaining the Dark Rod.||Farewell, Descendants of Light. I am sure we shall meet again. If you live, that is...
+005.5.101 Wait!
+005.5.102 Heh heh heh... Lady <9:19>, you and I shall settle matters before long.||But it is still too soon. There is no pleasure in defeating a sorcerer who can't use her true power.||Now, farewell.
+005.5.103 Oh no!
+005.5.104 Damn it! He got away!||There's no point at all in fighting these things any longer.
+005.5.081 But the guardians have lost what they were meant to protect, and have begun to move.||We cannot leave this place with the guardians on the loose.||If we leave them be, they will attack the village at the foot of the mountain. They'll follow us until we defeat them or we die.
+005.5.105 So that's it. Damn you, <9:15>! You planned it all this far ahead!||Everyone, let's finish these things off in one go!
+005.5.106 It looks like we've beaten them all...
+005.5.080 But the Dark Rod has been taken...||All they should need now is the catalyst that unleashes the power of Alhazard.
+005.5.107 A catalyst...? What would that be?
+005.5.108 I do not know what it is, either...
+005.5.110 Maybe that catalyst isn't a thing at all...
+005.5.111 Oh, right... A catalyst doesn't have to be a thing.
+005.5.112 But this is a problem.||The Dark Rod's been taken, and on top of that, we don't know where the catalyst is...
+005.5.113 If we at least knew what sort of thing it was...
+005.5.079 ... Langrisser is all that is left to us.
+005.5.114 The legendary sword, Langrisser?! So it's real!
+005.5.115 Langrisser?! You mean the sword of legend?
+005.5.082 Now that the Dark Rod has been taken, it can only be a matter of time until the power of Alhazard is unleashed.||The one sword that can stand against the dark demon sword Alhazard is Langrisser, the holy sword of light.
+005.5.116 So where is Langrisser?
+005.5.083 It is sealed in Baldea Castle, hidden from people's eyes.
+005.5.084 ...I've read about Baldea Castle in the old documents at the Temple of Light.||I know roughly where it is, too.
+005.5.085 Then I will ask <9:1> to guide you to Baldea.||I will prepare for the Empire's invasion by persuading other countries to form a force to stand against it.
+005.5.086 In that case, I think we of Kalxath would be best suited to the task.
+005.5.087 No, I want you to head for Baldea.||The Empire must surely be looking for Langrisser as well.||If they mean to use the power of Alhazard, they can't ignore Langrisser, which seals that power away.||If you go to Baldea, you will need to prepare a suitable force of soldiers.||<9:8>. You go to Baldea, too.
+005.5.088 But, Lady <9:19>, I've gotta...
+005.5.089 I will be all right. I can protect myself now.
+005.5.090 ...Got it. I'll go to Baldea with <2> and the others.
+005.5.091 And <9:1>. I sense some very great power in you.||What it is, I cannot tell as I am now...||In any case, have more confidence in yourself.
+005.5.092 We cannot let the Empire take Langrisser, too.||Make haste to Baldea.
+005.5.119 Understood. Everyone, let's go right away.
+005.5.093 Farewell, everyone. Do take the greatest care...
+005.5.120 We have to go to Baldea, but what about that temple?||There might be some big secret in the temple beyond that entrance...
+005.5.121 Investigate it?
+005.5.122 Before we go to Baldea, let's look into that passage.||It seems to lead to a hidden temple.||If we search it, we might learn something about Alhazard. Let's hurry and check!
+005.5.123 All right! We set out for Baldea!

@@ -1,0 +1,128 @@
+045.5.000 Good, I have the Holy Rod.||Now, back to His Majesty right away!
+045.5.002 Wait! I cannot let you have that rod!
+045.5.003 ...What a stubborn sorceress...
+045.5.004 I have no time, you see. Wounded or not, I won't go easy on you!
+045.5.005 That is just what I want!
+045.5.006 ...Aah!
+045.5.007 L-Lady <9:19>!||Retreat! Retreat!
+045.5.008 ...She's pretty good, that sorceress...
+045.5.009 Lord <9:18>! Are you all right!?
+045.5.010 ...Don't worry about me. Let's hurry!
+045.5.011 I have brought the Holy Rod!
+045.5.013 Well done, <9:18>. Now we can begin the ritual.
+045.5.014 We shall now begin the ritual to release Langrisser!
+045.5.015 O holy sword, blessed by <9:69>, goddess of light and law!||At the end of long years, we seek the radiance!
+045.5.016 I release the seal of light that sleeps within me...
+045.5.017 May the power of light that sleeps within me be given to the sword.
+045.5.018 The holy rod brims with light...||Now, the sword shall regain its power!
+045.5.019 ...What a dazzling light.
+045.5.020 So now the power hidden in Langrisser has been released!
+045.5.021 ...Yes.||Now it will not lose, even to <9:22>'s Alhazard.
+045.5.022 All right, let's go! We're going after <9:22>!
+045.5.023 Is <9:22> here?
+045.5.024 Yes.||This is the forbidden land, Velzeria. Legend says that in the war between light and darkness long ago, the darkness was sealed away here.||If they have a stronghold, it could be nowhere but Velzeria.
+045.5.025 I'm surprised you figured out we were here!
+045.5.026 Tch! Are we surrounded...?
+045.5.027 Since when?!
+045.5.028 I won't let you go any farther!
+045.5.030 <9:10>...
+045.5.031 <2>, give me one more chance. This time, I'll talk her round.||Let me go to <9:11>!
+045.5.032 All right!||Everyone, cover <9:10>, so that he can get to <9:11>!
+045.5.033 Leave it to me! I'll cover you just right!
+045.5.034 I owe you one, everyone!
+045.5.035 Lord <9:22> is still worn out. We'll hold them off on our own!
+045.5.036 FOR THE AGE OF DARKNESS!
+045.5.039 <9:11>...||Are you going to go on hating humans, no matter what? Won't you ever forgive them?
+045.5.041 I can't believe anything you say, brother!||Lord <9:22> is much kinder than you are!
+045.5.042 Can't we go back to the way we were any more, <9:11>...?
+045.5.044 Sorry, everyone. I can't hold out any longer...
+045.5.045 If you're going to side with the darkness no matter what, then I'll make you listen to me, even if I have to use force!
+045.5.046 I knew it! Humans never think of anyone but themselves!||I hate you! I hate humans, and I hate you, brother! I hate you all!
+045.5.047 Uwoogh!! ...<9:11>...
+045.5.048 <9:10>! Don't push yourself! You're losing too much blood!
+045.5.049 ...But I can't fall back here, not now...
+045.5.050 ...It's no good, brother... I can't go back any more...||My hands are too dirty for me to come back to you...
+045.5.051 ...Th-that's... not...||...
+045.5.052 Captain <9:10>!
+045.5.053 He's all right. He's just passed out. Take care of his wounds!
+045.5.055 Did I let my guard down...? Sorry, <2>. I leave this to you!
+045.5.056 Ungh! How dare you!||I'll pay you back for this someday, without fail!
+045.5.057 How careless of me! Blast it! I'll remember this!
+045.5.058 To think that I would be beaten by mere monsters...
+045.5.059 I never want to see your face again, brother! Just go away!!
+045.5.060 Brother, please! Don't make me suffer any more!
+045.5.103 <9:11> IS BEATEN! RUN, RETREAT!
+045.5.062 Uhh... The people you believed in, brother... They really are strong...
+045.5.063 <9:11>! Hang on, <9:11>!
+045.5.064 I'm sorry, brother. I'm done for...||But I'm not lonely... Because I can sleep in your arms, brother...
+045.5.065 Yes... Always... together... Just like... back then... ...
+045.5.066 <9:11>!||... Uwoooh!
+045.5.067 If only he hadn't dragged <9:11> into the darkness!||<9:22>! I'm going to kill you, with my own two hands!
+045.5.068 Hang on, <9:11>!
+045.5.069 Why...? I'm your enemy.
+045.5.070 No! You're <9:10>'s sister!||I've never thought of you as an enemy, not even once!
+045.5.071 ...Ahh, it's so warm. I can feel your kindness.||If I'd never met <9:22>, then I, too... But I'm done for...
+045.5.072 Tell my brother... That <9:11> let go of her grudge, and forgave the humans...||Thank you... for searching for me... all this time... ...
+045.5.073 <9:11>! Hang on, <9:11>!
+045.5.074 ...If only he... If only <9:22> hadn't dragged <9:11> into the darkness!||I'll never forgive you, <9:22>! I'll defeat you, no matter what!
+045.5.076 ...How gloomy.||I'm no good with this sort of thing...
+045.5.077 Now, don't say that.||When I think of how sad it is to lose your own flesh and blood, there's nothing I can say...
+045.5.078 ...We cannot stay like this forever.||I shall go on ahead.
+045.5.079 Ah! Wait a minute! I'm coming, too!
+045.5.081 ...You are a strong man. You should be able to turn that anger and sorrow into strength, and fight.||We will be waiting.
+045.5.082 ...U-um...
+045.5.083 ... ...Be sure to come, <9:10>...
+045.5.084 ...So I couldn't save you.||Ever since the day you disappeared, I've lived thinking of nothing but you.||...Now I've got nothing left to live for... ...Damn it!||I've never felt so pathetic in my life!!
+045.5.085 On the freezing battlefields of Kadath!
+045.5.086 On the burning battlefields of Sevilia!
+045.5.087 No matter how bad things got, I lived through it!
+045.5.088 And it was all so that I could make you happy.
+045.5.089 So long... ...I'm off, <9:11>...
+045.5.090 THAT IS LANGRISSER FOR YOU. STRONG...
+045.5.091 ONCE LORD <9:22> RECOVERS, THE LIKES OF YOU WILL...
+045.5.092 GUGAAAA!
+045.5.093 GUGOOO!
+045.5.094 GUGEE!
+045.5.095 GUGUUUH!
+045.5.097 MU...
+045.5.098 To think that mere humans would defy us demons!||You'll pay for that arrogance with your lives!
+045.5.099 Mere humans... Curse you...
+045.5.100 What a tasty-looking human. Go to sleep in my arms...
+045.5.101 Gyaah! H-how dare you...
+045.5.102 Impossible?! I, king of the undying, could never be beaten...
+045.5.105 ...<9:10>. You had better give up on <9:11>.||She will no longer listen to your words. I can't believe that you could ever talk her round.
+045.5.106 ... If you say so, maybe that's how it is...||But if I get the chance, I'll do whatever I can. If it's still no good...||then I'll cut her down!
+045.5.107 I see... We'll do everything we can, too.
+045.5.108 Thanks. I owe you one!
+045.5.109 <9:11>! I don't want to lose you! Listen to what I say!
+045.5.110 What are you talking about?! From now on, you can live together with <9:10>!
+045.5.112 ...
+045.5.113 Listen, <9:11>!||When I think of how much you've suffered, I can understand why you hate them.||But have you forgotten how kindly that cleric, Iculus, brought us up?!
+045.5.114 ...Master Iculus.
+045.5.115 That's right. Remember how kind Iculus was.||He brought us up when we were small, like a father. Remember that warmth!
+045.5.116 ...We were freezing in the cold forest. And then, the warmth of the hand he held out to us.||...It was just like he was our real father.
+045.5.117 If Iculus hadn't taken us in, I might have hated humans, too, just like you.||It's true that people are weak. They might hurt others without even knowing it.||But it's this cruel age that's to blame for all of it.
+045.5.118 ...This age, and the war, took our father and mother away from us.
+045.5.119 We've got to put an end to this age, and soon.||So that there won't be any more people like us...||If you're going to hate someone, hate <9:22>, who made this age, and means to use it for his own ends!||You know that too, deep down, don't you?
+045.5.120 ...Brother.||...If people stopped fighting, I wonder if they could be kinder.
+045.5.121 They could. I've lived all this time without trusting anyone, too.||But then I met <2>, <9:4>, and all kinds of people, and I understood.||If your hearts believe in each other, you can get through anything, no matter how hard it is.
+045.5.122 That's right, <9:11>. Come and defeat <9:22> together with us!
+045.5.123 And let us save as many people as we can from this cruel world.
+045.5.124 ...It's so warm. ...It must be nice to have friends.||...I wonder if I could be one, too...
+045.5.125 You can! I promise!
+045.5.126 You can! I promise!
+045.5.104 <9:11> HAS BETRAYED US. I WILL TELL LORD <9:22>.
+045.5.128 From now on, I'm going to start over!
+045.5.129 <9:11> has joined you!
+045.5.130 Heh... Now all that is left is to defeat <9:22>.
+045.5.131 All right. Now we just have to defeat <9:22>!
+045.5.132 <9:22>'s farther in.
+045.5.133 All right! We'll go straight on and strike <9:22> down!
+045.5.134 There's no point in fighting any more! Listen, <9:11>!||Why do we have to fight each other?
+045.5.135 Because you're a human, brother, and I'm half demon!
+045.5.136 You idiot! How long are you going to sulk?!||Did you think I didn't know how lonely you've been all this time?! Be honest with yourself!
+045.5.137 ...You're always like that, brother...||You act as if you understood me, but you don't understand one bit!||I hate you! I hate you, brother!||If you really cared about me, why didn't you come for me sooner?!||My hands are covered in blood... How do you expect me to go back?!||I can only live in the darkness now...
+045.5.139 ...It's no good any more. We have no choice but to fight!||And if I'm beaten, then so be it. That's how I live my life!
+045.5.140 ...Damn it! Why?!||Why did it have to come to this?!
+045.5.141 Take up your sword, brother! Now, fight me!
+045.5.142 Why!? When did we drift so far apart?!

@@ -1,0 +1,96 @@
+042.5.027 The startled waterfowl dropped the stone and flew away. The stone sank into the water.
+042.5.028 The waterfowl dropped the stone into your outstretched hand, and flew away.||When you washed the stone in the water, it gave off a mysterious light.
+042.5.031 Let me see what you can do!
+042.5.033 Kh, oh no! In a remote place like this...
+042.5.034 Hoy!
+042.5.035 Whoaaa, they got me!
+042.5.036 Damn it, this wound's deep! There's no helping it, I'm retreating!
+042.5.037 Tch! They caught me off guard!
+042.5.038 I'll remember this!
+042.5.039 Ugh! My sword is...
+042.5.040 Before my magic, you are no better than trash.||The least I can do is send you to hell without making you suffer...
+042.5.041 Heh heh heh... However much you get in my way, it is useless...
+042.5.042 Oh...? To think you could corner me like this.||It cannot be helped. I shall fall back...
+042.5.043 <9:7>, sir. What should we do...?
+042.5.044 We don't mean to lay a hand on ordinary people!||If you don't want to get caught up in this, hurry and get away from here!
+042.5.045 ?! Y-yes.
+042.5.046 Ho ho... You're my enemy, but you're a fine man. I like you.||<2>, I think you said it was?
+042.5.047 That's right. What we're really after isn't invasion or plunder.||So we don't mean to lay a hand on villagers who have nothing to do with this.
+042.5.048 If we weren't enemies, I'd like to share a drink with a man like you.
+042.5.049 ...Heh, is that so? But this is a battle. I won't show you any mercy!
+042.5.050 That's just what I want! I'll be fighting you with all my might, too!
+042.5.051 <9:7>, sir. Please be safe...
+042.5.053 Thank you very much, sir. We'll never forget what you've done for us.
+042.5.055 I may have lived too long.||But even a life like this one, I can't give away for free!
+042.5.056 I may be old, but my sword hasn't clouded over!
+042.5.057 It looks like... this is as far as I go...
+042.5.058 !! We are too late...
+042.5.059 Teacher <9:7>! Hang on, Teacher!
+042.5.060 ...Ohh, is that you, Princess?||If you're here to see me off, then I can go in peace...
+042.5.061 What are you saying, Teacher?!
+042.5.062 Never mind about me. You have to hurry back to Kalxath.||The Empire is strong... Work with <9:6>, make the castle as secure as you can, and meet them there.||Of all my pupils, you were the very best, Princess. I'm counting on you...
+042.5.064 ...Phew, I'm tired. Won't you let me sleep now...? ...
+042.5.065 T-Teacher!
+042.5.066 ...Princess, this may sound cold, but this place is as good as in the Empire's hands.||As <9:7> said, let us return to Kalxath as soon as we can, and make it as secure as we can.
+042.5.067 But <9:6>, even if we start on the defenses now, there's only so much we can do.||I can't believe that we could ever beat the Empire's four great generals and <2>!
+042.5.068 You must not give up! If you do, what did <9:7> fight for...?
+042.5.069 ...You're right. It's just as you say, <9:6>.||Even if we're only starting now, let's do everything we can.
+042.5.070 <2>!||You talk of peace, peace, and all the while you crush anyone who won't obey you. I'll never accept the Empire's way of doing things!||Let's settle this, <2>! I'll be waiting at Kalxath Castle!
+042.5.072 Don't worry, <9:4>. I was prepared for us to end up hurting each other.||But I don't want the children who'll be born from now on to feel like this.||We'll make it end with our time!
+042.5.073 I was prepared for us to end up hurting each other.||But I don't want the children who'll be born from now on to feel like this.||It's enough that we have to!
+042.5.074 Let us be on our way to Kalxath.||If they strengthen their defenses, the siege will be difficult.
+042.5.075 Let's be on our way to Kalxath.||If we give them time to prepare, we won't be able to take the castle.
+042.5.076 You're right. Let us hurry.||If we take Kalxath, the forces opposing us will be cut in half at a stroke.||Then the unification of the continent will be right before our eyes.
+042.5.077 I want you to hold off the enemies who come from the south.||They may even attack from this side first.||So be careful.
+042.5.079 I'll protect <9:7> myself!
+042.5.080 <9:7>, sir, I'm so sorry...
+042.5.081 My sword should be plenty good enough, too! Take this!
+042.5.082 They're the best in the Empire, and it shows...
+042.5.083 The enemy will most likely split their main force in two and go around the river.||So I want you to take the enemies coming from the north.
+042.5.085 I'll make this place your graveyard!
+042.5.087 Nwoooh!
+042.5.088 Ungh...!
+042.5.089 Whether the battle goes our way depends on you.||You mages, stay where you are, and hold off the enemy with your magic!||I'm counting on you!
+042.5.090 Understood.
+042.5.091 Imperial army! I'll be waiting for you in hell!
+042.5.093 They can't move freely in the water, either.||Make use of the terrain when you fight.
+042.5.094 Understood! Leave the fighting on the water to me!
+042.5.095 You seem to be pretty good, but can you still say that against me?
+042.5.096 If I'd only been stronger...
+042.5.097 Heh, playing clever tricks!
+042.5.098 So this is all they amount to...
+042.5.100 Phew. It looks like everyone's gotten away.||I'm the only one left here now, but for Kalxath's sake, too, I'll fight to the end.
+042.5.101 Phew. It looks like everyone's gotten away.||Now I've got nothing to worry about, and I can fight with all my might.||The rest of you should run, too. There's no need for you to fight any longer.
+042.5.099 <9:7>, sir, we could never run away and leave you here alone!||We'll stake our lives and fight to the end, too!
+042.5.102 Do you mean to throw your lives away...?
+042.5.103 An opponent who is ready to die can show unexpected strength. We should be careful.
+042.5.104 ...I see.||Even if I tried to stop you, I know what you're like. You mean to fight to the end along with me.||Then as I said before, for Kalxath's sake, let's take down as many of the Imperials as we can.
+042.5.105 Hmm... It looks like this will be a hard battle.
+042.5.106 You had better not underestimate the power of the imperial army.
+042.5.107 Until we've unified the continent, we can't lose, whatever happens!
+042.5.108 Did they break through our front line? You don't get called the four great generals for nothing, it seems...||But I'm a man whose swordsmanship was once famed across the continent! You won't beat me so easily!
+042.5.109 Sounds like fun! Let's find out whose sword is better!
+042.5.110 It looks like we've taken some losses, too...||But I can't afford to lose, either!
+042.5.000 Still no word from the men who went to Salrath?
+042.5.001 No, sir, nothing!
+042.5.002 I see... Then we'd better assume that the Empire has attacked Salrath...||If they break through Salrath, we'll hold the Empire off here!
+042.5.004 So this is it. This is where the one who sent soldiers to Salrath is.
+042.5.005 It seems so. We should take this place before we attack Kalxath.
+042.5.006 It looks like it's the old swordsman we fought at the river before.
+042.5.007 It seems they are preparing a welcome for us.
+042.5.008 This is going to be such a fun party! Heh heh heh!
+042.5.009 I guess it's a little practice for the invasion of Kalxath.
+042.5.010 We may be in a spot of trouble here. I never thought the Empire's four great generals would all be here together...
+042.5.011 <9:7>, sir...
+042.5.012 To be honest, I don't think we can win.||You people must run, quickly. I should be able to hold out somehow until then.||No, I'll hold out, even if it costs me my life.
+042.5.013 It looks like there are villagers here, too. No one is to lay a hand on people who aren't involved!||Don't fight in a way that'd shame you!
+042.5.014 For Kalxath's sake, too, I'll take as many of them with me as I can.
+042.5.015 Oh, no, sir...
+042.5.016 Now, don't you worry, and run, quickly.
+042.5.017 Thank you very much, sir.
+042.5.018 Now, everyone! Let's meet the imperial army!
+042.5.019 It is hard to fight someone who has resolved to die.
+042.5.020 Self-sacrifice, huh? What a load of crap. It gives me the chills.
+042.5.021 Perhaps it does, to you.||But a knight pays his respects to an enemy like that.
+042.5.022 I'm the opposite. For a mercenary, there's no point if you don't survive.||In the first place, a mercenary's not fighting for his ideals. He does it for the money.
+042.5.023 A waterfowl flew in and landed on the stake. It holds a stone in its beak.||What will you do?

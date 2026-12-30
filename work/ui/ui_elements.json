@@ -1,0 +1,310 @@
+{
+ "note": "Coordinates in pixels of the visible picture (299 x 224). text_width_px = what the longest line may use. source = record group or file.",
+ "screens": {
+  "setup_menu": {
+   "state": 8,
+   "keys": [
+    "wait:60"
+   ],
+   "elements": [
+    {
+     "id": "gold_box",
+     "x": 22,
+     "y": 10,
+     "w": 134,
+     "h": 28,
+     "font": "text (proportional, 12 px)"
+    },
+    {
+     "id": "main_menu",
+     "x": 22,
+     "y": 39,
+     "w": 134,
+     "h": 79,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)",
+     "text_width_px": 110,
+     "source": "tools/gfx.py"
+    },
+    {
+     "id": "commander_list",
+     "x": 156,
+     "y": 10,
+     "w": 132,
+     "h": 60,
+     "font": "text (proportional, 12 px)",
+     "text_width_px": 100,
+     "source": "names, group 1"
+    },
+    {
+     "id": "status_bar",
+     "x": 0,
+     "y": 184,
+     "w": 298,
+     "h": 38,
+     "font": "8x8 status tiles (IMG.DAT 0)"
+    }
+   ]
+  },
+  "command_menu": {
+   "state": 3,
+   "keys": [
+    "wait:60"
+   ],
+   "elements": [
+    {
+     "id": "command_list",
+     "x": 20,
+     "y": 25,
+     "w": 72,
+     "h": 125,
+     "font": "text (proportional, 12 px)",
+     "text_width_px": 52,
+     "source": "group 0"
+    },
+    {
+     "id": "portrait",
+     "x": 98,
+     "y": 18,
+     "w": 58,
+     "h": 59,
+     "font": "picture (FACE.DAT)"
+    },
+    {
+     "id": "unit_info",
+     "x": 98,
+     "y": 25,
+     "w": 190,
+     "h": 100,
+     "font": "text (proportional, 12 px)",
+     "text_width_px": 120,
+     "source": "names, classes.json, troop type"
+    },
+    {
+     "id": "status_bar",
+     "x": 0,
+     "y": 184,
+     "w": 298,
+     "h": 38,
+     "font": "8x8 status tiles (IMG.DAT 0)"
+    },
+    {
+     "id": "status_class",
+     "x": 111,
+     "y": 200,
+     "w": 72,
+     "h": 8,
+     "font": "8x8 status tiles (IMG.DAT 0)",
+     "text_width_px": 72,
+     "source": "short_names.json, at most 8 letters (battle scene)"
+    },
+    {
+     "id": "status_unit",
+     "x": 179,
+     "y": 200,
+     "w": 72,
+     "h": 8,
+     "font": "8x8 status tiles (IMG.DAT 0)",
+     "text_width_px": 72,
+     "source": "short_names.json, at most 9 letters, right aligned"
+    }
+   ]
+  },
+  "spell_list": {
+   "state": 3,
+   "keys": [
+    "wait:60",
+    "up:8 wait:40",
+    "up:8 wait:40",
+    "circle:6 wait:90"
+   ],
+   "elements": [
+    {
+     "id": "spell_window",
+     "x": 30,
+     "y": 27,
+     "w": 144,
+     "h": 90,
+     "font": "text (proportional, 12 px)",
+     "text_width_px": 120,
+     "source": "group 2"
+    },
+    {
+     "id": "spell_cost",
+     "x": 96,
+     "y": 117,
+     "w": 78,
+     "h": 25,
+     "font": "8x8 status tiles (IMG.DAT 0)"
+    }
+   ]
+  },
+  "orders_menu": {
+   "state": 3,
+   "keys": [
+    "wait:60",
+    "circle:6 wait:90"
+   ],
+   "elements": [
+    {
+     "id": "orders_list",
+     "x": 76,
+     "y": 74,
+     "w": 62,
+     "h": 99,
+     "font": "text (proportional, 12 px)",
+     "text_width_px": 44,
+     "source": "group 0"
+    }
+   ]
+  },
+  "system_menu": {
+   "state": 3,
+   "keys": [
+    "wait:60",
+    "cross:6 wait:80",
+    "cross:6 wait:80",
+    "start:6 wait:90"
+   ],
+   "elements": [
+    {
+     "id": "system_menu",
+     "x": 48,
+     "y": 26,
+     "w": 144,
+     "h": 122,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)",
+     "text_width_px": 110,
+     "source": "tools/gfx.py"
+    }
+   ]
+  },
+  "load_screen": {
+   "state": 10,
+   "keys": [
+    "wait:20"
+   ],
+   "elements": [
+    {
+     "id": "load_title",
+     "x": 94,
+     "y": 33,
+     "w": 110,
+     "h": 30,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    },
+    {
+     "id": "row_suspend",
+     "x": 46,
+     "y": 80,
+     "w": 212,
+     "h": 16,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)",
+     "text_width_px": 110,
+     "source": "tools/gfx.py, MAP.DAT layout"
+    },
+    {
+     "id": "row_1",
+     "x": 46,
+     "y": 104,
+     "w": 212,
+     "h": 16,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    },
+    {
+     "id": "row_2",
+     "x": 46,
+     "y": 128,
+     "w": 212,
+     "h": 16,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    },
+    {
+     "id": "row_3",
+     "x": 46,
+     "y": 152,
+     "w": 212,
+     "h": 16,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    }
+   ],
+   "note": "State 10 has scenario select open: row 1 shows the scenario number to start."
+  },
+  "save_screen": {
+   "state": 4,
+   "keys": [
+    "wait:20"
+   ],
+   "elements": [
+    {
+     "id": "save_title",
+     "x": 94,
+     "y": 33,
+     "w": 110,
+     "h": 30,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    },
+    {
+     "id": "rows",
+     "x": 46,
+     "y": 80,
+     "w": 212,
+     "h": 64,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    },
+    {
+     "id": "next_scenario",
+     "x": 46,
+     "y": 152,
+     "w": 110,
+     "h": 16,
+     "font": "outlined 16x16 lettering (IMG.DAT 37-39)"
+    }
+   ],
+   "note": "The lines behind the window are the title card of the joke chapter, which this state comes from."
+  }
+ },
+ "text_surfaces": [
+  {
+   "id": "dialogue",
+   "width_px": 168,
+   "rows": "3 on the first page (the speaker name takes one), then 4",
+   "record_group": 5
+  },
+  {
+   "id": "scenario_intro",
+   "width_px": 190,
+   "rows": 7,
+   "record_group": 7
+  },
+  {
+   "id": "epilogue_card",
+   "width_px": 192,
+   "rows": 4,
+   "record_group": "7 (II, blocks 101-106), 8 (I, block 17)"
+  },
+  {
+   "id": "demo_caption",
+   "width_px": 224,
+   "rows": 6,
+   "record_group": "6 (II, blocks 100, 106)"
+  },
+  {
+   "id": "victory_condition",
+   "width_px": 180,
+   "rows": 1,
+   "record_group": 6
+  },
+  {
+   "id": "item_description",
+   "width_px": 192,
+   "rows": 2,
+   "record_group": 0
+  },
+  {
+   "id": "staff_roll",
+   "width_px": 126,
+   "rows": "one line per 16 rows of the picture",
+   "record_group": "tools/credits.py"
+  }
+ ]
+}

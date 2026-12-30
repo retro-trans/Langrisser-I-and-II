@@ -1,0 +1,188 @@
+003.5.000 Sir <9:6>! The imperial army has surrounded the castle.
+003.5.001 How careless of me. They've caught us completely off guard...||We must hold out here somehow until the princess returns...
+003.5.002 Lord <9:13>! Our diversion seems to have worked.||There is only a small garrison left inside Kalxath Castle now.
+003.5.003 Good. It seems <9:25> and <9:26> did their job well.||I had my doubts about pairing those two.||Now, we'll throw the full might of our Flame Dragon Army at them and take the castle in one stroke!
+003.5.005 Lord <9:13>! Enemies behind us!
+003.5.006 What?!
+003.5.007 It looks like we made it in time.
+003.5.008 Princess! Everyone, the princess has returned!
+003.5.009 Ohh!
+003.5.010 Huh? Princess...?
+003.5.011 <9:6>, everyone! You all seem to be safe.||Still, sneaking up while I'm away from home. That's just like the imperial army.
+003.5.012 Not at all. This, too, is the art of war.||You're merely a fool for not seeing through a plan as simple as that.
+003.5.013 D-don't you mock me! I'll never forgive you for this!
+003.5.014 But <9:3>, the princess of Kalxath...?||There goes my image of princesses.
+003.5.015 <9:4>! Did you say something just now?
+003.5.016 N-nothing...
+003.5.017 Anyway, let's back them up before the castle falls!
+003.5.018 Thank you! I'm counting on you!
+003.5.019 It looks like we're in for our first full-scale battle.||The Flame Dragon Army is one of the Empire's main forces, along with the Blue Dragon Knights, the Black Dragon Mages, and the Ice Dragon Navy.||And its leader, General <9:13>, is feared as a fierce fighter.||If the main strike force of the Rayguard army is here, the Empire must be serious about crushing Kalxath.
+003.5.020 Kalxath is about the only country strong enough to stand up to the Empire.||Taking it would mean a lot to them, too.
+003.5.021 Vanguard, hurry and take the castle!
+003.5.023 The rest of you, destroy the enemy to the rear!
+003.5.025 Kalxath is the country that leads the anti-Empire alliance.||Once it falls, the kings and nobles around here will surrender to our Empire!||If this operation succeeds, the unification of the continent under the Empire will be at hand! Failure will not be tolerated!
+003.5.026 They're holding out somehow, but...
+003.5.027 Yeah. We'd better hurry.
+003.5.028 Kalxath Castle is holding out somehow, but...||It looks like we'd better hurry.
+003.5.029 Against strong enemies, it's a good idea to use magic.||Hit them with magic from a distance, then send in your mercenaries.||If you attack recklessly, you'll only lose mercenaries for nothing.
+003.5.030 Yeah, I know.
+003.5.031 When the enemy charges all at once, first form a wall in front with units they're weak against.||Try not to leave any part sticking out. Otherwise, it'll take that many more attacks.
+003.5.032 And once they've been stopped, you hit back with Fireball and Attack, right?
+003.5.033 That's right.||The key to victory is how surely you can whittle down the enemy's units.
+003.5.034 There is a small bird's nest in the window.||In the nest, along with some feathers, is a bottle with a light-blue potion in it.
+003.5.036 DF went up by 1 point!
+003.5.038 Hmph! As if the likes of you could beat me!
+003.5.039 Kh, is this as far as I go...?
+003.5.040 Yikes, they got me. I'll fall back first...
+003.5.041 Imperial army! I won't let you do as you please any longer!
+003.5.042 Damn it! If only I were stronger...
+003.5.043 So you're General <9:13> of the Flame Dragon Army!||Let's see if you're as good as they say!
+003.5.044 Just what I was hoping for! But before that, tell me your name!||I'll at least have it carved on your gravestone!
+003.5.045 As if!||I'm <9:10>! And your head's mine!
+003.5.046 Hah! You're a cheeky one, youngster!
+003.5.047 Come on, come on! Small fry are in the way! Small fry!
+003.5.048 They called me the mightiest of mercenaries, and this is as far as I go...
+003.5.049 I think we'd better work together here, rather than each fight alone.||<2>! I'll follow your orders! I'm counting on you!
+003.5.050 I came to protect the castle, and I'm the first to be beaten. How embarrassing...
+003.5.051 How dare you attack my castle!
+003.5.052 Please! Leave this country!
+003.5.053 You're a brave young lady. But you'd do well to consider your own skill.
+003.5.054 I'm sorry... I... I can't... go on...
+003.5.055 We will hold this place, no matter what!
+003.5.057 Princess, forgive me...
+003.5.058 <9:6>!
+003.5.059 We can't let the princess lose the home she comes back to. Protect it, even with your bodies!
+003.5.060 This is no place for you! Get out!
+003.5.061 P-Princess...
+003.5.062 We'll show you what the Kalxath army is made of!
+003.5.063 I won't let you!
+003.5.064 I can't... hold them any longer.
+003.5.065 Don't go easy on them because it's a small country in the borderlands! They're used to fighting.
+003.5.066 Savor my strength to the full!
+003.5.067 Let me see what the soldiers of Kalxath can do!
+003.5.068 Unggh! To think they'd wound me this deeply...
+003.5.069 I-impossible... I let my guard down, but still, that I should...||...Ngh! Forgive me, but I am retreating! Keep up the attack!
+003.5.070 Gwoh! How could...
+003.5.071 L-Lord <9:13>...!
+003.5.072 Curses... To end in a place like this...
+003.5.073 I don't... want to die yet...
+003.5.074 Now, let me through!
+003.5.075 Gufh!
+003.5.076 Glory to the Rayguard Empire!
+003.5.077 My eyes... are growing dim... C-curses...
+003.5.078 Guh...||Y-you're good...
+003.5.079 Fall back, <9:25>! I can handle the rest by myself.
+003.5.080 B-but, General...
+003.5.081 I can't let you die in a battle like this.||Fall back and reform your unit. Don't worry, I'll choose the place where you die.
+003.5.082 Th-then I'll retreat, sir...
+003.5.083 Boy! Don't you go thinking you've won!
+003.5.084 Oh, that's right! I really ought to go and report this to Lord <9:15>.
+003.5.085 Lord <9:26>?!
+003.5.086 Hey, you! Stay there and deal with them until I've withdrawn!
+003.5.087 Whaaat?! But, in this situation...
+003.5.088 Oh, come now. I have an ace up my sleeve. Fight on and don't you worry.
+003.5.089 Then why are you running away, Lord <9:26>?
+003.5.090 Ukiki!! Quiet, you!||I am not running away! I am merely going to make a report!||Never mind that. Hurry up and go fight!
+003.5.091 Oh, no...
+003.5.092 General <9:13> may be here, but this is quite a severe situation.||...Hmmm. I can't very well die in a place like this. Now, what shall I do...?
+003.5.093 If even General <9:13> is retreating, this is a truly severe situation.||...Hmmm. I can't very well die in a place like this. Now, what shall I do...?
+003.5.094 I think it's time I took my leave. Hyaa hya hya hya...
+003.5.095 Kiiii! They've caught up already?!
+003.5.096 Ukki kki kki! Allow me to pay you back for earlier!
+003.5.097 Ugh, kiki! It hurts, it hurts, it huuurts! The blood won't stoooop!||Ukiii! Lord <9:15>!
+003.5.098 Tch! He went and died before me...
+003.5.099 Now, go! Teach them a lesson!
+003.5.101 Mukiii! How long do you intend to follow me?!||You go and fight those idiots, and buy me time to withdraw! Or else you'll be punished!
+003.5.102 Y-yes, sir...
+003.5.103 Here I come!
+003.5.105 Argh, what utterly useless underlings I have.
+003.5.106 Hmmm! That boy's not half bad!||To think he'd drive my unit into such a corner...
+003.5.107 No... Kalxath Castle has fallen...
+003.5.108 Oh no! We didn't make it in time!
+003.5.109 Ha ha ha ha! Well done! That's my men for you!
+003.5.110 Ow, ow, ow...||If I'd known it'd be like this, I wouldn't have come along...
+003.5.111 What are you saying, <9:4>? You're a man, aren't you? Get a grip!
+003.5.112 Well, sure, you're tougher than any man, <9:3>, so you're fine.||But I'm no good at this sort of thing.
+003.5.113 How meeean!||That's it, <9:4>. You're the one person I'll never, ever help again, no matter how much danger you're in!
+003.5.114 I can't let you beat me!
+003.5.115 P-Princess?!
+003.5.116 I'm all right! I'm not going to lose to something like this!
+003.5.117 I beg you, Princess, don't be reckless. If anything were to happen to you...
+003.5.118 What are you saying?!||How could I run away by myself, when everyone's fighting for their lives?!
+003.5.120 Oh no! <9:1>'s in danger! Everyone, protect <9:1>!
+003.5.121 That's the Empire for you...! But we won't lose, either!
+003.5.122 Hmph! You're quite good!
+003.5.123 I won't lose!
+003.5.126 Is anyone hurt?
+003.5.127 Everyone seems to be safe.
+003.5.128 That's thanks to you, Princess, and everyone who hurried to the castle.
+003.5.129 Princess... I think you should give Sir <2> something by way of thanks.
+003.5.130 You're right...||Huh...? It's not here...??||Sorry, <2>. I think I gave it to someone. I can't find it anywhere...
+003.5.131 Come to think of it, I feel like you gave it to me once already. Or am I just imagining it?
+003.5.132 Let me see...||Then how about this? It's armor my ancestors are supposed to have worn.||They say there was even stronger armor, but I can't find it anywhere.||But I'm sure this will serve you well enough!
+003.5.133 Obtained Dragon Scale!
+003.5.134 Thanks to you, we were saved.
+003.5.124 You all did well. You protected this castle against that Flame Dragon Army's attack.
+003.5.136 Princess, please forgive me.
+003.5.137 It's all right, <9:6>. You protected this castle against that Flame Dragon Army's attack.
+003.5.138 Still, Kalxath really is an amazing castle...||If anywhere can keep <9:1> safe, it's here.
+003.5.139 Of course! Leave it to us!
+003.5.140 It seems my task is done, too.||I'll head straight back to Salrath now.
+003.5.141 It seems... that I'm not strong enough to be any help to you all right now.||I'm going to go back to Salrath and start my training over.
+003.5.142 Whaaat?! If you leave, <9:5>, we won't know any tactics!
+003.5.200 Hmm... You shouldn't rely on other people forever, you know.
+003.5.143 Tch!||But I guess there's no helping it. I'll just have to work out for myself which units are good against which.
+003.5.144 Thank you for everything...
+003.5.201 Well, I'll be off now... Goodbye!
+003.5.145 <9:5> has left the group.
+003.5.146 Sir <2>. Someone is here who says they'd like to see you.
+003.5.148 It has been a while, Sir <2>.
+003.5.149 Father!
+003.5.150 I have been looking through the old documents in the temple...||And thanks to them, I have learned of the hidden power of the demon sword Alhazard.
+003.5.151 That's good news. So what kind of power is it...?
+003.5.152 It seems that a terrible power lies hidden in the demon sword Alhazard.||Not only does it raise the strength and spirit of the one who holds it to their utmost, it seems it can also keep up contact with the demon world.
+003.5.153 The demon world?! You could search the whole continent and not find a sorcerer who can do that!
+003.5.154 Just so.||What's more, it is written that it can even summon the <9:57>, one of the kings of the demon world...
+003.5.155 The monster they say can destroy a city all by itself?!
+003.5.156 If they use something like that, we won't stand a chance. Isn't there anything we can do?
+003.5.157 In fact, Alhazard has not yet been fully revived.||And it is written that the Dark Rod is needed to revive it fully.
+003.5.158 I see... So that's why the imperial army was looking so hard for those writings.
+003.5.159 So if we just secure that Dark Rod, Alhazard can't use its power...?
+003.5.160 So it seems. But it is not written where the Dark Rod is.
+003.5.161 Come to think of it...||I've heard that a great sorcerer who's hundreds of years old lives by the Lahr River.||Wouldn't someone like that at least know where the Dark Rod is?||<2>. Let's go there together!
+003.5.162 Don't you have to protect Kalxath Castle?
+003.5.163 Right now, stopping the Empire's ambition comes first.||Even if I stay in the castle, once the Empire unleashes the power of Alhazard, there'll be nothing we can do!
+003.5.164 Exactly so. Let us set out at once.
+003.5.165 Huh?! You're coming, too, <9:6>?
+003.5.166 Naturally. It's my job to keep you safe, Princess.
+003.5.167 <9:6> has joined you!
+003.5.168 Then you're going there now...
+003.5.169 We can't just leave the Imperials alone.
+003.5.170 That's right. We'd better set out right away.
+003.5.171 I'll help, too! I want to meet a legendary sorcerer! But I wonder what kind of person they are?
+003.5.172 All right! Get ready to depart!
+003.5.173 Yes, sir!
+003.5.174 Let's hurry! We have to get the Dark Rod before the Empire does!
+003.5.175 <2>...
+003.5.176 What's wrong?||If you stay here, the people of the castle will protect you. You don't have to worry about anything.
+003.5.177 That's right. No need to hold back.
+003.5.178 No, it isn't that...||I'm going with you...
+003.5.179 No! It's dangerous!
+003.5.125 I think even I can be of some use.||Everyone else is fighting. For me to be the only one who stays behind... I just can't bear it!||<2>, please!
+003.5.181 <2>, there's no need to worry.||It shouldn't be very dangerous around the Lahr River. ...Or aren't you confident you can protect her?
+003.5.183 ...All right. But promise me just one thing.||If we end up fighting the Empire, you'll go back to Kalxath. Okay?
+003.5.184 Thank you. I'm sorry for asking so much of you.
+003.5.185 Princess! Everything is ready!
+003.5.186 Now, let's go!
+003.5.187 We've finally caught up with them.
+003.5.188 Damn it! We couldn't catch them before they got to Kalxath Castle...
+003.5.189 <9:25>, is it?! You had me worried.
+003.5.190 I'm very sorry, Lord <9:13>.||We couldn't get the tablet, and on top of that, we failed to draw off the Kalxath army.
+003.5.191 ...There's no use regretting what's done.||Never mind that. For now, put your mind to taking Kalxath Castle. I'll need your strength!
+003.5.193 Hyaa hya hya hya. General <9:13>, I have some good news for you...||As it happens, that <9:1> girl the Blue Dragon Knights were after is here, too.||To think we can take Kalxath Castle and capture <9:1> all at once. Hya hya hya.
+003.5.194 My only orders are to take Kalxath Castle.||I have no interest in this <9:1> woman! I leave her to you!
+003.5.195 Hyaa hya hya hya! What an unselfish man you are, General.||Then the girl will be mine!
+003.5.196 It would seem the general has retreated.||In that case, we have no choice but to at least capture the girl and take her to the imperial capital.
+003.5.197 It would seem the main force has retreated...||In that case, we have no choice but to at least capture the girl and take her to the imperial capital.
+003.5.198 ...Looks like we agree for once.||Then let's go, <9:26>, my boy!
+003.5.199 Mukiki!

@@ -1,0 +1,89 @@
+024.5.000 ...I wonder how everyone is doing.
+024.5.001 ...<2>.
+024.5.002 !
+024.5.003 M-monsters!
+024.5.004 Uwaaagh!
+024.5.005 Damn it! What are monsters doing in Kalxath Castle?!
+024.5.006 Don't let them get any farther inside!||Ugh! Gwaaaagh!
+024.5.007 ARE YOU <9:1>?
+024.5.008 WHERE ARE YOU GOING? DO YOU THINK YOU CAN ESCAPE US?
+024.5.009 Do not put us to too much trouble. We have no time to waste.
+024.5.010 No! Let me go!||Help me, <2>!
+024.5.011 NOW, LORD <9:22> IS WAITING FOR YOU...
+024.5.012 Aah!
+024.5.013 Heh heh heh! That will do. I shall go back ahead of you.
+024.5.014 ...GOOD! THE OPERATION IS A SUCCESS.
+024.5.015 NOW WE ONLY HAVE TO GO TO THE PORT AND HOLD THEM UP!
+024.5.016 HURRY!
+024.5.017 Aren't we ready to sail yet?!
+024.5.018 It seems the loading of the supplies has been delayed.
+024.5.019 Just make them hurry!
+024.5.021 Phew, we're finally here. I hope we can find a ship here.
+024.5.022 !!||Hey, look at that!
+024.5.023 Terrible news! The Descendants of Light are here!
+024.5.024 What?! Make them work faster!
+024.5.026 It looks like a demon ship. This is perfect. Let's take it from them.
+024.5.027 Good idea.
+024.5.028 All right, everyone! We'll get that ship before it sails!
+024.5.029 Have Lord <9:16> and Lord <9:17> not come back yet?
+024.5.030 No.||By Lord <9:22>'s orders, Lord <9:16> and Lord <9:17> are searching for the other catalyst needed to release Alhazard.
+024.5.031 So that's how it is.
+024.5.032 All of you!||Before Lord <9:16> and Lord <9:17> come back, we'll finish off the Descendants of Light with our own strength!
+024.5.034 It looks like they're searching for a catalyst to release Alhazard.||Come to think of it, Teacher <9:19> told us that, didn't she?||That you need the Dark Rod and a catalyst to revive Alhazard.
+024.5.035 So they were searching for a catalyst to release Alhazard?||Come to think of it, <9:19> did say that they need the Dark Rod and a catalyst to revive Alhazard.
+024.5.036 Then it looks like Alhazard hasn't been released yet.
+024.5.037 Then that means Alhazard hasn't been released yet, right?
+024.5.038 That's right.||But from the way they talk, it may only be a matter of time until they find that catalyst, too.||Anyway, it looks like we'd better hurry to Velzeria.
+024.5.039 Then let me go wild for a bit!||If we don't get that ship, it'll take too long to get to Velzeria.
+024.5.040 How are the preparations to sail going?
+024.5.041 Not done yet... Please wait a little longer.
+024.5.042 Hurry!
+024.5.101 IS IT NOT DONE YET?!
+024.5.043 Aren't you done yet?!
+024.5.044 The preparations will soon be complete. Please wait a little longer.
+024.5.045 HEY! ARE WE NOT READY TO SAIL YET?!
+024.5.046 Thank you for waiting. We are ready to sail.
+024.5.047 Thank you for waiting. We can go at any time!
+024.5.048 GOOD! WEIGH ANCHOR! WE ARE SAILING!
+024.5.049 CAN WE NOT SAIL YET?!
+024.5.050 The preparations are done!
+024.5.051 The preparations are complete!
+024.5.052 GOOD! WE SAIL FOR VELZERIA!
+024.5.054 But what do we do now?||We can get to Velzeria on foot, but that'd take too long...
+024.5.055 But this is a problem...||We can get to Velzeria on foot, but it'll take too long.
+024.5.056 But this is a problem.||It's not that we can't get to Velzeria on foot, but that would take time.
+024.5.057 No use thinkin' about it. Let's just go on foot.||We might be able to get a ship somewhere up ahead, too.
+024.5.058 You're right.||All right, let's head for Velzeria on foot for now!
+024.5.059 There's no use thinking about it. Now, let's set out! For Velzeria!
+024.5.060 An old wooden box has been left here. Will you open it?
+024.5.063 Ow, ow!
+024.5.064 Heh heh heh... They got me.
+024.5.069 DO NOT THINK WE ARE MERE MONSTERS!
+024.5.070 GUGU... YOU ARE GOOD! I WILL REMEMBER YOU, RED-HAIRED HUMAN!
+024.5.071 FOR LORD <9:22>!
+024.5.072 I-IMPOSSIBLE...!
+024.5.073 You're only humans!
+024.5.074 Heh heh. Welcome.
+024.5.075 T-to mere humans...
+024.5.076 Now, let me dye this sea red!
+024.5.077 No, it can't be...
+024.5.078 T-to humans...
+024.5.079 Ugaaah!
+024.5.081 Gwooooh!
+024.5.083 GUOOOOO!
+024.5.084 Gyah!
+024.5.085 It seems I underestimated your strength.||To think that I would be defeated by humans...
+024.5.100 Aah! Lord <9:16> and Lord <9:17>, beaten...?
+024.5.086 Phew, it looks like it's over.
+024.5.087 Now we have a ship. All right, let's hurry to Velzeria!
+024.5.088 Right!||If just these monsters are this strong, I wonder what'll happen if Alhazard is revived...
+024.5.089 Now, let's hurry! To Velzeria!
+024.5.090 What tasty-looking humans.
+024.5.091 Lord <9:16>, Lord <9:17>!
+024.5.092 WE ARE A LITTLE LATE. BUT WE HAVE THE CATALYST.||<9:15> SHOULD BE TAKING IT TO LORD <9:22>.
+024.5.093 SO, ARE WE READY TO SAIL?
+024.5.094 Forgive me. It is not done yet.
+024.5.095 HURRY!
+024.5.097 YOU ARE THE DESCENDANTS OF LIGHT. YOU WILL DIE HERE.||WE WILL NOT LET YOU GET IN LORD <9:22>'S WAY!
+024.5.098 Whoa, some strong-looking monsters have shown up!
+024.5.099 Those are parasites! They're as intelligent as humans, so be careful!||But as long as we don't forget the basics of the art of war, we should manage somehow.

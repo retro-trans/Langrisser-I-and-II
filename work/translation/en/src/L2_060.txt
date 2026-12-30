@@ -1,0 +1,94 @@
+060.5.000 ...Your Majesty, how are you feeling?
+060.5.001 There is no need to worry. I never thought that boy would go so far.
+060.5.002 Wouldn't it be better if you rested a little?
+060.5.003 A wound like this will not bring me down.||Keep up the same marching speed as before.
+060.5.004 But, Your Majesty...
+060.5.005 !? The enemy! We're under attack!
+060.5.006 Tch! They're fast...
+060.5.007 You won't get away, <9:21>!
+060.5.008 What a hateful boy! Are you here already?!
+060.5.009 I'll bring up the rear! The rest of you, protect His Majesty and go on ahead!
+060.5.010 <9:12>, take care of His Majesty...
+060.5.012 It looks like the Flame Dragon Army is taking the rear.
+060.5.013 If we take too long, we'll lose sight of the main force!
+060.5.014 All right! We'll hit them hard and fast! Our target is General <9:13>!
+060.5.015 Now, come on, you red-haired boy!||I'll show you what the Empire's Flame Dragon Army is made of!
+060.5.016 We're not done yet! Keep this up, and hold them back!
+060.5.017 Just a little more... If I can buy just a little more time, that's enough...
+060.5.018 This is bad, <2>. At this rate, we'll lose sight of the emperor!
+060.5.019 <2>! We're taking too long! Do you want to lose sight of them?
+060.5.020 Is this all right, <2>? If we take too long, we will lose sight of the emperor!
+060.5.021 ...This is bad.||Forget the small fry! Focus your attacks on the commander! Don't waste time!
+060.5.022 Gwah hah hah! With this much of a lead, you'll never know where His Majesty went!||All right, mission complete! We're pulling out!
+060.5.023 Damn it... Did we take too long...?
+060.5.024 So they've broken through at the bridge! Please hurry, Your Majesty!
+060.5.026 Boy! If you come any farther, you're as good as dead!
+060.5.027 Some ground mice are playing with a pebble. Will you chase them away?
+060.5.028 The ground mice ran away, and left the pebble behind.||When you picked it up, the pebble began to shine...
+060.5.030 The ground mice carried the pebble off somewhere as they played.
+060.5.031 Out of my way! I don't have time for this!
+060.5.032 B-before I could... finish what I...
+060.5.033 Why...?
+060.5.035 And after we came this far...
+060.5.036 NNGH, THEY GOT ME!
+060.5.037 GUAAH! IF I GO ON, I WILL DIE!
+060.5.038 You were kind. If I can, I do not want to hurt you.||Won't you join us? Then we would not have to fight...
+060.5.039 I'm afraid that is out of the question. Rather than betray my own beliefs, I would take up my sword.
+060.5.040 There is no other way, then. This, too, is Lord <9:22>'s order... Here I come, <9:12>!
+060.5.041 Forgive me, <9:2>. I can't let you harm His Majesty, either!
+060.5.042 Uhh, did I let my guard down...? I leave the rest to you.
+060.5.043 Y-you're good...!||I'm sorry, <2>. I'll fall back ahead of you!
+060.5.044 I leave the rear guard to you, <9:13>.
+060.5.045 Please leave it to me.
+060.5.046 Forgive me... I leave the rest to you.
+060.5.047 Please rest easy! Once I've dealt with them, I'll be right behind you.
+060.5.048 ...I shall be waiting.
+060.5.049 Ungh! My wound, it has opened again...
+060.5.050 Someone! Get him somewhere safe, quickly!
+060.5.051 This way, Your Majesty...
+060.5.052 <9:12>, take care of His Majesty.
+060.5.053 Leave it to me. I will protect him to the last!
+060.5.054 I'd expect no less of you, to catch up with us...||But I won't lose!
+060.5.055 I won't let you go any farther!
+060.5.056 Tch! <9:13>, I leave the rest to you!
+060.5.057 Leave it to me! You hurry up and fall back!
+060.5.058 General <9:13>, I pray for your success in battle!
+060.5.059 Right. Take care of His Majesty.
+060.5.060 Ugh, damn it!
+060.5.061 This way, Lord <9:18>...
+060.5.062 Here I come, boy! This time, I'm going to avenge <9:25>!
+060.5.063 Here I come, boy! This time, I won't lose!
+060.5.064 Uwooooh! Fire Dragon Meteor Strike!
+060.5.065 Prepare yourself, boy!
+060.5.066 Ungh, th... this is nothing...||I'm... General <9:13>... of the Flame Dragon... Army...||Uh... kuhh... Eliza... Take care of... Emilia... ...
+060.5.067 <9:13>, you fought splendidly...||I shall not let the time you bought us go to waste...
+060.5.068 Farewell, General <9:13>...
+060.5.069 So that's the end of the Rayguard Empire's Flame Dragon Army, too.
+060.5.070 The fierce general <9:13>... He died like a true warrior.
+060.5.097 Never mind that. If we don't hurry after the main force, we'll lose sight of them!
+060.5.071 You're right. If they ran this way, then...
+060.5.098 Most likely, they are heading for Velzeria Castle...
+060.5.072 If they get their defenses ready inside Velzeria Castle, it'll be a lot of trouble.||Hurry, everyone!
+060.5.073 <9:13>! Catch up with us soon!
+060.5.074 I know. Don't worry about me, just go.
+060.5.075 What stubborn people! I'll turn the tables on you!
+060.5.076 How dare you! I'll punish you for this later!
+060.5.077 ...Do not die.
+060.5.078 It's you who'd better protect the Empire!
+060.5.079 Heh, you need not tell me.
+060.5.080 To think that I would be wounded this badly...||But the next time we meet will be the end of you!
+060.5.081 We'll use our mobility to attack them!
+060.5.082 I'm counting on you!
+060.5.084 If you want to go on ahead, then beat me first!
+060.5.085 If I'm beaten...
+060.5.086 Even if it costs me my life, I can't let you pass!
+060.5.087 I can't let you get to His Majesty...
+060.5.088 I'll give you a cruel death...
+060.5.089 Kh, it's no good...
+060.5.090 There! I'll wipe you out!
+060.5.091 Long live the emperor! Long live the Empire!
+060.5.092 So you come to us yourselves. You've got some backbone!
+060.5.093 Not bad...
+060.5.094 My sword doesn't work on them...?
+060.5.095 So now I'm the only one left to defend this place.||But I'm not giving up! Every moment I can buy gives His Majesty that much more time to rebuild the army...||Now, you red-haired boy! Don't hold back! Come at me!
+060.5.096 You're cornered like this, and still... You're a strong man.

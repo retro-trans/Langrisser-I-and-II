@@ -1,0 +1,188 @@
+039.5.020 Lord <9:12>. I've been waiting for you.
+039.5.021 Hm, well done. Now we shall achieve what we came for.
+039.5.022 I never thought it'd be sunk in a lake...
+039.5.023 So where's Langrisser?
+039.5.024 It's enshrined on the central altar.
+039.5.025 Then let's hurry up and grab it.
+039.5.026 ...!||Looks like it won't be that easy!
+039.5.027 We will not let you have Langrisser!
+039.5.028 Tch! Someone's gotten in our way.
+039.5.029 Lord <9:12>, let's hurry. We have to get the sword before they do.
+039.5.030 Hm.||According to the sorcerer <9:15>, only two people can draw that sword: myself and <2>.||It seems we should draw up a plan where the others cover us.
+039.5.031 ...I see.||Anyway, let's hurry! We're going to get Langrisser!
+039.5.032 This is a problem. If only <9:3> were here...
+039.5.033 Please wait a little longer.||The wounds she took in the street fighting haven't fully healed yet.
+039.5.034 I understand. Let us do our best until <9:3> arrives.
+039.5.035 ...<9:12>. So you were a Descendant of Light, the same as me?
+039.5.036 That is what <9:15> said, at least.||It seems that this sword is the proof. They say my ancestor received it from a soldier of the East several hundred years ago.
+039.5.037 I see. It's true, that sword has an unusual shape.
+039.5.038 I'm told it is called a katana.||There is probably no sword on this continent with an edge as keen as this one's.
+039.5.039 I see. Then one of us two just has to get to the altar.
+039.5.040 I'll take care of the small fry. You two just think about the sword.
+039.5.041 Once we hand that holy sword to His Majesty the Emperor, this age of war will end.||The continent will be unified, and an age of peace will come.
+039.5.042 Princess! We've been waiting for you!
+039.5.043 !? What about Langrisser?
+039.5.044 The imperial army does not have it yet, either.||With your mobility, you may still make it.||I will cover you from here. Go straight to the altar... and get Langrisser!
+039.5.046 It looks like the imperial army hasn't gotten it yet, either.||We can still make it. Everyone, cover me as far as the altar! We can't hand Langrisser to the Empire!
+039.5.047 Understood!
+039.5.048 So a Dragon Knight has appeared...||Let's hurry, <2>. We can't let them have Langrisser!
+039.5.049 I know.
+039.5.050 So <9:3>'s here... It looks like we'd better hurry.
+039.5.051 I mean to make a victory here my gift to my daughter and Eliza!||It's been a while, so let me go on a rampage!
+039.5.053 <9:19>! I've heard that only a Descendant of Light can draw that holy sword.||Then before we draw Langrisser, let us defeat <2> with everything we have.||If we do that, we can draw Langrisser at any time.
+039.5.054 ...No.||If my memory is not mistaken, that man <9:12> should be able to draw Langrisser as well.
+039.5.055 ...You don't mean that he is a Descendant of Light?
+039.5.056 If that foreign sword he carries is real, then he, too, is one of the Descendants of Light.
+039.5.057 Then our only choice is to draw Langrisser before they do.
+039.5.058 That is right.||I will go to the central altar. Everyone, please cover me.
+039.5.060 Be careful! <9:6>'s fliers are coming!
+039.5.061 We must not spend too long fighting them off.||We have to get as far ahead as we can before that girl <9:3> appears.
+039.5.062 Everyone, cover us! We have to secure the route to the altar!||If the fliers get in our way, <9:3> will take Langrisser.
+039.5.063 ...? What is this sword?||Well, never mind. I'll take it for now.
+039.5.066 !? So you are one, too!||To think that the pair of foreign swords you carry was real...
+039.5.067 <9:15> of the Black Dragon Mages told me.||That only a Descendant of Light can draw this sword...||And that I, whose family has passed down these foreign swords for generations, have that right.
+039.5.068 We did it, <9:12>. Now the day the Empire unifies the continent is right before our eyes.||The time has finally come to build a world without conflict...
+039.5.069 Now the day the Empire unifies the continent is right before our eyes.||The time has finally come to build a world without conflict...
+039.5.070 So this... So this is Langrisser!
+039.5.071 We did not make it in time...
+039.5.072 ...So this sword is the legendary Langrisser!
+039.5.073 Oh no! Did <9:3> beat us to it?!
+039.5.074 Langrisser... So the time has come for me to hold you once again...
+039.5.075 Oh no, we're too late! And we were so close...
+039.5.076 So that's the legendary sword, Langrisser...!
+039.5.077 The holy sword Langrisser... With the power of that sword, we will bring peace to this age of war.
+039.5.078 So this is Langrisser. It looks like a plain old sword, but is it really that amazing?||Huh? ...I knew it, I can't draw it!
+039.5.079 So this is Langrisser.||Damn it, what's this?! It won't come out!
+039.5.080 ...Hmph. It looks like it's finally mine.||What's this!? It won't come out!
+039.5.081 With my mighty strength, there's no way I can't draw it!||Nngh!? Why? It just won't come out!
+039.5.082 This should be far enough. Now I'll go on the attack against the enemy.
+039.5.083 A single beautiful flower blooms among the waves, where a small board is floating.||What will you do?
+039.5.087 The board sank, taking the flower with it.
+039.5.089 From inside the flower, a flower spirit appeared.||The flower spirit smiled sweetly, bowed, and then vanished into the flower again.||AT went up by 3 points!
+039.5.090 Move! Don't get in my way!
+039.5.091 Impossible!? With Langrisser right before my eyes...
+039.5.092 Leave the cover to me! <2>, you two get the sword!
+039.5.093 I can fight, too, you know!
+039.5.094 Whoa! Oh no!
+039.5.095 You idiot. You've only got one life, you know!
+039.5.096 Damn it all! I'll leave the rest to you!
+039.5.097 For the sake of our ideal, I will have Langrisser!
+039.5.098 I can't fall until we have Langrisser!
+039.5.099 Ungh! You're my enemy, but that was splendid...||<2>! I'm sorry, but I leave the rest to you!
+039.5.100 Did you think you could beat <9:14> of the Ice Dragon Navy?
+039.5.101 Why?! I can't accept this!
+039.5.102 Right now, there's nothing in the world that scares me! Here I come!
+039.5.103 Nngh... Did I get too carried away?!
+039.5.104 Lord <9:12>! What should I do?||Shall I go on the offensive? Or shall I defend?
+039.5.105 Have him stand by
+039.5.106 Have him cover us to the altar
+039.5.107 Leave it to <9:18>
+039.5.108 Understood! I'll hold off the enemy here, and secure the passage to the castle!
+039.5.109 Yes, sir! I'll go on ahead, and secure the way to the altar!
+039.5.110 Leave it to me! I'll watch the battle, and act as the situation calls for!
+039.5.111 Nguh! In a place like this...
+039.5.112 <9:18>, you've done well. Fall back for today!
+039.5.113 Lord <9:12>... I'm very sorry.||Next time, I'll do my best to be of more use to you.
+039.5.114 So I am the only one left...||But I cannot give up!
+039.5.115 Now that <9:3> has been wounded, I must take Langrisser myself.||Everyone, please cover me!
+039.5.116 Are you saying that you, a Descendant of Light, will abandon your mission to protect Langrisser?!
+039.5.117 I don't remember being given any such mission!||But with Langrisser, I can put out the flames of war all over this continent! That's why I need that sword!
+039.5.118 Get out of the way!
+039.5.119 I will not let you go any farther!
+039.5.120 P-Princess. I am so sorry...
+039.5.121 You've done plenty, <9:6>. Get some rest.
+039.5.122 Yes, Princess...
+039.5.123 Kh... Was it no good...?||I can't face the princess, but I can't drag our side down any further, either. I'll bear the shame and retreat...
+039.5.124 I'm going all out! Cover me, <9:6>!
+039.5.125 Yes! I will live up to your expectations, Princess, without fail!
+039.5.126 I won't hand Langrisser to the Empire!
+039.5.127 I'll get Langrisser myself, in Lady <9:19>'s place!
+039.5.128 We can't let <9:3> take Langrisser! Hold her up, whatever it takes!
+039.5.129 I may have started late, but I'll make up for it with speed!
+039.5.130 I won't let the Empire have its way any longer! Prepare yourself, <2>!
+039.5.131 I'll hold true to the dream I believe in to the very end!||For that, I can turn my sword even on you, <9:3>!
+039.5.132 Can you dodge my sword?
+039.5.133 Eek! My wounds from the last battle are still...
+039.5.134 <9:3>! Do not push yourself. Fall back. I will manage the rest somehow.
+039.5.135 I'm sorry, Lady <9:19>...
+039.5.136 To think you'd beat us all. You really are strong, <2>...||But it won't go like this next time. We'll rebuild our forces right away, and crush your ambition!
+039.5.137 If it's not just Lady <9:19>, and I'm gone, too...
+039.5.138 Princess! Please don't push yourself, and fall back!||If we wipe out the Imperials, Langrisser will be safe! So please, I beg of you!
+039.5.139 Sorry... I'm counting on you...
+039.5.140 If it's not just Lady <9:19>, and I'm gone, too...||But I can't fight any more. Everyone, please. Wipe out the imperial army...
+039.5.142 C-curses...
+039.5.143 I won't lose to the likes of the imperial army!
+039.5.144 S-strong...
+039.5.145 Do not take my magic lightly...
+039.5.147 I won't let you take the sword! If you go any farther, be ready to die!
+039.5.148 Gufh!
+039.5.149 Then this is the end...
+039.5.150 I'll show you the power of the Kalxath fliers!
+039.5.151 I'm going to die!
+039.5.153 Langrisser... I won't... let you... have it...
+039.5.154 Hrmm... For even <9:19> and the princess to be beaten...||Now that it's come to this, we have no choice but to defeat <2> and <9:12>.
+039.5.155 Heh... It was child's play.
+039.5.156 Curse you! Now you've really made me angry!
+039.5.157 To corner us like this... That's the imperial army for you.
+039.5.159 We've swept away the enemy. Now there is no one left to get in our way.
+039.5.160 Now we can get to the altar without anyone in our way.
+039.5.162 Hm. Go on lending your strength to our Empire.
+039.5.163 I will. Let's go on doing our best for peace!
+039.5.164 Right!
+039.5.165 Now I can hold my head up when I see my daughter and Eliza. Gah hah hah hah!
+039.5.166 Looking back, it was a long road...
+039.5.167 Still, it seems I came a little late.||Let me go on a rampage from the very next battle!
+039.5.169 All right, we return to the imperial capital!
+039.5.171 I'm not done yet!||Even if they've taken Langrisser, that doesn't mean we've lost!
+039.5.158 Stop, <9:3>!||If we go on fighting, we will only suffer more losses. Let us fall back for now.
+039.5.172 Gah hah hah! I've come to help you!
+039.5.174 Heh... You're in fine spirits, <9:13>.||Shouldn't you be at Eliza's side?
+039.5.175 Is it all right for you not to be at Eliza's side?
+039.5.176 Oh! It's already been born. It's a girl.||She takes after me, a lovely little jewel of a daughter! Uwa ha ha!
+039.5.177 ...Yikes! I just imagined it...
+039.5.178 I... I see. Th-that's good news...
+039.5.179 That's right. ...But the ones to unify the continent won't be you Imperials!||I'm the one, I am the one who got the holy sword.||There's no reason why the ruler has to be the emperor!
+039.5.180 What's the matter, <2>? Hurry and hand over the sword!
+039.5.181 Infinite power is mine! I'll be the one to rule the continent!
+039.5.182 ...Are you betraying the Empire?! <2>!
+039.5.183 Betraying? No, that's not it.||If someone has to bring this continent together, then I'll do it!||I have Langrisser! I'll bring this world together, and put an end to conflict!
+039.5.184 <2>! What are you saying?! Then you're the same as the emperor!
+039.5.185 ...Ahh, it was because I feared this would happen that I sealed it away...
+039.5.186 How could this be...? I never knew that you were thinking such things!
+039.5.187 Well? Won't you join me? And let's build a peaceful world.
+039.5.188 I refuse! There is only one man I staked my hopes on, and that is His Majesty the Emperor!||Go ahead and do your best on your own!
+039.5.189 <9:4>, you're coming, aren't you?
+039.5.190 Uh, ...yeah.
+039.5.191 Sounds like fun. I'll lend you a hand, too.
+039.5.192 It's settled, then... From now on, the imperial army's our enemy, too.||I'll rule this world, and I'll do it before they can!
+039.5.206 ...This is why I could never trust you!||You killed <9:25>, and on top of that, you betray people like it's nothing! I'll kill you, if it's the last thing I do! Remember that!
+039.5.193 Boy! You'll be crying over this later!
+039.5.194 We cannot help you, either!
+039.5.195 A new age is about to begin.||And we're going to be its rulers!
+039.5.196 If the emperor has Langrisser, the Empire will have no more enemies.||A sword said to give infinite power to the one who holds it...||Is it really all right to hand it over to the Empire?
+039.5.197 Will you hand the sword over to the Empire?
+039.5.198 ...That's right. My goal is to put out the flames of war on this continent.||And for that, the Empire needs a stronger power. It needs Langrisser!
+039.5.199 Damn! We're too late!
+039.5.200 How could this be...? We were just one step away...
+039.5.202 Our dream is finally about to come true.||The dream of putting an end to this age of war...
+039.5.203 ...? What's this tacky sword?||Well, I guess it can't be helped. I'll take it for now.
+039.5.205 Well done, <2>!||With that sword, it's as if our Empire had already unified the continent.
+039.5.001 ...Hrmm.
+039.5.002 ...Isn't it here yet?
+039.5.003 Haah, haah, haah, ...isn't it here yet...?
+039.5.004 !!||...O-ohh! Is it born?!
+039.5.005 Lord <9:13>! The baby is born!
+039.5.006 O-ohh! Eliza!!
+039.5.007 Ohh! What a lovely little girl!||She takes after you, Eliza. She'll surely grow up to be a beauty!||What a lucky man I am!
+039.5.008 Oh, dear! Aren't you overdoing it a little?
+039.5.009 Not one bit! Now our family's future is safe!
+039.5.010 Congratulations, Lord <9:13>!
+039.5.011 ...I'm sorry, dear.||You really wanted a boy, didn't you?
+039.5.012 Uh... Mm.
+039.5.013 But I thought of a girl's name, too!
+039.5.014 Oh my, what is it?
+039.5.015 Mm! It's Emilia!
+039.5.016 Emilia... Emilia, what a nice name.
+039.5.017 Little lady, your name is Emilia.
+039.5.018 Can you hear me, Emilia? I'm your papa!
+039.5.019 Oh my, does she understand? It looks like she's smiling...

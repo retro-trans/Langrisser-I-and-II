@@ -1,0 +1,152 @@
+041.5.002 Is that true?!
+041.5.000 Did you call for me, Father?
+041.5.001 Mm. A report came in a moment ago.||To my surprise, it seems <2> has parted with <9:3> and the others, and joined the Empire.
+041.5.003 And that's not all. It seems they've even gotten Langrisser.
+041.5.004 The Empire has?!
+041.5.005 ...That's a serious problem.
+041.5.007 At this rate, <9:3> and the others are in danger.||Let's get ready to send soldiers to Kalxath! I'll lead them!
+041.5.008 Well said. That's my son, my pride and joy.
+041.5.009 Oh, Father. ...You're making me blush.
+041.5.010 Then I'll go and get the soldiers ready.
+041.5.011 It must be almost ten years since that boy, an orphan, came to this house...||He's grown up so splendidly.
+041.5.012 Lord <9:37>, it's terrible! The imperial army has the manor surrounded!
+041.5.013 What!? Since when?
+041.5.014 It may be small, but it looks hard to attack.
+041.5.015 If the battle drags on, reinforcements will come from Kalxath.||That would give Kalxath time to prepare to meet us.
+041.5.016 After all, this operation has to be carried out in secret.||That's why we're attacking with only a few elite units.
+041.5.017 You're right.||If word gets around that the Empire has begun its invasion in earnest, many nations might form an anti-Empire alliance.
+041.5.018 If that happens, unifying the continent won't be so easy.
+041.5.019 Use your magic effectively. Not a single soldier must be allowed to escape.
+041.5.020 You don't have to tell me. Nobody's getting away.
+041.5.021 So we're completely surrounded... And by the Empire's four great generals, too. It couldn't be worse.||How long can we fight, with no more soldiers than this...?
+041.5.022 Father!
+041.5.023 <9:5>, find an opening, escape, and go to Kalxath Castle.||And tell them of the Empire's invasion!
+041.5.024 But then, Father, you'll be...
+041.5.025 Don't worry. My manor won't fall to enemies like these!||Think only of your mission now. Remember well the art of war I taught you.
+041.5.026 We have to be careful that they don't escape by the back door.||If we let even one soldier get away, this operation is a failure. Defeat them inside the building if you can!
+041.5.027 <9:5>, don't misjudge your chance!
+041.5.029 Don't they have any intention of surrendering?
+041.5.030 Why should we have to surrender? We'll build true peace ourselves!
+041.5.031 It's that kind of fighting that drags the war out!||Why can't you see that?!
+041.5.032 They're trying to use the reinforcements as cover to escape!
+041.5.033 It would be bad if word of our invasion got out. We can't let a single soldier escape.
+041.5.034 <2>. I mean to follow your command.||We have no time to waste. Give me my instructions, and quickly.
+041.5.035 Sorry. I'll take command right away.
+041.5.036 Imperial army! Next time, I'll be waiting for you with a mighty army of my own!
+041.5.037 <9:5>... I won't let your life go to waste.||I'll unite many nations, starting with Kalxath, and defeat the Empire without fail.
+041.5.038 Father, please be safe!
+041.5.039 I'm counting on you! Join your strength with everyone's, and defeat the Empire!
+041.5.041 Father... I'll make it to Kalxath Castle, without fail...
+041.5.144 Remember this, imperial army! We'll pay you back for it!
+041.5.042 Lord <9:37>. I'll make it to Kalxath, without fail.
+041.5.043 Lord <9:5>. I'll make it to Kalxath, without fail.
+041.5.044 I'll make it to Kalxath, no matter what!||And I'll defeat that hateful imperial army!
+041.5.045 Looking closely at the stake, you see words carved on its surface.||"If thou desirest power, offer thy prayer to me. I shall grant thee the power thou wishest for."||What do you wish for?
+041.5.046 To hire more mercenaries
+041.5.047 More attack power
+041.5.048 More defense power
+041.5.142 You're right. It'd be trouble if they sent reinforcements while we're attacking Kalxath.||All right, let's go!
+041.5.049 Your command ability went up!
+041.5.052 <2>! Why are you with the Empire...?
+041.5.053 I'm sorry, <9:5>. I thought it over before I did this.||Having the Empire unify the continent is the shortest way to peace. So I'll defeat anyone who gets in the way!
+041.5.054 I'm not who I used to be, either. You won't beat me that easily!
+041.5.055 Why don't you give up this useless resistance?
+041.5.056 If we give up over every little thing, a dream will never be more than a dream.||To make it come true, sometimes we have to risk our lives and fight.
+041.5.057 I never thought... that enemies like these...
+041.5.058 Whoa! That's the soldiers of Salrath for you!
+041.5.059 I don't want to cut down people who won't resist, but it's different if they turn their swords on me.
+041.5.060 Damn it! To think they'd wound me!
+041.5.061 You have been shown how great the difference in our strength is, and still you defy us...?
+041.5.062 Tch! Did I let my guard down...?
+041.5.063 Ah, kh! How careless of me!
+041.5.064 Come on, move, move!
+041.5.065 B-blast, how careless!
+041.5.066 Oh, how amusing. You turn your sword on me?
+041.5.067 Just a little longer. A little longer, and the age of His Majesty will come.
+041.5.068 It cannot be helped. I must not push myself any further.
+041.5.069 ...Forgive me, <9:5>. Avenging you will have to wait.||But I'll be back, without fail. And when I am, I'll destroy the Empire and avenge you. Bear with it until then...
+041.5.070 I won't let you get in <9:5>'s way!
+041.5.071 I won't let you people run wild any longer!
+041.5.072 That's the imperial army for you. But I can't afford to die here!
+041.5.073 Uwoooh, move! If only you people hadn't come, then <9:5>... <9:5> would be!
+041.5.074 I won't die! Until I've avenged <9:5>, I can never die!
+041.5.075 <9:5>! Now, hurry!
+041.5.077 Don't worry about me! You must live, and tell Kalxath of the Empire's invasion!
+041.5.078 ...All right. Please be safe, Father.
+041.5.079 I'm counting on you...
+041.5.080 Father... I'll live, and I'll make it to Kalxath, without fail.
+041.5.081 I can't let you beat me here!
+041.5.082 I won't lose! For my father's sake, too, I can't lose, no matter what!
+041.5.083 You're in my way! I can't let my father's death go to waste!
+041.5.084 Don't you go underestimating us soldiers of Salrath!
+041.5.086 I don't want to die yet. I don't... want...
+041.5.087 No! Don't come any closer!
+041.5.089 Now, hurry and head for Kalxath!||At least one of us should be able to make it there!
+041.5.090 Now, hurry to Kalxath!
+041.5.091 For the sake of Lord <9:37> and Lord <9:5>, too, I'll get to Kalxath, no matter what!
+041.5.092 Those Imperials, getting carried away!
+041.5.093 So I'm finally going to join my friends, too...?
+041.5.094 As if I'd let the Empire have its way! I'll get out of here alive, no matter what!
+041.5.095 Die!
+041.5.096 So they've come for me...
+041.5.097 It's selfish of me as a parent, but please look after <9:5>.
+041.5.098 Yes, my lord! Leave it to me!
+041.5.099 I'll protect Lord <9:5> myself!
+041.5.100 Lord <9:5>. I'm so sorry I couldn't protect you...||Ungh!
+041.5.101 I'm sorry, everyone.||If only I'd been stronger, it wouldn't have come to this...||But whatever happens, I'll make it to Kalxath!
+041.5.103 Misha... I'm sorry, I'm done for...
+041.5.105 It's not like me to fall back without doing anything...||At the very least, I'll give the imperial army a taste of what we can do!
+041.5.106 You're in my way! Move! I'm going to Kalxath!
+041.5.107 H... how strong they are. I never knew...
+041.5.108 I'll make it to Kalxath, whatever it takes. Here I go!
+041.5.109 Go back to your Empire! This is no place for the likes of you!
+041.5.110 I-impossible! For me... to die...
+041.5.111 We can't afford to lose.
+041.5.112 As if I'd lose over a thing like this!
+041.5.114 Ungh! Is this as far as I go?! <9:5>, I'm sorry...||I never did anything for you that a father should...
+041.5.115 What are you saying?!||You took me in, an orphan, and brought me up as if I were your own child!||You're the father I'm proud of! What more... could I ever wish for...?
+041.5.116 So this is the end for our Salrath, too...||<2>... Anyone in your way, you remove by force. Is this the peace that you were looking for?||If you do it like that, all you'll ever earn is people's hatred!
+041.5.117 But in this age of war, how many lives will be lost before people can understand each other?||I want to wipe war itself out of this world!
+041.5.118 You hate war, and yet war is the only way you can make your ideal come true.||Take a good look at how you contradict yourself.
+041.5.119 Kh, I can't go on...||...<2>. Anyone in your way, you remove by force. Is this the peace that you were looking for?||If you do it like that, all you'll ever earn is people's hatred...
+041.5.121 ...Father! Please, hang on!
+041.5.122 I always had you study nothing but chivalry and the art of war...||You must have wanted to do all kinds of things, and play like an ordinary child...
+041.5.124 I'm sorry, <9:5>. This is the last selfish thing I'll ask of you...||To Kalxath... ...be sure to tell... Take care... of the rest... ...my... son...
+041.5.125 Father!||... I'll make it to Kalxath, without fail. Please watch over me from heaven.
+041.5.130 <9:5>!
+041.5.131 I'm sorry... Father...||I still had so much to learn...
+041.5.132 Hang on, <9:5>!
+041.5.133 Thank you... for bringing me up... when I was an orphan...||Please forgive me for dying... without ever repaying you...||I'll be praying for you... Father... from the next world...
+041.5.134 <9:5>!!||I never thought of you as anything but my own, not even once.||Even if we didn't share the same blood, you were a son I was proud of.||And yet... And yet they... Damn you, Empire! You fiends!! I'll never forgive you!
+041.5.137 I see... ...I'm sorry, Father... It looks like... I can't... keep my promise...
+041.5.138 ...It's over.
+041.5.139 Battles like this one are hard. That was tough.||And neither <9:5> nor his lordship was a bad person...
+041.5.140 But this, too, is to lead the Empire to victory and build a peaceful world.||If you're whining over this much, how will you ever manage Kalxath Castle!?
+041.5.141 ... I am concerned about whoever sent soldiers here.||To be safe, we should defeat that person as well.
+041.5.143 So there was still somebody who could send reinforcements to Salrath.||We can't just overlook this. I'm sure they'd send reinforcements to Kalxath, too.||Then we should defeat them first.||All right! Before we lay siege to Kalxath, we'll defeat whoever sent those reinforcements!
+041.5.145 Oh no! They got away!
+041.5.146 And we were so close...
+041.5.147 Should we have fought more carefully...?
+041.5.148 It's frustrating, but we're no match for them any more. There's nothing for it but to escape.||Now, everyone, let's hurry to Kalxath! And let's tell them of the imperial army's invasion!
+041.5.149 It's frustrating, but we're no match for them any more. Everyone, let's escape!||It doesn't matter who! Just tell Kalxath of the Empire's invasion!
+041.5.150 Lord <9:37>! Are you all right?!
+041.5.151 Ohh, you're <9:7>'s soldiers!
+041.5.152 Yes. The Empire's movements were suspicious, so we were told to come and see.
+041.5.153 Just in time. This place won't hold out any longer.||All forces, retreat, and head for Kalxath Castle! You must run, too!
+041.5.154 Are you sure, my lord?
+041.5.155 I'm all right. But my son...
+041.5.156 ...I see. I'm sorry.||The Empire's movements were suspicious, so <9:7> told us to come and see, but we never thought that...
+041.5.157 So that's how it was. But this place won't hold out any longer.||It's frustrating to leave like this, but we have no choice but to run to Kalxath. We'll tell them of the Empire's invasion, and form an anti-Empire alliance!
+041.5.158 Understood!
+041.5.159 It doesn't matter who! Run to Kalxath, and tell them of the Empire's invasion!
+041.5.160 It doesn't matter who! Run to Kalxath, and tell them of the Empire's invasion!||All forces, retreat to Kalxath!
+041.5.161 I'm sorry. Because I was so useless, my father is already...
+041.5.162 ...I see. I'm sorry.||And <9:7> had sent us all the way here, too...
+041.5.163 It's no good. It looks like we came too late...
+041.5.164 Not yet! Let's at least tell Kalxath of the Empire's invasion!||Then Kalxath will surely bring together an army to stand against the Empire!
+041.5.165 All right. Everyone, let's escape to Kalxath!
+041.5.166 What!? Reinforcements?||Well, never mind. We'll just defeat them all together!
+041.5.167 Indeed. But to think that there is someone around here who can send soldiers...||We cannot leave that be...
+041.5.168 After we take this place, we should find out where they are and crush them.
+041.5.169 You're right. If we leave them alone, they'll be trouble later on.
+041.5.170 Once we take this place, we'll have to find out where they are and crush them.||If we leave them alone, they'll be trouble later on.

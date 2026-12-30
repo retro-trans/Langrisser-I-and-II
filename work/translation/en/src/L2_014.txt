@@ -1,0 +1,132 @@
+014.5.000 No! Let me go!
+014.5.001 ...Hmph.
+014.5.002 Struggle as you may, you cannot escape.
+014.5.003 I need you to break the seal on the demon sword, after all.
+014.5.005 Soon, all will be ready. Behave yourself until then.
+014.5.051 <9:19> should be looking into that for us.||Let's concentrate on breaking through here.
+014.5.006 I'm sorry for calling you out at a time like this...
+014.5.007 No, it's fine.
+014.5.008 Anyway, what's wrong?
+014.5.009 H-hey, <2>?
+014.5.011 Are you worried... about <9:1>?
+014.5.013 I just hope she's safe...
+014.5.014 U-um, <2>.
+014.5.015 This might be a bother to you, <2>, but listen.
+014.5.016 ...I think it's better to say it than to regret not saying it, so I'll say it.
+014.5.018 I... I'm in love... with you, <2>...||Ever since I first met you at the Temple of Light... All this time...
+014.5.019 Ch-<9:3>...
+014.5.020 ...I know... that you, <2>... um... that you love... <9:1>.
+014.5.021 But even though I know it, I just couldn't help it...||I couldn't just keep quiet about it forever...
+014.5.022 ...You're the first person... I ever fell in love with... That's why...
+014.5.024 Aah, now that I've said what I wanted to say, I feel so much better!
+014.5.025 I'm sorry, <2>, for saying such strange things.
+014.5.026 ...What I said just now... please forget it...
+014.5.027 <9:3>... I'm sorry...
+014.5.028 Huh? I wonder why there're tears coming out...
+014.5.029 <9:3>?
+014.5.030 I'm sorry, <2>. Just for now... just for now is enough...||Just for a little... let me cry... in your arms...
+014.5.031 Ho... So this is Velzeria.
+014.5.032 Let's hurry and land.
+014.5.033 Just as I thought... I knew you'd land here.
+014.5.034 <9:2>?!
+014.5.035 The ritual to release Alhazard will begin soon.||We can't let them go any farther.
+014.5.036 I know.
+014.5.037 Anyone who gets in our way dies.
+014.5.038 Well, this is gonna be a pain.
+014.5.039 But why has she joined the army of darkness?||She should be human, just like us. It's strange.
+014.5.040 You're right. <9:1> said she's her twin sister, too.
+014.5.041 I think <9:15> is most likely controlling her.
+014.5.042 Let's try not to hurt <9:2> if we can help it!||I feel so sorry for <9:1>! She's the only family she's got...
+014.5.043 But listen, <9:4>. Ya never know what'll happen on a battlefield.||It may sound cold, but we're fightin' to stop Alhazard from being revived.||We can't go losin' because we showed the enemy mercy. ...No way.
+014.5.044 ...I understand how you feel, too, <9:8>.||But let's do everything we can!
+014.5.045 Both of you, leave it to me. I won't let her be killed, no matter what.||But we can't afford to lose, either. It might get rough, but let's try to capture her!
+014.5.046 Heh heh heh... Try it, if you can!
+014.5.047 Wipe out the Descendants of Light!
+014.5.048 Leave it to us. Let's show these humans our power!
+014.5.049 If <9:2> has gone to the ritual, it looks like there's no time left...
+014.5.050 But where in the world are they holding the ritual?||If we don't know where it is, there's nothing we can do.
+014.5.052 The ritual ought to be over by now. Let us withdraw!
+014.5.053 You were quite entertaining, boy!||Now begins the age of us demons! Fwa ha ha ha...
+014.5.054 Aah! These evil waves...!||The demon sword... The seal on Alhazard has been broken!
+014.5.055 H-how could this happen?! We couldn't stop the revival of the demon sword...!
+014.5.056 Stop, <9:2>!||<9:22> is already dead, isn't he? Why do you serve <9:21>?
+014.5.057 Don't use my name so freely! We need Lord <9:15>, who breaks the seal on Alhazard,||and Lord <9:21>, who has the strength to use Alhazard.||Lord <9:21> has made a pact with the god of darkness. He has become master of us demons in Lord <9:22>'s place.||Descendants of Light! Your fate, too, runs out here!||This will be the last place you ever see.
+014.5.058 Heh heh heh...||Red-haired boy! I wish I could have shown you that old geezer, bleeding and writhing in agony!
+014.5.059 Kh...
+014.5.060 Fwa ha ha ha! Do you hate me? Do you want to kill me?||That hatred and that anger are the source of our power. Now, hate me! Hate me more!
+014.5.061 Don't, <2>! If you fight with nothing but anger and hatred, you'll be no different from them!
+014.5.062 You're right. Thank you, <9:3>.||Doren used to say so, too. That you should never lose sight of yourself, no matter what...
+014.5.064 I'm all right now, <9:3>. You don't have to worry.||Besides, if I lose my cool, we'll lose even a battle we could win.
+014.5.065 Oh...? You're no fool. That's a leader for you.
+014.5.066 Oh, be quiet! Talk big while you still can!
+014.5.067 Now you're the only one left, <9:62>!||It's time for me to avenge Doren!
+014.5.068 Don't make me laugh!||Do you really think the likes of you can defeat me?!
+014.5.069 A nut unlike any you've ever seen lies on the ground. Will you eat it?
+014.5.070 MP went up by 4 points!
+014.5.071 As if I'd die in a place like this!
+014.5.072 Boy! You've done well to make it here!||But how long will that devil's luck of yours hold out?!
+014.5.073 Don't take me lightly!
+014.5.074 Kh! When we've finally made it to Velzeria...
+014.5.075 Whoa! Sorry, I can't fight any more, at a time like this...
+014.5.076 Here I come!
+014.5.077 Eeek! That hurts!
+014.5.078 Blast it! They hit me in a blind spot!
+014.5.079 Hngh! At such an important moment... ...I'm falling back! Kh!
+014.5.080 Prepare to die, you lot!
+014.5.081 Damn it!
+014.5.082 Ahh... And just when the seal on Alhazard is about to be broken...
+014.5.083 Whoa?! Is this because I neglected the basics of battle...?
+014.5.084 You're pretty good! To think I let you land so easily...||It seems I underestimated you a little.||Next time, I'll fight you in earnest! Go, my servants!
+014.5.085 You're pretty good! To think you could move so quickly...||That's the Descendants of Light for you. But I'm going to finish you off here!
+014.5.086 Kh... Impossible... That mere humans... could beat me...
+014.5.087 Guguh!
+014.5.088 Uwoooogh!
+014.5.089 How dare mere humans defy us demons!
+014.5.090 Now, rest in peace in my arms!
+014.5.091 Ugyaaah!
+014.5.092 GYAAAAA!
+014.5.093 GYAGYAAAA!
+014.5.094 GUGAAA!
+014.5.095 GUGUGUUU!
+014.5.096 GUGOOOH!
+014.5.097 GOOOH!
+014.5.099 My grudge against you Descendants of Light has been building for a long, long time. You above all, red-haired boy!
+014.5.101 So you don't know, after all.||Lord <9:22> gave me the mission of wiping out you Descendants of Light...||But when I found you and tried to kill you, one old geezer got in my way...
+014.5.102 What?! Then you're <9:62>! You killed Doren!
+014.5.103 That's right. Thanks to him, I lost my left arm, and it's taken until now to grow back.||But the wound has healed! This time, I'll give you all a bloodbath.
+014.5.104 I'll never forgive you! I'll take you down myself, no matter what!||Prepare to die!
+014.5.105 I'll turn the tables on you! Here I come, boy!
+014.5.106 I won't blunder like last time. I'll end the bloodline of the Descendants of Light right here.
+014.5.107 I'll send you on to the next world!
+014.5.108 Don't get cocky! Mere humans could never beat us, who've been given the power of darkness!
+014.5.109 You're good...||But it's reckless to defy Lord <9:21> with no more than that.||A miserable death is all that awaits you in Velzeria...||Once Alhazard is released, it'll be easy to create others as strong as me.||If you have trouble with the likes of me, turning your swords on Lord <9:21> is the same as going to your deaths.||I'll be waiting for you in hell! Fwa ha ha... Gufh!
+014.5.110 Doren... I beat him. Rest in peace...
+014.5.111 I wanted to beat him with my own hands, for Doren's sake, but...||At least rest in peace, Doren...
+014.5.112 Fwa ha ha ha... Suffer more! Suffer more!
+014.5.114 Because I'm a Descendant of Light, I got Doren killed...||...It's as if Doren died in my place...||From now on, too, many of the people around me may go on dying.||And I can't even protect them...?
+014.5.115 <2>...
+014.5.116 <2>.||It may have been fate that you were born a Descendant of Light.||But the friends gathered here did not gather because you are a Descendant of Light.||Is it not because they believed in you yourself that they've fought beside you all this time?
+014.5.117 That's right, <2>.
+014.5.118 Is there not only one way, to go forward...?||Not just as a Descendant of Light, but as yourself...
+014.5.119 ...You're right. It's not too late, even now.||I'll join my strength with everyone's, stop the revival of Alhazard, and protect this world!
+014.5.120 ...But I'll stop the revival of Alhazard, no matter what!
+014.5.121 Let us hurry, <2>.||If the power of Alhazard is revived, it will be far more than we can handle.
+014.5.122 Let's hurry, everyone. It looks like the ritual to unseal Alhazard is about to begin.||Now, we're going to the Temple of Darkness! And we're going to defeat <9:15>!
+014.5.123 Impossible... Are you saying that whole force was destroyed?||What terrifying strength. Is this the power of the Descendants of Light?
+014.5.124 Lady <9:20>!||The ritual preparations are complete. Please return at once.
+014.5.125 Ugh, all right.||I can't die until the demon sword is revived...||For the sake of the age of darkness!
+014.5.126 All right.||Soon, the demon sword will be revived! At last, the age of darkness will come to this earth!
+014.5.127 It looks like the preparations for the ritual are done.
+014.5.128 There's no time left. We have to stop the ritual and keep Alhazard from being revived!
+014.5.129 We won't let you hinder the revival of Alhazard.||To create our world of darkness, we will protect Lord <9:21> and Lord <9:15>!
+014.5.130 There's no other way. It looks like we'll have to beat them and break through.
+014.5.131 ...Interesting. I'll fight you, and see whether the wound I took back then has healed.
+014.5.132 GYISHAAAAAA!
+014.5.133 Now, let us turn these Descendants of Light to ashes!
+014.5.134 SUGOOH!
+014.5.135 I am sorry to be late.||It took me some time to find the Temple of Darkness.
+014.5.136 So did you find it?
+014.5.137 Yes.||A little to the north of here is a temple known as the Temple of Darkness.||It seems the ritual of revival will be held there.
+014.5.138 Teacher! It looks like that ritual's about to start!||And <9:2>'s gone off to the Temple of Darkness...
+014.5.139 <9:19>! It looks like the preparations for the ritual are finished.||...<9:2> seems to have headed for the Temple of Darkness, too...
+014.5.140 <2>! Let us hurry!||So that Alhazard is not revived!

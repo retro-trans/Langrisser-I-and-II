@@ -1,0 +1,99 @@
+063.5.011 You are as spirited as ever. Spare me the idle talk, and come at me!||I built the Empire with <9:15>, and they call me emperor, but I was once a mercenary whose name was known across the continent.||I am not like those kings and nobles who can do nothing!
+063.5.005 Your Majesty, forgive me for interrupting!
+063.5.000 Your Majesty... How are you feeling?
+063.5.001 Hm. Thanks to your treatment, I feel better than before.||By the way, how do things stand outside the castle?
+063.5.002 <9:13> and <9:14> fell as we retreated.||At present, the Blue Dragon Knights, led by <9:12>, are defending the castle gate to the death.
+063.5.003 I see... Because I was not strong enough, I have caused you all trouble...||<9:15>... Was I such a small man after all?
+063.5.004 Your Majesty... That is...
+063.5.006 What is it?
+063.5.007 Lord <9:12> has... The castle gate has been broken through!
+063.5.008 We've finally got you cornered, <9:21>!
+063.5.009 This is the end of the Rayguard Empire!
+063.5.010 Just you wait! I'll have your head in no time!
+063.5.012 Now, come! I shall show you my strength!
+063.5.013 ...Heh heh heh, it's you who are the spirited one.
+063.5.014 That voice...!
+063.5.015 Heh heh heh, how far you've fallen, Emperor...
+063.5.016 <9:22>...
+063.5.017 <9:22>, stay back! I'm the one who's going to defeat him!
+063.5.018 That's right.||Speaking as a mercenary, we can fight easier when the king stays put in his castle, and doesn't come out to the front.
+063.5.019 ...I see.||If I can take it easy, then so much the better for me.||... It may be amusing to watch humans kill each other.||I'll leave this to you. I'll be waiting in Velzeria. Do your best.
+063.5.020 Now, prepare yourself, <9:21>! This is the end for you!
+063.5.021 That's... far enough... I won't let you... get any closer... to His Majesty...
+063.5.023 Wh-what!? With wounds like that...!
+063.5.024 What a man...
+063.5.025 <9:12>, do not push yourself.||There is no need for you to risk your life as well, just to keep me company.
+063.5.026 What are you saying, Your Majesty?! I entrusted my dream to the Empire... no, to Your Majesty.||Please let me go on dreaming the dream I believed in, to the very end!
+063.5.027 ...I thank you for your loyalty...
+063.5.034 This is the end! Here the curtain falls on the history of the Empire.
+063.5.035 As if I would lose to you people of darkness!
+063.5.037 Now we need not fear the army of darkness.||We shall attack Velzeria right now, and strike down <9:22>!
+063.5.038 Kh...!
+063.5.039 <9:12>! Do you still mean to fight?!||Don't you see that it's pointless to fight any more?!
+063.5.041 Uwah! And we were so close!
+063.5.042 Tch! Not bad...
+063.5.043 Ow!
+063.5.044 You can't go on! Stay back, <9:11>!
+063.5.045 ...A-all right.
+063.5.046 GUGIGI!
+063.5.047 WOOOON!
+063.5.048 Why did you push yourself so hard to come here...?||If only you hadn't come, I would not have had to kill you...
+063.5.049 ...I'm sorry. To a man, a dream is worth more than anything else.
+063.5.050 You fools who defy the darkness... You are going to die!
+063.5.051 Kuhh! ...<2>. I leave the rest to you!
+063.5.052 Ugh... kh! It hurts so much, I can't concentrate on attacking...
+063.5.053 <9:1>, that's enough. Stay back!
+063.5.054 I'm sorry, <2>...
+063.5.055 Ugh... guh...
+063.5.056 Your Majesty, Your Majesty!
+063.5.057 A man should not lose his head... With this wound, I am beyond saving. More importantly, are you all right?
+063.5.058 ...Yes.
+063.5.059 ...I see. That is good.||I thank you for having followed my dream until now.
+063.5.060 What are you saying...? Your Majesty's dream... is our dream!
+063.5.061 This is my last request... no, my order.||Do not ever think of avenging me. You have done much for me. I thank you, <9:12>.||<2>. If anyone can do it, it must be you, who shattered my dream.||At least... rid this world of conflict... ...Please... ...
+063.5.062 Your Majesty...!
+063.5.063 Your Majesty, how are you?
+063.5.064 ...Heh. To be honest, with this wound, I am beyond saving...||More importantly, are you all right?
+063.5.065 ...I am grateful for your concern.
+063.5.066 ...I see. That is good. ...Guh!
+063.5.067 I have one last request... no, an order.||Do not think of avenging me. You have done much for me. I thank you...
+063.5.069 <2>. If anyone can do it, it must be you, who shattered my dream.||At least... rid this world of conflict... ...Please... ...
+063.5.071 This is the end of the Empire, <9:21>...
+063.5.072 I built my nation by force.||So if one with more strength than I destroys it, there is nothing strange in that.||I am only sorry for those who staked their lives for me...
+063.5.073 That's not how it is. Whoever's dream you follow, you do it by your own will.||So I left the Empire for <9:22>. That was my will, too.||Everyone has the right to choose their own path, don't they?
+063.5.074 That is true... But not everyone is as strong as you are.||Many obey the strong, even as they resent it.||Because they cannot believe even in themselves, they walk a path others have chosen, and look for an easy life.||Those who cannot believe even in themselves could never trust others...||Flattery, suspicion, betrayal... Most people are weak. That weakness gives rise to conflict.||That is why I sought to unify them by force.
+063.5.075 Rest easy. Even without you, we'll unify this world.
+063.5.076 ...Then try it. But remember this!||You cannot gain peace by joining hands with the darkness. There is only despair, and nothingness.||In the end, humans and darkness can never live side by side...
+063.5.077 Rest easy, <9:21>. Conflict will soon be gone. I'll rule this world.||Only those with great power can govern weak humans. And I have that power.||You can watch from hell.
+063.5.078 Now, the Descendants of Light are next. Once we defeat them, we'll have no more enemies!
+063.5.079 Now, next we defeat those Descendants of Light. They're an eyesore.
+063.5.080 The world that Lord <9:22> wished for will soon come true.
+063.5.081 All right, this is the last battle! Let's give it everything we've got!
+063.5.082 I cannot accept the existence of the darkness. For that, I...||Heh, never mind. Now, die!
+063.5.083 To think that my magic... would not work...||...Forgive me, Your Majesty... I could not... give you the world...
+063.5.084 ...<9:15>. I have no regrets.||Even if I am to die here, it was the finest of lives...||Rest in peace. I shall be there soon, too.
+063.5.085 ...Heh... ...
+063.5.086 L... <9:12>... Please don't push yourself any more! This time, you'll really die!
+063.5.087 I don't care! I have already given my life to His Majesty.||As a soldier of the Empire, I will carry out my mission to the very end.
+063.5.089 ...I'm sorry that I'm such a clumsy man. But the darkness, at least, I must destroy.||Even if it means crossing swords with you...
+063.5.090 Here I come, <2>!
+063.5.091 <9:12>, stop this!||There's no point in defying us any more!
+063.5.092 I told you! The hope of all mankind depends on this battle!||I can't lose to you!
+063.5.093 Uguhh! His Majesty... I must protect...
+063.5.094 <9:12>... Goodbye... my...
+063.5.095 Farewell, my worthy rival...
+063.5.096 <9:12>... I wonder how many lives I have taken.||Not only those of my enemies. I have taken the lives of many who were on my side, too...||But for the sake of those who have died for me, too, I cannot lose!
+063.5.097 Forgive me, <9:2>.
+063.5.098 P-protect His Majesty...
+063.5.100 Here we go! Drive them back!
+063.5.101 There is no need for haste. We need only fight by making use of the way this castle is built.||It was not for nothing that we chose Twin Castle as our stronghold.
+063.5.102 ...Yes, sir. Understood.
+063.5.103 Gwahh! I leave the rest... to you!
+063.5.104 Next, you'll fight me!
+063.5.105 Hrngh! H-how I regret...
+063.5.106 They're... too strong... Long live the Empire! Long live Emperor <9:21>!
+063.5.108 Nugwaah!
+063.5.109 It seems that this is as far as I... Ugh, ungh!
+063.5.110 My... my magic is running out...
+063.5.111 ...If only I had never thought of giving Your Majesty the world...
+063.5.112 Do not say that, <9:15>. It was I who accepted your invitation.||By my own will, I chose the path of taking the world with you. No one is to blame...

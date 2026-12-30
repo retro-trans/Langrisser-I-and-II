@@ -1,0 +1,53 @@
+058.5.000 Everyone, hurry!||We're going to strengthen the castle's defenses while <2> and the Empire are fighting!
+058.5.002 The Empire's got Alhazard, and <2>'s got Langrisser.||Whichever side wins, they'll have both of 'em. Have we got any chance of winnin'?
+058.5.004 I don't think the battle between the Empire and <2> will be over that quickly...||If we strengthen our defenses in the meantime, they won't be able to take us so easily.
+058.5.005 Heh... You'd better not count on that.
+058.5.006 What!? They're here already?!||And that means <2> beat the Empire?!
+058.5.007 But why is <2> with monsters!?
+058.5.008 If we take this place, the Descendants of Light will lose their base.||Lord <9:22> said to give it all we have.
+058.5.009 Heh heh, just leave it to me!
+058.5.010 And I want you to capture a girl called <9:1>.||To break the seal on the demon sword Alhazard, we need the priestesses of light and darkness.||That's why I want you to capture <9:1>, the priestess of light.||Whatever you do, don't let that girl lose her life!
+058.5.011 I've heard from <9:22> that we're to capture <9:1>.||But how do you plan to do it?
+058.5.012 With this rod that Lord <9:22> gave me, I'll send the priestess of light to Velzeria.||So cover me, so that I can get to that girl's side.||Then again, wiping out everyone but her would be one way, too.
+058.5.013 All right, let's see how things go for now!
+058.5.014 So it's finally begun...
+058.5.015 To think that <2> would join hands with monsters...
+058.5.016 It is a sad thing, when he was born a Descendant of Light.
+058.5.017 <9:1>'s trying to run away.||It'll be bad if we let her go. Let's get after her, quick!
+058.5.019 It looks like that sorceress has noticed what we're after...
+058.5.021 Don't get impatient, <2>.||You've got to watch how the battle's going, too, if you want to win.
+058.5.024 I can't let them break the seal on Alhazard.||So I can't let myself be captured... Goodbye, everyone... And <2>...
+058.5.033 Oh, no... If I fall back here...
+058.5.034 Don't worry. We just have to wipe out everyone but <9:1>, right?||Don't push yourself. Stay back.
+058.5.035 It's all right. We just have to wipe out everyone but <9:1>!
+058.5.036 I'm counting on you...
+058.5.037 NNGH... IT WAS NO USE...
+058.5.038 UHH... AND YOU ARE ONLY HUMANS...!
+058.5.047 I can't let <2> get any farther than this!||Let's give it a go!
+058.5.048 Lady <9:19>, I'm sorry! Looks like I can't be your guard any more...
+058.5.050 ...Princess! Please take Lady <9:1> and Lady <9:19>, and escape from here!
+058.5.051 Are you telling me to abandon the castle?
+058.5.101 ... All right...||I won't let your life go to waste. Don't ya worry about the rest, just fight all ya want!
+058.5.075 I can't let you pass! Even if it costs me my life!
+058.5.077 How could this happen?!
+058.5.083 My magic was supposed to be perfect... Guhh!
+058.5.092 That hasn't changed, even now.||But I'm not leaving the unification of the continent to anyone else.||I'll be the one to bring this continent together! Even the demons!
+058.5.093 You really have changed...||The you I used to know would have looked for a peace born of trust, not of power.
+058.5.094 I don't mean to talk about this any longer. <9:1>, I'm taking you with me.
+058.5.095 What's this sound?||Is Langrisser trembling?
+058.5.096 What's wrong, <2>?
+058.5.104 ...No, it's nothing.
+058.5.097 What's the matter, <2>?
+058.5.099 ...Well, never mind. Right now, taking <9:1> with us is more important...
+058.5.100 All right! Let's get moving, quickly!
+058.5.105 To think that <9:22>'s servants are here...||Ah! Could it be...?
+058.5.109 <9:22> is most likely trying to capture you, and make you break the seal on the demon sword.||Now, I will protect you as far as the back gate. Please escape, quickly!
+058.5.112 Please leave the castle to us, and escape as well, Lady <9:19>!
+058.5.113 ...I understand.
+058.5.114 It means leaving the front line, but I must protect <9:1>...
+058.5.116 You there, you're coming with me.
+058.5.118 Stop this!
+058.5.119 <9:1>! I'm coming to save you!
+058.5.120 You can never escape from me.||O you who govern time and space, by our ancient covenant, carry this one to that place...
+058.5.123 Now we can break the seal on Alhazard.||We're heading for the underground temple, to hold the ritual!
+058.5.126 ...No, it's nothing.||All right! We have no more business here. Let's get moving, quickly.

@@ -1,0 +1,139 @@
+083.5.000 It's K-izumi!
+083.5.003 So this is the legendary pub, the Baldea. I never thought it'd be sunk in a lake...
+083.5.001 You're finally here, K-izumi. I'm tired of waiting.
+083.5.002 Yes, good work! Now we'll have what we came for this time.
+083.5.004 So where's this sake Langrisser?
+083.5.006 That sake looks kind of like a sword.||All right, let's hurry up and grab it.
+083.5.007 ...!||It looks like it won't be that easy, mew!
+083.5.010 Let's hurry, K-izumi. We have to get the sake before they do.
+083.5.011 Yep.||According to the sorcerer T-matsu, only two people can take that sake, me and Shind-O.||It'd be better if we plan for everyone else to cover us.
+083.5.012 ...I see. (If I don't hurry, he'll drink it before I can.)||Anyway, let's hurry! We have to get Langrisser!
+083.5.013 You say that, but you just mean to drink the sake first!||I won't let you!
+083.5.014 Urk!||...You're a sharp one.
+083.5.015 This is a problem. If only T-zaki were here...
+083.5.016 Please wait a little longer.||After working all night, T-zaki's head doesn't seem to be quite clear yet.
+083.5.017 All right. Let's do our best until <9:3> gets here.
+083.5.018 ...K-izumi. So you were a Descendant of Drunks, too, just like me.
+083.5.019 At least, that's what T-matsu said.||It seems this sake flask is the proof.
+083.5.020 I see. It's certainly a sake flask with a shape of its own.
+083.5.021 They say it's what's called Shigaraki ware.||Most likely, there's no other sake flask like it on this continent.
+083.5.023 It's just an excuse, just an excuse.||It doesn't matter who goes, but if T-ra gets it, he'll drink it all by himself.
+083.5.024 Though a drunken T-mura might be fun.
+083.5.025 In the end, it's up to the player who goes to take it.||Now, I wonder who'll be the first one there this time?
+083.5.026 If I get the chance, I'd like to go, mew.
+083.5.027 Hah! It's going to be me, the genius T-ra, of course!
+083.5.028 T-zaki! We've been waiting for you!
+083.5.029 Hiya! Haven't you got the sake Langrisser yet?||Couldn't you even get it before I got here? You people are useless!
+083.5.030 The sake's safe, for goodness' sake!
+083.5.031 Maybe I'll go home after all...
+083.5.032 What did you say?!||To think that such a refined pun would go over your head!
+083.5.033 What's refined about it?!
+083.5.034 Why, all of it! You might even call it pun-derful...
+083.5.035 ...Yes, yes.
+083.5.036 Anyway, the imperial army hasn't got it yet, either.||If you use your mobility, you might make it in time.||I'll head for the altar, too, of course...
+083.5.037 Okay!
+083.5.038 It looks like the imperial army hasn't got it yet, either.||We can still make it. Everyone, cover me as far as the altar! We can't let the Empire have Langrisser!||By the way, what happened to F-no?
+083.5.039 He went off somewhere to buy toys.
+083.5.040 He always buys them as soon as he gets paid...
+083.5.041 Uh-oh! A Dragon Knight's shown up...||Hurry, Shind-O. We can't let them have Langrisser!
+083.5.043 So T-zaki's here... We'd better hurry.
+083.5.044 Hiya!||You're all so cold, not inviting me to the party!||I'm gonna go right ahead and run wild!
+083.5.046 F-no! I've heard that only a Descendant of Drunks can take that holy sake.||Then, before we take Langrisser, let's beat Shind-O with all our might.||Then we can take Langrisser any time we like.
+083.5.047 ...No.||If my memory is right, that man K-izumi should be able to take Langrisser, too.
+083.5.048 ...Don't tell me he's a Descendant of Drunks?
+083.5.049 If the sake flask he has is real, then he's a Descendant of Drunks, too.
+083.5.050 Then we have no choice but to take Langrisser before they do.
+083.5.051 Exactlyyy.||I will head for the altar in the center. Please cover me, everyone.
+083.5.052 No keeping it all to yourself!
+083.5.053 ... ...
+083.5.054 Why are you so quiet!?
+083.5.056 We can't take too long fighting them off.||We have to get as far ahead as we can before T-zaki shows up.
+083.5.058 Heh... So this is Langrisser.||Glug, glug...||Puhaah! That's a twenty-five-year-old for you! You can taste the age!
+083.5.059 Aah, he drank it first!
+083.5.060 You did it, K-izumi.
+083.5.061 This... So this is Langrisser!||Glug, glug...||Buhah! Cough, cough...
+083.5.062 You idiot, what a waste! Don't spill it!
+083.5.064 Phewww!||That's a twenty-year-old holy sake for you. You can taste the age.||Now, let's drink! Let's have a party, everyone!
+083.5.066 ...So this sake is the legendary Langrisser!||Glug, glug...||...Pf... pffft...
+083.5.067 ...Huh... T-zaki...?
+083.5.068 Kyahahahahahahaha hahahahahahahaha hahahahaha...
+083.5.069 ...A mean drunk... ...
+083.5.072 I did it! I get to drink this Langrisser!||Glug, glug...
+083.5.074 So that's the legendary holy sake, Langrisser...!
+083.5.075 The holy sake Langrisser... A fine sake that any drinker wants to try once.
+083.5.076 So this is Langrisser. It looks like any old sake. Is it really that great?||Huh?||Uwah!
+083.5.077 What the heck is thiiis?!
+083.5.078 That's why I told you. Only a Descendant of Drunks can take that sake.
+083.5.079 I see, so that's how it goes. The path of comedy is a hard one...
+083.5.080 So this is Langrisser, mew.||Huh? What, what, what? It won't come out, mew!||Oh...
+083.5.081 That's so meeean...
+083.5.084 ...Hmph. It looks like I'm finally going to get it.||What's this!? It won't come off! And what's more... Aah!
+083.5.085 Y-you're making fun of me!
+083.5.088 Urrah! With my superhuman strength, it's sure to come out!||Hrngh!? Why? Don't mess with me! It just won't come ouuut! Hrnnngh...||Oh.
+083.5.089 Don't mess with me!
+083.5.092 This should be far enough. I guess I'll go over to attacking the enemy now.
+083.5.100 Move! Don't get in my way!||I'm going to have a party with that sake!
+083.5.101 Impossible!? With the party right before my eyes...
+083.5.102 Do you think you can beat me, the genius T-ra?!
+083.5.103 Aagh! You're so annoying! Stay away!
+083.5.105 What a fool, mew. You only have one life, mew!
+083.5.106 I leave the rest to you, mew!
+083.5.107 For our party, Langrisser is mine!
+083.5.109 Ungh! You're my enemy, but that was splendid...||Shind-O! I leave the rest to you!
+083.5.110 Aye.
+083.5.113 Urah, urah, urrrah!||There's nothing I'm afraid of now! Here I come!
+083.5.114 Don't mess with me! Urrrah!
+083.5.115 K-izumi! What should I do?||Go on the attack? Or stay on the defensive?
+083.5.119 Mm. Got it.
+083.5.120 Is that so? You want me to go on ahead?
+083.5.121 Mm. Got it.||It looks like you're starting to see how good I am.
+083.5.122 Guhh! ...Is... is that so...?
+083.5.123 Ahh, Matsu-2. You did well. You may fall back!
+083.5.124 Is that so...?
+083.5.125 Hah hah hah. So now I'm the only one left...||You're all hopeless.
+083.5.126 Now that T-zaki has dropped out, it's up to me to take Langrisser.||Cover me, everyone!
+083.5.127 You're a Descendant of Drunks, and you mean to abandon the mission of protecting Langrisser?
+083.5.128 Mission? What mission?
+083.5.129 Oh, I see. We cut the story short, so no one's explained it.
+083.5.130 So it was all right not to know after all.||Whew, I thought I'd forgotten.
+083.5.131 Get out of the way! You're stepping on my toys!
+083.5.137 ...<9:6>'s the only one playing Langrisser straight...
+083.5.141 I'll take F-no's place, and get Langrisser myself!
+083.5.142 We can't let T-zaki get Langrisser! Hold her up, whatever it takes!
+083.5.143 Hot-blooded mode, on!||I'll make up for my late start with this mobility!
+083.5.144 I won't let the Empire do as it pleases any longer! Prepare yourself, Shind-O!
+083.5.145 Well, I don't really want to fight.||But if we don't, there's no story, so prepare yourself, T-zaki!
+083.5.146 Can you dodge my mouse skills?
+083.5.147 Mmmm! I'm so sleepy...
+083.5.148 T-zaki! Don't push yourself. You'd better get some sleep.
+083.5.149 I'm sorry, F-no...
+083.5.150 To think that everyone's been beaten. That's Shind-O for you, the captain of debugging...||But it won't go this way next time. I'll rebuild our forces right away, and shatter your ambition!
+083.5.151 But, T-zaki. This is the end of this scenario.
+083.5.152 Oh, no!
+083.5.153 First F-no, and now I'm gone, too...||We'll never make it in time for the master!
+083.5.156 First F-no, and now I'm gone, too...||But I can't fight any more. Please, everyone. Wipe out the imperial army...||Now, I'm going home to bed.
+083.5.170 Hrnngh... To think that even F-no and T-zaki would be beaten...||Now that it's come to this, we have no choice but to defeat Shind-O and K-izumi.
+083.5.171 Heh... Too easy.||Gah hah hah hah!
+083.5.172 Damn you, boy! So there you are!||I always wanted to say that!
+083.5.177 This... So this is the holy sake Langrisser I've heard about!
+083.5.178 Urrrah! So there you are, boy!
+083.5.179 General Basuo!
+083.5.180 Heh... You're in a bad mood, Basuo.
+083.5.181 Well, well, if it isn't Basuo.
+083.5.182 Hey, hey! What do you mean by not inviting me to the party?!
+083.5.183 ...Urk! He sniffed us out.
+083.5.184 Er, umm... You made it in time, so it all worked out, didn't it?
+083.5.188 Now, let's party!
+083.5.189 Drinkkk! Singgg!
+083.5.190 Hey, pour some over here, too, you moron!
+083.5.191 Oops, sorry!
+083.5.192 Hey, ma'am, some sliced octopus over here!
+083.5.193 Who are you calling ma'am?!
+083.5.194 Aww, it's really turned into a party.
+083.5.195 Hah hah hah. A party like this? I hope I'm not party to a crime.||Having said that, I'll pour sake into the glasses...
+083.5.196 Don't go cracking bad jokes!||And besides, you're the enemy!
+083.5.197 Now, now, T-ra. What's the harm?||There are no friends or enemies over a good drink.
+083.5.198 That's right! Cheers!
+083.5.199 Well, well, you're all having a great time.||Now, our extra, Super Der Langrisser, is about to come to an end.||It's only the staff running wild in the place of the characters, so some of it isn't funny.||But did you at least get a feel for the mood we develop games in?||Well then, if we get the chance, let's meet again someday...
+083.5.200 I forgot to say.||Kanio is currently looking for a girlfriend (lol).||Well then...
+083.5.174 It's no use, T-zaki.||If we go on fighting, it'll only add to our losses.

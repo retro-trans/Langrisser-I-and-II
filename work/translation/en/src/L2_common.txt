@@ -1,0 +1,91 @@
+000.0.043 Freya
+000.1.001 Elwin
+000.1.002 Liana
+000.1.003 Lana
+000.1.004 Cherie
+000.1.005 Hein
+000.1.006 Scott
+000.1.007 Keith
+000.1.008 Aaron
+000.1.009 Lester
+000.1.011 Rohga
+000.1.012 Sonya
+000.1.013 Leon
+000.1.014 Vargas
+000.1.015 Imelda
+000.1.016 Egbert
+000.1.017 Est
+000.1.018 Ost
+000.1.019 Laird
+000.1.021 Dark Princess
+000.1.022 Bernhardt
+000.1.024 Mysterious Knight
+000.1.025 Baldo
+000.1.026 Zorm
+000.1.028 Ginam
+000.1.029 Kramer
+000.1.030 Seigal
+000.1.031 Folger
+000.1.038 Loren
+000.1.066 Riddell
+000.1.067 Evanze
+000.1.072 Sieghart
+000.1.074 Camilla
+000.1.075 Kanio
+000.1.076 Ukkie
+000.1.077 Akitarn
+000.1.078 Eliza
+000.6.003 <5>• Defeat <9:24>
+000.6.006 <5>• <9:24> escapes to the south
+001.6.003 <5>• <9:1> moves north
+001.6.006 <5>• <9:1> dies
+002.6.006 <5>• All priests and clerics die
+004.6.003 <5>• Defeat <9:73>
+004.6.006 <5>• <9:19> dies
+005.6.004 <5>• Take the Dark Rod
+006.6.006 <5>• All villagers are killed
+007.6.006 <5>• The turn limit runs out
+008.6.003 <5>• Defeat <9:14>
+009.6.003 <5>• Defeat <9:13>
+010.6.004 <5>• Obtain Langrisser
+010.6.006 <5>• <9:12> reaches
+010.6.007 <5><5>Langrisser
+011.6.003 <5>• Defeat <9:12>
+012.6.003 <5>• Defeat <9:21> or
+012.6.004 <5><5><9:22>
+016.6.006 <5>• The enemy with the rod
+016.6.007 <5><5>escapes to the south
+017.6.003 <5>• Defeat <9:11>
+019.6.003 <5>• Defeat <9:21>
+020.6.008 <5>• Defeat <9:68>
+024.6.003 <5>• Defeat <9:16>, <9:17>
+024.6.004 <5><5>and the Vampire Lord
+030.6.006 <5>• The enemy with the rod
+037.6.003 <5>• Defeat <9:3>
+039.6.006 <5>• Langrisser is stolen
+041.6.006 <5>• An enemy escapes to the north
+042.6.003 <5>• Defeat <9:7>
+043.6.003 <5>• Defeat all but <9:1>
+043.6.004 <5>• Move <9:15> next to <9:1>
+043.6.006 <5>• <9:1> dies or escapes
+044.6.003 <5>• Defeat <9:22>
+045.6.003 <5>• Defeat <9:11>
+045.6.004 <5><5>or win her over
+047.6.003 <5>• Defeat <9:8>
+049.6.003 <5>• Defeat <9:19>
+052.6.006 <5>• <9:21> dies
+056.6.003 <5>• Defeat <9:21>
+056.6.004 <5><5>and <9:15>
+057.6.003 <5>• Defeat <9:5>
+057.6.004 <5><5>and <9:37>
+057.6.006 <5>• <9:5> or <9:37>
+057.6.007 <5><5>escapes to the north
+058.6.006 <5>• <9:1> dies, or escapes
+065.6.004 <5><5><9:13> and
+068.6.005 <5>• Restart the ruins
+069.6.003 <5>• Defeat <9:69>
+071.6.003 <5>• Defeat Ukkie
+072.6.003 <5>• Defeat the Witch
+078.6.002 <5>• S-to dies
+086.6.002 <5>• S-to dies
+089.6.003 <5>• <9:1> moves south

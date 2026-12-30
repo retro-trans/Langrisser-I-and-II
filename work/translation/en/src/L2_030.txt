@@ -1,0 +1,47 @@
+030.5.001 It looks like there's no way but to split up and search the small rooms.
+030.5.002 Tch! What a pain...
+030.5.003 Hm?! Somebody's coming this way! The enemy?!
+030.5.005 According to the ancient texts...||the Holy Rod should be somewhere in these ruins.
+030.5.008 It's <9:10>! <9:10> is here!
+030.5.009 Is that <2> and the others? Hurry! Find the rod before they do!
+030.5.010 It looks like they're after the rod, too. Let's hurry!
+030.5.013 <9:12>!||Hey, are you all right? Has the wound from the last battle healed?
+030.5.014 Heh, I can't very well keep resting over a wound like this.||Nor can I leave all the hard work to you.
+030.5.017 We'll split up and search!||I'll search the room at the back left. We've got to get the Holy Rod before they do, no matter what!
+030.5.018 <9:10>. I never thought we'd meet again like this...
+030.5.019 I've always been a mercenary.||In our world, it's nothing special for an old war buddy to turn up as your enemy.
+030.5.020 Are you fighting for money?
+030.5.021 Who knows? It's got nothing to do with money now.||...Hmph. Maybe I just wanted to try fighting you.
+030.5.028 Mmm, this really drives home how little stamina I've got...
+030.5.029 That hurts! What a thing to do to a delicate maiden!
+030.5.035 This is too much for me.
+030.5.036 <2>!||I won't hand the Holy Rod to you, the enemies of the Empire!
+030.5.037 Move! You're in my way!
+030.5.038 I won't lose! I'm not a man to lose over a wound like this!
+030.5.041 I've got nothing against you, but we're enemies now. Sorry, but you're going to die!
+030.5.042 Tch! You're a real nuisance!
+030.5.043 You've gotten strong... I never thought you'd get stronger than me...||But I'm glad... that I got to meet people like you.
+030.5.048 You, search the left side!
+030.5.050 I'll search the room on the left!
+030.5.053 You take the right side!
+030.5.055 I'll search the room on the right!
+030.5.056 Ungh... In a place like this...
+030.5.057 We're getting out! Clear away the enemy cavalry!
+030.5.058 Yes, sir! We'll secure the line of retreat.
+030.5.059 I'm counting on you!
+030.5.061 Uguhh... My strength... is draining... away...
+030.5.062 Cover Lord <9:10>! Charge!
+030.5.064 Heh heh heh... Here I come!
+030.5.072 Obtained the Holy Rod!
+030.5.096 Damn it! It's not in here. We'll try the other rooms!
+030.5.112 We did it! Now we can stand up to Alhazard!
+030.5.116 No... it's all right. Alhazard must be sealed away.||No matter what may happen...
+030.5.118 ...You're right. But right now, breaking the seal on Langrisser comes first.
+030.5.119 We can finally break the seal on Langrisser...
+030.5.122 It looks like you've got the Holy Rod.
+030.5.123 <9:2>!
+030.5.124 The power of Alhazard is growing stronger.||We must hurry and release Langrisser!
+030.5.135 Let us join our strength, under the sword of light!
+030.5.137 I'm itching to go!
+030.5.140 This is all that I can do to help you...||But please don't forget that my heart is with this holy sword.
+030.5.144 Damn! We've got no choice. Retreat!

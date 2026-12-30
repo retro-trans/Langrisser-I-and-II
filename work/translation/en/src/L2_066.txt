@@ -1,0 +1,90 @@
+066.5.011 ...They're a stubborn lot.
+066.5.000 Lord <9:12>! We're ready to meet them!
+066.5.001 Good. We've managed to make it in time.
+066.5.002 So even two of the Empire's generals together couldn't stop you.
+066.5.003 And you're saying that you can stop us all by yourself? You're pretty sure of yourself!
+066.5.004 It isn't that I'm sure of myself. But it has to be done.||If I ran away without doing a thing, <9:13> and <9:14> could never rest in peace.||As the leader of the Rayguard Empire's Blue Dragon Knights, I will do my duty!
+066.5.005 Because it's the path you believed in...?
+066.5.006 That's right. Didn't you, too, betray the Empire for your own ideals?
+066.5.007 ...It looks like neither of us needs to hold back.
+066.5.008 Heh... Now, come at me, <2>!
+066.5.009 That's <9:12> for you. It doesn't look like he'll let us through that easily...
+066.5.010 Those are the Blue Dragon Knights for you. It doesn't look like they'll let us through that easily...
+066.5.107 Of course not! Don't underestimate Lord <9:12>'s Blue Dragon Knights!
+066.5.012 ...Heh, likewise.
+066.5.013 With strength like yours, why do you go on following the Empire?
+066.5.014 As if I could so easily change the path I staked myself on!||If only you hadn't betrayed us, the Empire would have governed this continent, and conflict would have vanished from this world!||But you let your own strength go to your head, betrayed us, and dragged the war out for nothing!||I have no hand to offer to someone like you!
+066.5.016 It seems we've talked too much. Your head will be my gift to His Majesty! Here I come!
+066.5.017 ...I suppose so.||But that ends here! I, <9:18>, will have your head! Here I come, <2>!
+066.5.022 Prepare yourself, <9:12>!
+066.5.023 Do you think you can beat me?
+066.5.024 You're in my way! Move!
+066.5.025 Damn it... Did I let my guard down, after defeating <9:22>...? ...
+066.5.026 Here I come! Take this!
+066.5.027 No way... I never thought they'd be this strong...
+066.5.028 Shall we have a go?
+066.5.029 Very well. Come at me!
+066.5.030 Come on, come on! If you want to die, I'll take you on!
+066.5.031 Kh, those are the Blue Dragon Knights for you. They call them the strongest on the continent...
+066.5.032 You finally got to be with your brother. You should have kept quiet.
+066.5.033 You talk as if I couldn't beat you. Then let's find out!
+066.5.034 Out of my way!
+066.5.035 Eeek! They got me...
+066.5.036 UWOOOH!
+066.5.037 IF I GO ON, MY BODY WILL DIE!
+066.5.038 DIE!
+066.5.039 HRMM... I MUST FIND A NEW BODY...
+066.5.040 We can't lose, whatever happens!||Mages, cover us with your magic!
+066.5.041 Yes, sir! Leave it to us!
+066.5.042 Don't take my magic lightly!
+066.5.043 Lord <9:18>!
+066.5.044 I won't let you into the castle!
+066.5.045 L... Lord <9:12>... Forgive me...
+066.5.046 Forgive me... That you should lose your lives in a place like this...
+066.5.047 You did well. I'm sure Lord <9:12> will praise you, too!
+066.5.048 Now, <9:18>! We'll hit them fast, and throw them into confusion!
+066.5.049 Understood, Lord <9:12>!
+066.5.050 Know that if we're defeated here, there's no tomorrow for the Empire!||All forces, charge!
+066.5.051 I'll never forgive you! Not you, who betrayed Lord <9:12>!
+066.5.052 You small fry... I'll scatter you!
+066.5.054 <9:18>! Hang on!
+066.5.055 ...Lord <9:12>, I'm so sorry...||It seems that this is as far as I go, too...
+066.5.056 What are you saying?! Don't die, <9:18>! I won't allow you to die without my leave!
+066.5.057 ...For everything... thank you... for everything... ...
+066.5.058 ...<9:18>!!
+066.5.060 I'll crush anyone who would harm His Majesty!
+066.5.061 Fools! Do you think you can win against my magic?!
+066.5.064 I leave... the rest to you...
+066.5.065 Our Empire is invincible!
+066.5.066 Lord <9:12>!
+066.5.067 Here I come!
+066.5.069 They're very good fighters. Don't lose your composure.||A careless move will cost you your life!
+066.5.070 For the ideals that each of us believed in... Fight me, <2>!
+066.5.071 That's just what I want!
+066.5.072 Here they come! I won't be beaten so easily!
+066.5.079 Kh...! Forgive me, <9:18>... I'll avenge you, no matter what...||But not now. ...Guhh! I have no choice but to regroup, and come back later...
+066.5.080 We are the Blue Dragon Knights! For Lord <9:12>, we'd give our lives gladly!
+066.5.081 Your lives are mine!
+066.5.082 Uwoooohh!
+066.5.083 We're the only fliers here. We can't afford to fail.
+066.5.084 Can you dodge my attack?
+066.5.085 I couldn't make the most of our mobility...
+066.5.086 I live by the sword, and die for love! I won't be beaten by the likes of you!
+066.5.087 E... Elaine... I won't... see you... any more...
+066.5.088 How could this be...? I'm the only one left of the Empire's glorious Blue Dragon Knights...
+066.5.089 Well, <9:12>? If you surrender quietly, I won't take your life!
+066.5.090 Don't be ridiculous!||So many of my men have given their lives! Do you think I could beg for my own, just to save my skin?!||The only way for me to live is to defeat you!
+066.5.091 How could this be? I'm the only one left of the Blue Dragon Knights...||...I'm so sorry, Lord <9:12>!
+066.5.092 Well, kid? If you beg for your life, we'll let you go.
+066.5.093 If you surrender now, I'll at least spare your life.
+066.5.094 I refuse!||I could never face the soldiers who died, or Lord <9:12>!||Until this life is gone, I'll take as many of you with me as I can!
+066.5.106 He was a real man, but he was our enemy, so it couldn't be helped.||But now we can get into the castle. Is this the end of the Empire at last?
+066.5.096 Yeah. All that's left is Emperor <9:21>. The Rayguard Empire is finished.||After we've defeated him, it's the Descendants of Light...
+066.5.097 So we're finally going to face them!
+066.5.098 So we're finally going to face them.
+066.5.099 I see, so <9:1>, too...
+066.5.101 Anyway, fighting the Empire comes first! Let's go, everyone!
+066.5.102 Where do you think you're going!? Do you think you can ignore me and go on into the castle?!||Come back and fight me!
+066.5.103 You! Where do you think you're going?! If you want to go on ahead, then beat me first!||Now, I, <9:18>, will take you on! Come at me!
+066.5.104 Where are you going?! We haven't lost yet! Don't make light of the Blue Dragon Knights!
+066.5.105 The castle gate is shut tight. It seems that the only way to break it down is to wipe out the enemy, and gain the time.

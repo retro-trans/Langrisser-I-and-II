@@ -1,0 +1,132 @@
+059.5.002 Demonic power that sleeps within the sword!||...The light shall lose its strength, and the bonds that hold the darkness shall come undone. Now, let the sword regain all of its hidden power!||Ia Hast, Khufark, Ubgram, Ai Al Hajiv!
+059.5.004 ...What incredible waves. That's the legendary demon sword Alhazard for you.
+059.5.005 ...It really is. I can see how this could control demons.||The waves are so strong, it's scary!
+059.5.006 I don't know much about these things, but the way that sword shines is the real thing!||It's got some special power, all right. Damn it! I can't stop shaking!
+059.5.007 You have done well...
+059.5.008 Who's there!?
+059.5.009 To think that you would break the seal on Alhazard for me...||You have my thanks for your trouble.
+059.5.010 Emperor <9:21>...
+059.5.011 Huh?! But how? Isn't he dead?
+059.5.012 That bastard... He used a double...||No wonder it felt too easy!
+059.5.013 You were merely dancing to my scheme.
+059.5.014 ...I, too, had noticed your scheme.||But whatever your scheme may be, Alhazard is in my hands, with its seal broken.||The schemer drowns in his own scheme. That's just what this is!
+059.5.015 Heh... I wonder about that.||You are weary from the ritual. Taking Alhazard from you will be no trouble at all.
+059.5.016 !? What's this...? Uwah!
+059.5.017 L-Langrisser is shining brighter...!?
+059.5.018 Wh... what...?! The seal on Langrisser... has broken!?
+059.5.019 It must be because the seal on the demon sword was broken.||But should we take this as a disadvantage, or as a chance...?
+059.5.020 ...Hmph. It is only a question of whether he can master it.||While we are at it, let us take Langrisser as well, and put it to use for our Empire.
+059.5.021 If you think you can, just try it!
+059.5.022 <9:22> is tired from the ritual...||I'm not so foolish as to trust the darkness. Now's my chance to break with <9:22>...||...All right. I'll bury <9:22>, along with the Empire!
+059.5.023 I can't let the Empire have Alhazard.||But... <9:22> is tired from the ritual, and it doesn't look like he can fight the way he wants to...||If I'm going to break with <9:22>, now's a good time... What should I do?
+059.5.024 Will you make an enemy of <9:22>, too?
+059.5.025 There's no need to take the risk of making enemies of the demons...||All right, let's drive back the imperial army with all our might!
+059.5.026 All right, let's drive back the imperial army with all our might!
+059.5.027 Hey, <2>! <9:16> and <9:17> aren't bad monsters!||If we can just defeat <9:22>, I'm sure they'll join us!
+059.5.028 All right. So it's <9:22> who's to blame?
+059.5.029 Just a little more. Let's do our best, and beat the Empire!
+059.5.033 The rust peeled off, and a splendid shield appeared.
+059.5.035 We'll defeat <9:22>, along with <9:21>!||Then I'll take Alhazard, and protect the peace of the continent!
+059.5.036 Was it too much for my strength, to make an enemy of <9:22> as well...?
+059.5.037 Uhh... I had Langrisser, and now the Empire will take it...
+059.5.038 You may die in peace. The Empire will put Langrisser to good use.||Fuhahahahah!
+059.5.039 I'm sorry! I can't go on...
+059.5.040 I blew it!
+059.5.041 Oh...? You turn your sword on me?!||A traitor's blood will tell. When I killed your father, I should have killed you, too.
+059.5.042 How awful! I'll never forgive you!
+059.5.043 Uhh...! I'm done for...
+059.5.044 IF I GO ON... I WILL BREAK APART!
+059.5.045 UWOO...! MY BODY HURTS!
+059.5.046 So you would make an enemy of me. What foolish things humans are.||Do you really think that you can defeat me, now that I hold Alhazard?
+059.5.047 Die, traitor! And become Alhazard's power!
+059.5.048 Hurry up and die! There is no place on this earth for humans to live!
+059.5.049 I only drew near the Empire to make you search for Alhazard.||As thanks for finding it, I'll give you the choicest of deaths!
+059.5.050 C... curse you...! I never imagined that you had this much strength...||This world... into darkness... People... of Velzeria... ...
+059.5.131 UHH? WHERE... WHAT WERE WE DOING?
+059.5.052 <9:16> has joined you!
+059.5.132 <9:22>'s spell is broken!||Hey! I'm fighting for a world where humans and demons can live together now!||Please! Lend us your strength, too!
+059.5.133 ...WE UNDERSTAND. IF WE CAN BE OF USE.
+059.5.053 <9:17> has joined you!
+059.5.054 Hrm... The ritual has worn me out. Like this, I cannot use my true strength.||I'll leave this to <2> and the others...
+059.5.055 Leave it to us. Rest easy.
+059.5.057 Long live His Majesty <9:21>!
+059.5.060 MUUN...
+059.5.062 Now, hand over Alhazard!
+059.5.063 If you think you can take it, then try!
+059.5.064 What an interesting man you are! But I shall strike down all who stand in my way!
+059.5.065 Spineless wretch, selling your soul to the people of darkness!||You are not fit to be a ruler! I shall destroy you!
+059.5.066 Mguhh... To think that you would drive me into such a corner...
+059.5.067 You're not the one who's going to unify this continent. I am!||Your age ends right here!
+059.5.068 Uhhh! Curse you! I shall not let it end like this!
+059.5.069 Heh heh heh!||Now do you see the limits of human strength, fool?!
+059.5.070 This is the power of Alhazard and Langrisser! Now do you see?!
+059.5.071 It seems that I took you too lightly... I shall fall back for now.
+059.5.072 We've kept Alhazard safe.
+059.5.073 Uh... uhh!
+059.5.074 ...Lord <9:22>...||Is Alhazard... Is the seal broken?
+059.5.134 <9:20>. Thanks to the two of you, the demon sword has regained its power.
+059.5.075 ...H-how could you?! To release the power of the demon sword...
+059.5.135 I thank you, priestess of light. You can feel this awesome energy, can you not?||At last, Alhazard has been set free!
+059.5.077 What a wonderful power!
+059.5.078 ...Ahh, the darkness will rule this world...
+059.5.079 By the way, <9:22>. What do you mean to do with <9:1> now?||Don't tell me you're...
+059.5.136 Rest easy. I won't kill her just because I'm finished with her.||I'll have her go on helping us from now on.||...Disma, Aind, Kaotiek, Dalk, On, Canterayl!
+059.5.082 ... There's no need to worry, <2>.||Lord <9:22>, sister. I am deeply honored to be of help to you both.
+059.5.083 ...!?
+059.5.137 Heh heh heh... That should do.||More importantly, with this defeat, the Empire's military strength must be wiped out.||If we're to defeat them, we can't miss this chance. We go after them now, and destroy the Empire itself!
+059.5.085 We will help you, too!
+059.5.086 Of course we will, sister.
+059.5.087 Let's go, everyone! We're going after the Empire!
+059.5.088 I cannot let the likes of you have this world. We have no need of an age of darkness!
+059.5.089 Hr... hrmm! So this is what the holy sword and the demon sword can do...||It seems I have no choice but to fall back quietly.
+059.5.090 So you'd betray not only our Empire, but the army of darkness, too. You're a shrewder man than I thought.||But we'll be the ones to win in the end! Fight me, <2>!
+059.5.091 You say that you'll rule this world by your own strength, and yet you do as the people of darkness tell you!||I misjudged you, <2>! I'll make you the rust on my sword!
+059.5.092 Gwahh! Impossible...
+059.5.093 Kh! ...Not yet! I can still fight!
+059.5.094 Don't push yourself, <9:18>. I can't have you dying on me now. Fall back for now!
+059.5.095 ...Yes, sir!
+059.5.096 Kh! I can't go on like this...
+059.5.097 What power...
+059.5.098 And they called me the ace of the fliers...
+059.5.099 It looks like it went well.||We've driven back the imperial army, and we've taken Alhazard from <9:22>, too!||I've got both of the legendary swords!
+059.5.100 We did it, <2>!
+059.5.101 You're really something, you know that?!
+059.5.102 Now we can build our ideal world.
+059.5.104 Wh... where am I...? Ah, <9:1>! Are you all right, <9:1>?
+059.5.105 We defeated <9:22>, so it looks like the spell on the two of them is broken.
+059.5.106 Is the spell on the two of them broken, because we defeated <9:22>?
+059.5.107 ...<9:2>, sister... Why was I...? Ah, what about Alhazard?
+059.5.108 Alhazard is right here. <9:22> is dead now, though.
+059.5.109 We took him out!
+059.5.110 Listen, both of you.||I have the holy sword Langrisser, and the demon sword Alhazard, too.||I want to use the power of these swords to bring this world together. I want to make a world where humans and demons can both live.||And for that, I need the strength of you two as well.
+059.5.111 Hey, work with us! It's so pointless for people and monsters to fight each other.||After all, people have people's lives, and monsters have monsters' lives.||If there were a world where they could live together, it'd be the most wonderful world of all.
+059.5.112 But please think about it. If it is unified by force, will a truly happy age ever come?
+059.5.113 It's true that if you conquer it by force, war would soon be gone.||But once the conqueror's power is lost, it will go right back to being a world of conflict.
+059.5.114 In that case, we should build a world where people can feel safe from the bottom of their hearts, right from the start.
+059.5.115 <2>, it still isn't too late! Let's work for a true peace!
+059.5.116 Please, <2>!
+059.5.117 ...Get out of my sight!
+059.5.118 ...<2>...
+059.5.120 Get out! I'll get rid of war in my own way!||I don't ever want to see people grieve again! I'll use my strength to keep war from ever breaking out again!
+059.5.123 ...Let us go, <9:1>...
+059.5.125 ...Hey, are you sure about this, <2>...?
+059.5.126 I don't care. Never mind that, we're going after the Empire!
+059.5.127 Let's forget about those two. Never mind that, we're going after the Empire!
+059.5.128 That's right!||If we leave them alone, they're sure to regroup and come back at us!
+059.5.129 You're right. If we leave right now, we should be able to catch up with them.
+059.5.130 Let's go, everyone! We're going after the imperial army!
+059.5.138 <9:4>, <9:10>, listen to me!||We don't need to do as <9:22> tells us any longer!||Let's use this chance to defeat <9:22>, and take Alhazard for ourselves!
+059.5.139 Whaaat!?
+059.5.140 ...Then we're enemies from now on.||I'm going back to Lord <9:22>!
+059.5.141 Hey, <9:11>! I don't want to fight you... Won't you join us?!
+059.5.142 !?||Are you telling me to betray Lord <9:22>, brother?
+059.5.143 If we get Alhazard, humans and monsters will be able to live together.||<9:22> would make a world just for monsters, and the Empire a world just for humans.||But we can make a world where humans and monsters live together.||Don't you think that'd be better?
+059.5.144 I want to live together with you, too, brother. But Lord <9:22>'s power is...
+059.5.145 Don't worry. We'll kill that bastard <9:22>.||Then there'll be no one left to bind you.
+059.5.146 ...||...All right. I'll bet on you, brother!
+059.5.147 YOU BETRAY US, <9:11>?!
+059.5.149 <9:16> has become your enemy!
+059.5.150 <9:17> has become your enemy!
+059.5.151 You must be very eager to die, to make an enemy of me...||Then I'll show you the power of Alhazard! Come forth, my servants!
+059.5.152 Impossible! You mean to fight us with no more men than that?!
+059.5.153 You're right... Then I'll show you the power of Alhazard!||Come forth, my servants!

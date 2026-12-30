@@ -1,0 +1,224 @@
+098.5.000 Welcome to El Sallia. My name is <9:69>. On earth, they call me the Goddess of Light.
+098.5.004 Now then, <2>. Please answer my questions.
+098.5.005 Welcome to the Masaya world, dude. The name's O-ba. At Masaya they call me Loli-ba, dude.
+098.5.006 Right now this world's about to go gold, and it feels like that's taking forever.
+098.5.007 And so I've been, like, waiting all this time for somebody with courage like yours, dude.
+098.5.010 While you are taking on supplies, the enemy launches a surprise attack. What would you do?
+098.5.011 Fall back
+098.5.012 Defend
+098.5.013 Counterattack
+098.5.014 Where do you believe God is?
+098.5.015 God does not exist
+098.5.016 In the heavens above
+098.5.017 In my own heart
+098.5.018 To build an invincible unit, what do you consider most important?
+098.5.019 Destructive power
+098.5.020 Leadership
+098.5.021 Mobility
+098.5.022 Which of these do you like best?
+098.5.023 A wind that smells of the sea
+098.5.024 The gentle breath of spring
+098.5.025 A cool, fresh breeze
+098.5.026 When the world stands on the brink of ruin, what will save us?
+098.5.027 The almighty gods
+098.5.028 A wealth of knowledge
+098.5.029 One's own strength
+098.5.030 What do you ask of a unit under your command?
+098.5.031 Enough troops
+098.5.032 Perfect discipline
+098.5.033 High morale
+098.5.034 What would your ideal army excel at?
+098.5.035 My own strength matters more
+098.5.036 An iron defense
+098.5.037 The power to crush any foe
+098.5.038 How do you see those who belong to the darkness?
+098.5.039 Wicked enemies
+098.5.040 Objects of worship
+098.5.041 Beneath my notice
+098.5.042 What do you mean to live for in this world?
+098.5.043 To protect those I love
+098.5.044 To better myself
+098.5.045 To make my dreams come true
+098.5.046 At this moment, your scouts are surrounded.||But your own unit is in danger, too.||What orders do you give your unit?
+098.5.047 Order a retreat
+098.5.048 Call for help and hold out
+098.5.049 Go and save the scouts
+098.5.050 What would you spend your whole life seeking?
+098.5.051 Knowledge
+098.5.052 Wealth
+098.5.053 Power
+098.5.054 If you gained tremendous power, what would you use it for?
+098.5.055 To protect people
+098.5.056 To rule over everything
+098.5.057 To uphold justice
+098.5.058 What is love to you?
+098.5.059 Something shared
+098.5.060 Something received
+098.5.061 A source of infinite power
+098.5.062 What do you wish for in this world?
+098.5.063 Love, hope and courage
+098.5.064 Freedom to live as I please
+098.5.065 Unity and order
+098.5.066 What ability does the ruler of a country need?
+098.5.067 Charisma
+098.5.068 Decisiveness
+098.5.069 The drive to act
+098.5.070 What does one need to become a hero?
+098.5.071 An unyielding spirit
+098.5.073 Courage
+098.5.074 What makes a man?
+098.5.075 A love that embraces all
+098.5.076 A burning soul
+098.5.077 A body like steel
+098.6.014 Before you sortie, you must place every <9:32> on the map.||Once you place a <9:32>, that name darkens.||Note that on some stages the positions are decided from the start.||In that case you can't move your <9:32>s, but you can still hire mercenaries and equip items.
+102.6.000 You have all done splendidly.||Thanks to you, both Alhazard and Langrisser are in our hands.
+102.6.001 So Your Majesty's ideal will be made real at last.
+102.6.002 Indeed. Now we can unify this continent.
+102.6.003 Once the continent is united, strife will vanish from it.
+102.6.004 We hold the two priestesses as well...||Once the unification is done, we can seal away the demon sword Alhazard.||Then it will never bring disaster again.
+102.6.005 <2>...
+102.6.007 Your work was magnificent.||For that skill, I name you a general of the Empire. You will command the Light Dragon Imperial Guard.
+102.6.008 Yes, Your Majesty! I'll do all in my power to be worthy of your trust!
+102.6.009 <9:4>. You will take over the Black Dragon Mages!
+102.6.010 What?! R-really...?
+102.6.011 Good for you, kid.
+102.6.012 From now on, I will devote myself solely to assisting the emperor as court mage.||To bring blessings to this continent, and to see that the flames of war never rise again.
+102.6.013 One battle is over. But I need you all to go on giving your best.||To build a world at peace...||I'm counting on you!
+100.5.000 Where is the ancient document? Hand it over quietly, and we won't get rough.
+100.5.001 I can't let you have that document!
+100.5.002 The power of darkness must not be awakened!
+100.5.003 With that power, we can unify this world. Don't stand in our way.
+100.5.004 If you cross here, our country is lost! We'll never surrender!
+100.5.005 What fools, standing up to the Ice Dragon Navy! Here, take this!
+100.5.006 Now that we know the Empire is after the Dark Rod, we can't hand over this map!
+100.5.007 Do you know that you're facing <9:13>, famed for ferocity? This should be fun!
+100.6.000 <5><5>Infantry<5>VS<5>Lancers|Infantry are the most orthodox|units. Strong against Lancers,|weak against Cavalry.
+100.6.001 <5><5>Lancers<5>VS<5>Cavalry|Lancers have high defense, and long|spears to fight Cavalry. Strong against|Cavalry, weak against Infantry.
+100.6.002 <5><5>Cavalry<5>VS<5>Infantry|Cavalry have great mobility and high|attack, but low defense. Strong against|Infantry, weak against Lancers.
+100.6.003 <5><5>Archers<5>VS<5>Fliers|Archers can attack from afar, but|are weak against direct attacks.|Strong against Fliers.
+100.6.004 <5><5>Fliers<5>VS<5>Infantry|Fliers can fly, so they have the|best mobility of all.|Weak against Archers.
+100.6.005 <5><5>Sailors<5>VS<5>Lancers|Sailors are special troops, good at moving|on water and at using terrain. Otherwise,|they have the same traits as Infantry.
+100.6.006 <5><5>Monks<5>VS<5>Undead|Monks are strong against slimes, spirits,|demons and undead. Otherwise, they|have the same traits as Infantry.
+100.6.007 Heh heh heh... So this is Alhazard, the demon sword of legend.
+100.6.008 This is the infinite power I have longed for...||Sword, give me your power! The power to take the continent... to take the world!!
+100.6.009 "In the year the red star of ill|omen climbs the sky of Yeless,|one with a vast ambition shall|come from cursed Velzeria.
+100.6.010 "He shall name himself Emperor,|lead men and horses, and, clad|in lightning, call forth storms.
+100.6.011 "The great black sword has ruled|the dark since ancient times,|and is the seed of men's strife,
+100.6.012 "and so those of good heart have|sealed it deep in the earth,|where it now sleeps long.|It is a sleeping demon...
+100.6.013 "When that Emperor raises the|sword, deep darkness shall|cover this land once more."
+100.6.015 Where the Emperor's host has passed,
+100.6.016 even the flames of hatred die,
+100.6.017 and hollow despair trails like a demon.
+100.6.021 With his lightning he strikes his foes
+100.6.022 like an evil dragon.
+100.6.023 All that he may seek the symbol
+100.6.024 of desire, the great black sword.
+100.6.026 The great black sword of old,
+100.6.027 that is, "Alhazard,"
+100.6.028 drinks men's blood and grows
+100.6.029 yet madder, calls forth monsters,
+100.6.030 and holds the power to turn this world
+100.6.031 to dead earth, beyond all human ken.
+100.6.032 It is power. It is the world.
+100.6.033 It is darkness...
+100.6.034 Thus he who gains the great sword
+100.6.035 has conquered the world.
+100.6.036 He is the ruler of the world.
+100.6.040 <5><5><5><5><5>LANGRISSER
+100.6.044 <5><5><5><5>Character Design
+100.6.045 <5><5><5><5>Satoshi Urushihara
+100.6.049 <5><5><5><5><5><5><5>Cast
+100.6.053 {12}Elwin
+100.6.054 {96}Takeshi Kusao
+100.6.058 {12}Liana (Lana)
+100.6.059 {96}Mariko Kouda
+100.6.063 {12}Cherie{96}Chisa Yokoyama
+100.6.064 {12}Hein{96}Kappei Yamaguchi
+100.6.065 {12}Jessica{96}Keiko Han
+100.6.066 {12}Lester{96}Kazuki Yao
+100.6.070 {12}Keith{96}Hideyuki Hori
+100.6.071 {12}Loren{96}Shinichi Yamada
+100.6.072 {12}Scott{96}Shinichiro Miki
+100.6.073 {12}Aaron{96}Hidekatsu Shibata
+100.6.077 {12}Leon{96}Ryotaro Okiayu
+100.6.078 {12}Vargas{96}Daisuke Gori
+100.6.079 {12}Eliza{96}Yuka Koyama
+100.6.080 {12}Imelda{96}Hiromi Tsuru
+100.6.084 {12}Bozel{96}Kaneto Shiozawa
+100.6.085 {12}Egbert{96}Takeshi Aono
+100.6.086 {12}Lushiris{96}Akiko Hiramatsu
+100.6.087 {12}Rohga{96}Tessho Genda
+100.6.091 {12}Sonya{96}Michie Tomizawa
+100.6.092 {12}Laird{96}Ryo Horikawa
+100.6.093 {12}Bernhardt{96}Shigezo Sasaoka
+100.6.094 {12}Chaos{96}Takeshi Watabe
+100.6.098 {12}Baldo{96}Yasuhiko Kawazu
+100.6.099 {12}Fias{96}Yusuke Numata
+100.6.100 {12}Est{96}Manami Nakayama
+100.6.101 {12}Ost{96}Tetsu Inada
+100.6.105 {12}Morgan{96}Yoshiyuki Kono
+100.6.106 {12}Camilla{96}Machiko Toyoshima
+100.6.107 {12}Priest{96}Tomohisa Aso
+100.6.108 {12}Monsters{96}Shogo Sakamoto
+100.6.112 <5><5><5><5>Animation Staff
+100.6.116 {0}Direction{96}Koji Yoshikawa
+100.6.118 {0}Storyboards{96}Koji Yoshikawa
+100.6.119 {96}Hideki Araki
+100.6.123 {0}Animation Dir.{96}Hideki Araki
+100.6.127 {0}Key Animation{96}Futoshi Higashide
+100.6.128 {96}Shinji Sato
+100.6.129 {96}Shinya Uchida
+100.6.130 {96}Yasuhiro Hayashi
+100.6.131 {96}Kenji Hayama
+100.6.135 {0}Anim. Check{96}Keizo Ichikawa
+100.6.136 {0}In-betweens & Finishing
+100.6.137 {12}F.A.I International
+100.6.138 {0}Color Design{96}Yoshimasa Masuda
+100.6.142 {0}Special Effects{96}Makoto Nishiyama
+100.6.143 {0}Art Director{96}Junichiro Nishikawa
+100.6.144 {0}Backgrounds{96}Studio Uni
+100.6.145 {0}Photography{96}Yoshiaki Yasuhara
+100.6.149 {0}Editing{96}Shigeru Nishiyama
+100.6.150 {0}Production Mgr.{96}Masae Kawakami
+100.6.151 {96}Shinichi Omata
+100.6.155 {0}Production{96}Tetsuhisa Yamada
+100.6.156 {96}Tatsuya Hoshino
+100.6.157 {96}Hiroyuki Keima
+100.6.161 {0}Production Cooperation
+100.6.162 {12}Phoenix Entertainment
+100.6.163 {0}Animation Production
+100.6.164 {60}Astro Vision
+100.6.168 <5><5><5><5><5>LANGRISSER
+100.6.169 <5><5><5><5><5><5><5>Staff
+100.6.173 {0}Main Program
+100.6.174 {84}Kazuhisa Mitani
+100.6.178 {0}Scenario Arrangement
+100.6.179 {84}Hiroaki Hori
+100.6.180 {84}Yo Hazuki
+100.6.184 {0}Main Graphics
+100.6.185 {84}Shuichi Furuno
+100.6.186 {84}Masayuki Suzuki
+100.6.190 {0}Graphics
+100.6.191 {84}Masahiro Oba
+100.6.192 {84}Takeyoshi Akane
+100.6.193 {84}Takahide Saito
+100.6.197 {0}Graphics Support
+100.6.198 {84}Shingo Takagi
+100.6.202 {0}Music
+100.6.203 {84}Noriyuki Iwadare
+100.6.207 {0}Sound Effects
+100.6.208 {84}Koji Yoshimura
+100.6.212 {0}Sound Direction
+100.6.213 {84}Satoshi Takano
+100.6.217 {0}Sound Producer
+100.6.218 {84}Isao Mizoguchi
+100.6.222 {0}Technical Advisor
+100.6.223 {84}Tomohiko Matsuda
+100.6.227 {0}Special Thanks
+100.6.228 {84}Hisaya Yabusaki
+100.6.229 {84}Yohei Yanase
+100.6.233 {0}Director (Masaya)
+100.6.238 {0}Producer (Masaya)
+100.6.239 {84}Shinjiro Takada
+100.6.243 <5><5>(C)1997 NCS
+100.6.248 <5><5><5><5>Total turns:<5><3>

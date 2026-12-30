@@ -1,0 +1,141 @@
+029.5.000 The Dark Rod and the priestess of the seal are both here. All is ready...||Now, you shall perform the ritual to unseal Alhazard.
+029.5.001 You're a strange human, too. Even though the emperor you served is dead.
+029.5.002 I serve the one who holds the greater power.||No more, and no less.
+029.5.003 ...Hmph, a shrewd man.||Ai Alhazard! Ai Alhazard!
+029.5.004 Stop! I will not let you go any further!
+029.5.005 ...Oh? I would expect no less of you, Teacher.||You have sniffed us out already?
+029.5.006 You must know how dangerous it is to release Alhazard!||So why do you serve the people of darkness?!
+029.5.007 I am a man of whims. And a mighty power isn't a bad thing, either.||Whether power is good or bad depends on the thinking of the one who holds it.||But first, one has to gain that power.
+029.5.010 Aah!?
+029.5.011 <9:1> and... <9:2>, the <9:20>!?
+029.5.013 A priestess of light sealed away the sword of darkness...
+029.5.014 To undo that seal, they need the priestess of light who made it.||Hmm, that makes sense.
+029.5.015 So the catalyst for the ritual was the two of them.||I understand the priestess of light, but what's the priestess of darkness for?
+029.5.016 Most likely her role is to pour in the power of darkness once the seal is broken.
+029.5.017 Hey, hey! Never mind that. If we don't hurry, the ritual'll be over!
+029.5.018 You're right.||We'll defeat <9:22> before the seal on Alhazard is broken! Let's go, everyone!!
+029.5.019 So the nuisances have come... But I can't have them interfere with the ritual.||Keep them quiet until the ritual is over!
+029.5.020 Leave it to my Black Dragon Mages, and you need not trouble yourself about them.||You would do better to concentrate on the ritual.
+029.5.021 Heh, very well.
+029.5.022 Ohh, my Alhazard! At last, you've awakened! My other self!
+029.5.023 Heh heh... Now all is ready...
+029.5.024 ...Can we really beat <9:21> with our strength?
+029.5.025 ...Everyone! I am going to transport myself to another world, and take <9:21> with me.||Please cover me, so that I can get close to him!
+029.5.026 Will you be all right, doing a thing like that?! You won't come out of it unharmed!
+029.5.027 There is no other way.||As we are now, we cannot defeat <9:21> while he holds Alhazard.
+029.5.028 Lady <9:19>...
+029.5.029 Please. Everyone, cover me!
+029.5.030 It's true, there may be no other way for us to win...
+029.5.031 All right. Now, let's go!
+029.5.032 A little longer, and Alhazard will be revived.||Stand there and take your time watching it come back to life, Lady <9:19>.
+029.5.033 You must know how dangerous it is to revive the power of darkness...||You feared the return of the darkness, so why would you aid it?!
+029.5.034 Heh... Before a great undertaking, my own feelings are of no importance...||I am merely taking the best course to reach my goal.
+029.5.035 Heh heh heh... Now everything has gone according to my plan.
+029.5.036 Why would you do such a thing...?||Even with <9:22> defeated, it is far too dangerous to make use of the power of darkness!||This time, it is you who will be swallowed up by it!||Why can't you see that in time, you will only go down the same path as <9:22>?!
+029.5.037 Don't make me laugh! I have the strength to master Alhazard.||I am the true owner of Alhazard!
+029.5.038 Mm, this is bad!
+029.5.039 <9:22>! There's nowhere left to run! Prepare yourself!
+029.5.040 Heh, you're too late!
+029.5.041 O demonic power that sleeps in the sword!||...Light shall lose its power, and the bonds that bind the darkness shall come undone.||Now the sword shall regain all the power that lies hidden within it!||Ia Hast, Khufark, Ubgram, Ai Al Hajiv!
+029.5.043 Kh, haah... ...Th-this is... my sword of darkness, Alhazard...
+029.5.045 Hm hm. It seems the ritual has worn <9:22> out badly.||Just as I planned, I might say...
+029.5.046 What do you mean by that, <9:15>?
+029.5.047 Hmph, who knows...?
+029.5.048 A broken chain lies on the magic circle. Will you pick it up?
+029.5.049 Obtained Gleipnir!||Something vanished from the other magic circle.
+029.5.050 A rusty metal plate lies on the magic circle. Will you pick it up?
+029.5.051 The rust peeled away, and a splendid shield appeared.
+029.5.052 Obtained Odin's Shield!||Something vanished from the other magic circle.
+029.5.053 If you value your life, hand over the sword quietly.
+029.5.054 Then you'll have to defeat me. But even if you do, will you be able to use this sword?
+029.5.055 That is too bad for you. His Majesty has already made a pact with the god who rules over darkness.||In other words, he has the right to use Alhazard.
+029.5.056 I will not lose! Not to mere humans like you!
+029.5.057 Kh... Is this as far as I go...?
+029.5.058 Whoaaa!
+029.5.059 Ow, ow...
+029.5.060 I've blundered!
+029.5.062 Tch! They caught me off guard...
+029.5.063 Ahh... The sky... is so blue...
+029.5.064 It's no good! They got me...
+029.5.065 I'm sorry. I'm falling back for now...
+029.5.066 Ugh...
+029.5.067 Just a little longer... Just a little longer, and the power of Alhazard will be released.
+029.5.068 So in this worn-out body, I can't...||Very well... I'll lend that sword to you.||Go ahead, and do as you please with it. Ha ha ha ha...
+029.5.069 Lord <9:22>! Ungh!!
+029.5.070 Hm... So this is Alhazard... At last, it is mine!
+029.5.071 What in the world just happened? The enemies are fighting each other!!
+029.5.072 The enemies are fighting each other. What in the world happened?
+029.5.073 It seems <9:15> only pretended to serve <9:22>, and was using him instead.||He had him revive Alhazard, and then summoned <9:21>...||Worn out by the ritual, <9:22> would be unable to withstand <9:21>'s fierce attack, and would lose Alhazard to him...||It was a brilliant plan, with everything worked out to the last detail...
+029.5.074 It seems <9:15> only pretended to serve <9:22>, and was using him instead.||He had him revive Alhazard, and then summoned <9:21>...||He must have thought that they could defeat <9:22> while he was worn out by the ritual.||It was a truly brilliant plan.
+029.5.075 So <9:15> only pretended to serve <9:22>, and was using him instead.||And after he had <9:22> revive Alhazard, he summoned <9:21>.||To strike when <9:22> was worn out from the ritual... It's a brilliant plan.
+029.5.076 Heh...||This much is nothing. Now, you are next! You won't leave here alive!
+029.5.077 <9:21>... Alhazard has fallen into the hands of a terrible opponent...||But we can't lose! If we leave you be, the world will be covered in darkness!
+029.5.078 You want to match yourself against me? Ho ho, what an amusing person. I'll take you on!
+029.5.079 No, for me to lose...
+029.5.080 Aah! Victory to the Empire!
+029.5.081 It looks like this is as far as I go...
+029.5.082 I-I can't go on...
+029.5.083 Your lives, too, run out here.
+029.5.084 Not bad... But a wound like this cannot kill me.
+029.5.085 We shall meet again, Descendants of Light.
+029.5.086 Now, <9:22>, hand over Alhazard!
+029.5.087 Fool! You're only a child of man!
+029.5.088 Heh... You would do well not to put too much faith in your own strength.
+029.5.089 You have lost, <9:22>!
+029.5.090 You must not value your life!
+029.5.091 Kh, impossible!? Did I let my guard down...? But a wound like this will not kill me.
+029.5.092 Now is the time to send <9:21> into the gap between worlds!
+029.5.093 GGOOO...
+029.5.095 The time has come! O you who have ruled over time and space since the creation of heaven and earth!||Open the gate of time and earth, and lend me your power!||Alfael Leta Kethel Li Egroon!
+029.5.096 Well done, <9:15>.
+029.5.097 Your Majesty!
+029.5.098 What!? It's <9:21>!
+029.5.099 Oh...? So you were alive.
+029.5.100 Heh heh heh... To think you didn't notice that it was an illusion.
+029.5.101 <9:22>.||You must have thought you were using me, but it was you who was being used.
+029.5.102 Heh!||So that's why you Imperials followed me so meekly.||To think you meant to betray me from the beginning. How very entertaining you are...||But have you forgotten that I have Alhazard, with its power released? Can the likes of you defeat me?
+029.5.103 Foolish creature. That the ritual would leave you exhausted was all part of the plan.
+029.5.104 Now we no longer need to take orders from vile monsters.||We shall kill them all, along with <9:22>...
+029.5.105 His Majesty is alive and well!||Now we no longer need to take orders from these vile monsters!||And there is no longer any need to let them live. Kill them while you're at it!
+029.5.106 I am alive and well.||Now you no longer need to take orders from vile monsters!||Kill them, together with the red-haired boy!
+029.5.109 How dare you... But mere humans like you could never defeat me!
+029.5.110 How dare you... My servants, teach these insolent wretches some manners!
+029.5.111 O you who have ruled over the flow of time and space since the creation of heaven and earth!||Open the gate of time and earth, and lend me your power!||Iliud Leta Kethel La Dol!
+029.5.112 Is it the power of Alhazard? It seems Lady <9:19>'s spell was only half completed.||In that case, they should appear at Velzeria Castle...
+029.5.113 ...?? What in the world just happened?
+029.5.114 ...What in the world just happened?
+029.5.115 Lady <9:19> tried to throw <9:21> into another world with her magic.
+029.5.116 It looks like <9:19> tried to throw <9:21> into another world with her magic...
+029.5.117 She used her own body as the medium to cast a powerful spell.
+029.5.118 So that was it... Then has he been defeated?
+029.5.119 ...No, I don't think so.||Right before the spell went off, Alhazard gave off light, and they both disappeared.
+029.5.120 <9:15> was saying something about Velzeria Castle...
+029.5.121 Then there's a good chance that <9:19> ended up there, too.
+029.5.122 Judging by what <9:15> said, they're both probably at Velzeria Castle.
+029.5.123 You rescued <9:1>!
+029.5.125 Oh! <9:1>!
+029.5.131 It seems <9:22>'s spell has been broken.
+029.5.135 I didn't know <9:1> had a twin.
+029.5.137 <9:22> was controllin' ya.
+029.5.138 <9:22>... was...?||That's right. When I was still little, <9:22>, the Prince of Darkness, carried me off, and I was torn away from <9:1>...||Ah! What about Alhazard?!
+029.5.139 <9:21> took it.||But we don't know where he is now.
+029.5.140 It's all right. If I search for the waves of Alhazard, I can find the place right away.
+029.5.142 It seems <9:21> is in Velzeria Castle.||I can feel strong waves of darkness from there...
+029.5.144 Let's hurry to Velzeria!
+029.5.145 <9:21> took it. We have to go after him, and fast.
+029.5.149 But to break the seal, we need the Holy Rod, which is in||the ruins of Elrad.
+029.5.150 Please let me help, too.
+029.5.151 Even if I was being controlled, I hurt people who had done nothing wrong...||Please, let me do that much, at least.
+029.5.152 <2>. It looks like I've grown too old for fighting.||If you're taking <9:2> along, then I'd like to leave the rest to her and take it easy.
+029.5.153 Will you have <9:2> join you?
+029.5.154 Don't let it bother ya. Nobody's gonna blame ya for it.||Come along with us!
+029.5.155 You don't have to worry about it. <9:22> was controlling you, after all.||<9:2>, let's fight together!
+029.5.156 Thank you, everyone.
+029.5.157 <9:2> has joined you!
+029.5.158 All right, we'll have to get the Holy Rod first.||Then we'll hurry and rescue <9:19>!
+029.5.159 ...Is that so? Then I'd better hang on a little longer.
+029.5.160 If there's anything I can do to help, please tell me at any time.||I'll be praying for your safety, everyone.
+029.5.162 Ow, ow, ow...||I'm too old for this now. I think I'll leave the rest to the youngsters.||<9:2>.
+029.5.164 What happened before was not your fault.||<9:22> was controlling you, after all.||What matters is what you do from now on. If you're willing, please help everyone out.||With me gone, they'll be a whole lot weaker, you see.
+029.5.165 Listen to you, <9:7>.
+029.5.166 Yes! I'll do my best, for your sake, too.

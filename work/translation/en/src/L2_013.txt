@@ -1,0 +1,98 @@
+013.5.005 Tch! So you spotted us after all.
+013.5.000 What are you doing?! Can't we leave yet?!
+013.5.001 Yes, ma'am... Please bear with us just a little longer!
+013.5.002 Hurry!||If we dawdle, they'll be here!
+013.5.003 Ah! An imperial ship!
+013.5.004 That's good timing! Let's take the ship from 'em and hurry to Velzeria!
+013.5.006 How much longer until you're ready?!
+013.5.007 W-well... With all due respect, it will still take quite some time.||You see, we have so few soldiers, and so much cargo...
+013.5.008 You incompetent fool! If you've got time for excuses, get to work!
+013.5.009 It can't be helped! We'll buy time until we can sail, whatever it takes!
+013.5.010 Yes, ma'am! Understood. Even if it costs us our lives!
+013.5.011 Let's hurry, <2>.||If we don't manage to take the ship, it'll take far too long to get to Velzeria.
+013.5.012 That's right.||With a ship, we only have to cross the Diles Strait to get there...
+013.5.013 It looks like it'll be a while yet before they're ready to sail. Let's hurry and take the ship in the meantime!
+013.5.014 How are the preparations going?!
+013.5.015 We've finished loading the weapons.
+013.5.016 Hurry up with the rest, too!
+013.5.017 Hurry up with the rest, too! And how are the defenders doing?
+013.5.018 Not yet?
+013.5.019 We're mostly done. Just a little longer!
+013.5.020 If you dawdle, I'll leave you behind!
+013.5.021 Yes, ma'am! We'll do our very best!
+013.5.022 Defenders, report your status!
+013.5.023 Aren't you done yet?!! You really are slow!
+013.5.024 J-just a moment more!
+013.5.025 There's no time! Hurry like your lives depend on it!||Defenders!
+013.5.026 There's no time! Hurry like your lives depend on it!
+013.5.027 Oh ho ho ho! It looks like I made it in time! Bye-bye, boys!
+013.5.028 Oh no! We didn't make it...
+013.5.029 It can't be helped. Will loading the cargo take much longer?
+013.5.030 We're not done yet. It'll take a good while still.
+013.5.031 In that case, I suppose I'll pay that boy back for the other day!
+013.5.033 ...||I don't really get it, but is <9:14> only nice to soldiers who aren't in the Ice Dragon Navy?
+013.5.034 You worry about the strangest things, <9:4>.
+013.5.035 But that general's like a devil to her own men and to regular folks.
+013.5.036 Perhaps that's how highly she thinks of the Blue Dragon Knights.||Besides, <9:12>, who leads the Blue Dragon Knights, is one of the Empire's four great generals, the same as <9:14>.||So I suppose she can't treat his knights the way she does her own men.
+013.5.037 Damn you, boarding my ship without leave!||I won't let you stop us from sailing, whatever it takes!
+013.5.038 You lot! Why don't you try using your heads a little?||The enemy's right in front of you! Get moving!
+013.5.040 I'm very sorry, Lady <9:14>.
+013.5.041 An old wooden box has been left here. Will you open it?
+013.5.042 Obtained Gleipnir!
+013.5.043 Oh no! I can't believe they got me...
+013.5.044 Well, well.||Now there's no need to hurry and set sail. It was a mistake to defy me in the first place.||Oh ho ho ho...
+013.5.045 I'm done for...
+013.5.046 Owww! Hey, what do you think you're doing?!
+013.5.047 Ugh, my old wound...
+013.5.048 Kh! You're good... That's the Ice Dragon Navy for you.
+013.5.049 I got careless... Call me again when you've taken over the ship!
+013.5.050 I have to train harder...
+013.5.051 I won't lose!
+013.5.052 Ungh... They really are... strong...
+013.5.053 Ha ha ha... Die, die!
+013.5.054 Gyah...! Why...?
+013.5.055 L-Lady... <9:14>...
+013.5.056 At them! Smash the enemy to pieces!
+013.5.057 You slippery little pest!
+013.5.058 ...Guh! I'm very sor...
+013.5.059 Now, come and get me!
+013.5.060 General... I'm... done f...
+013.5.061 Prepare to cast off! Raise the mast!
+013.5.062 This is bad! Hurry!!
+013.5.063 Loose the ropes! Weigh anchor!
+013.5.064 There's no time! We have to settle this in one go!
+013.5.065 Be grateful that you get to die by my hand!
+013.5.066 Damn you! How dare you raise a hand against me!
+013.5.067 Gyaaaah! H-how can I... so beautiful...||die in... a backwater... like... this...
+013.5.068 All right, we'll set sail just like this! To Velzeria!
+013.5.069 Weigh anchor! We're settin' sail!
+013.5.070 Weigh anchor! We're setting sail!
+013.5.071 You'll behave yourselves until the ship sails!
+013.5.072 Ungh... At this rate...
+013.5.073 L-Lady <9:14>! Uwaaah!
+013.5.074 Now, let's go! We can't let them take the ship!||Buy time for General <9:14>!
+013.5.076 You're the enemy Lord <9:12> thought so highly of, all right...
+013.5.077 <9:18>... I'm sorry about this. Leave the rest to me and fall back.||If I let you die, I couldn't face <9:12>.
+013.5.078 I'm very sorry I couldn't be of use...
+013.5.079 That's not true. You bought us time, <9:18>.||Now, hurry and fall back.
+013.5.080 Yes, ma'am...
+013.5.081 To the Blue... Dragon Knights...
+013.5.082 Honestly, you're pathetic! Try to remember that you're the Ice Dragon Navy!||If you think you're weak, at least have the sense to work together and gang up on them!
+013.5.084 Forgive us, ma'am!
+013.5.085 Tch! My unit, wiped out...||Honestly, what a useless bunch! If that's how it is, I'll set sail or die trying!
+013.5.086 Lady <9:14>... I regret to say that the defenders seem to have been wiped out...
+013.5.087 How pathetic! If that's how it is, buy us time until we sail, even if it kills you!
+013.5.088 Yes, ma'am! Even if it costs us our lives!
+013.5.089 Lady <9:14>! Th-the defenders have been wiped out!
+013.5.090 I-impossible! I can't wait any longer! Hurry up and get ready to sail!
+013.5.091 Yes, ma'am! Right away!
+013.5.092 Yes, ma'am! We're managing to hold out!
+013.5.093 I'll tell you now, we don't have the troops to send reinforcements!||Die for me!
+013.5.094 Good. Keep buying time like that!
+013.5.095 Yes, ma'am! All our forces are putting up a good fight!
+013.5.096 Good, very good! Keep buying time like that!
+013.5.098 Wait, <2>! I won't let you go any further!
+013.5.099 <9:18>! At a time like this!
+013.5.100 Well, if it isn't <9:18>! You're a lifesaver. Let me thank you!
+013.5.101 Lord <9:12> is on an operation at the moment, so all of our regular troops have been sent out.||We may not be much help, but we will do all we can for you.
+013.5.102 <9:12> made quite a bold decision, sending you to me.||Anyway, buy me some time until the ship can sail!

@@ -1,0 +1,109 @@
+016.5.000 So this is the temple... They say the Holy Rod's on one of the altars inside.
+016.5.001 It looks like there's no way but to split up and search the small rooms.
+016.5.002 That's gonna take quite a while...
+016.5.003 Hm?! Somebody's coming! The enemy?!
+016.5.004 This is it.||The Holy Rod should be somewhere in these ruins.
+016.5.005 Hey, <9:4>. Ain't there some spell that tells ya where it is?
+016.5.006 I wish there were...
+016.5.007 !!||The Blue Dragon Knights are here!
+016.5.008 It's <9:10> who's leading them!
+016.5.009 Is that <2> and the others? Hurry! We've gotta find it before they do!
+016.5.010 It looks like they're after the rod, too. Let's hurry!
+016.5.011 Everyone, let's go!!
+016.5.012 We'll split up and search!
+016.5.013 I'll search the room at the back left.
+016.5.014 You, take the left side.
+016.5.015 And you, search the right side!
+016.5.019 We've gotta get the rod before they do, no matter what!
+016.5.020 Forgive me for being late.
+016.5.021 <9:12>! Are you all right?||Weren't you wounded in the last battle? Shouldn't you be taking it easy?
+016.5.022 You needn't worry about me.||I can't very well leave it all to you.
+016.5.023 Tch! I was a little too late!
+016.5.024 <9:12>!
+016.5.025 Good! Mission complete! We're pulling out!
+016.5.026 Oh no! We were so close...
+016.5.027 Kh... Is this as far as I go...?
+016.5.028 Mmm, this really drives home how little stamina I've got...
+016.5.029 That hurts! What a thing to do to a delicate maiden!
+016.5.030 Ngh, they caught me off guard...
+016.5.031 Damn it...! You're pretty good!
+016.5.032 Whoa! This is all the strength I've got...
+016.5.033 Ah! Oh no...
+016.5.034 I'm sorry... I'm falling back...
+016.5.035 <2>!||I won't let you have the Holy Rod!
+016.5.036 So my wound still hadn't healed...||<2>! I'll pay you back for this, I promise!
+016.5.037 We can't afford to fail! Get that rod, whatever it takes!
+016.5.039 <2>, huh...? I've always wanted to fight you!
+016.5.040 <9:10>...
+016.5.041 Now, don't hold back! Come at me!
+016.5.042 You've gotten strong... I never thought you'd get stronger than me...||I'm glad... that I got to meet people like you.
+016.5.043 <9:10>...
+016.5.045 So long! I'll be waiting for you in hell!
+016.5.046 Kh... You're good!
+016.5.047 Stay there and behave yourselves!
+016.5.049 Ungh... In a place like this...
+016.5.050 We'll secure the line of retreat now.
+016.5.051 Kuh...
+016.5.052 Ahh... My strength... is draining... away...
+016.5.053 I'm sorry, Cecilia. I'm done for...
+016.5.054 You really are... strong...
+016.5.055 Aah! I couldn't...
+016.5.056 It looks like the time has come for me to join my comrades...||Ungh!
+016.5.057 Gufh...
+016.5.058 It looks like it's finally over...
+016.5.059 Now, let's look for the Holy Rod.
+016.5.060 We found it! This is the Holy Rod!
+016.5.061 Obtained the Holy Rod!
+016.5.066 I found it!
+016.5.067 Ah, h-here it is!
+016.5.068 It's here!
+016.5.069 I've found it!
+016.5.070 Heh heh, found it!
+016.5.071 I found it!
+016.5.072 It's here! Over here!
+016.5.073 It's right here!
+016.5.075 Here it is!
+016.5.077 It's not here...
+016.5.078 Tch, not here.
+016.5.079 It doesn't seem to be here.
+016.5.080 It's not here.
+016.5.081 Tch, wrong one!
+016.5.082 It isn't here.
+016.5.083 I can't find it.
+016.5.084 It doesn't seem to be here.
+016.5.085 So it wasn't here!
+016.5.086 I can't find anything!
+016.5.087 It's not here...
+016.5.088 Hurry! Don't let 'em get the Holy Rod!
+016.5.089 We won't let you have the Holy Rod!
+016.5.090 Good!||All forces! Gather at the temple entrance and get ready for the enemy's attack!
+016.5.091 Attention, all forces! Gather at the temple entrance and get ready for the enemy's attack!
+016.5.092 I've got the Holy Rod!
+016.5.093 I've got the Holy Rod!
+016.5.095 All right, let's get outside!
+016.5.097 I've got the Holy Rod. I'm getting out! Cover me!
+016.5.099 Good, get out of here, quick!||The rest of you, cover him!
+016.5.100 Oh no! They beat us to it...||We can't let them get away! Take back the rod!
+016.5.101 We did it! Now we can stand up to Alhazard!
+016.5.103 Sister...
+016.5.104 It must be hard after all, fighting <9:12> and his people...
+016.5.105 No... it's all right. Alhazard must be sealed away.||No matter what may happen...
+016.5.106 ...I hope the war ends soon, and there comes a day when there are no enemies or allies.
+016.5.107 ...You're right. But right now, breaking the seal on Langrisser comes first.
+016.5.108 We can finally break the seal on Langrisser...
+016.5.109 Now, let's hurry and break the seal, sister!
+016.5.110 Yes!
+016.5.111 ...What a dazzling light.
+016.5.112 The power hidden in Langrisser has been released.
+016.5.113 Now Langrisser has fully regained its power as the holy sword of light.
+016.5.114 Even greater hardships must be waiting for us on the road ahead.||But if we believe in each other and join our strength as one, I'm sure we can get through anything.||A heart that believes in others...||The stronger that feeling is, the brighter the sword of light will shine.
+016.5.115 I'll... I'll do my best!
+016.5.116 All riiight! I'll do my best, too!
+016.5.117 We've all made it this far together... I'm sure we can do it!
+016.5.118 Let us join our strength!!
+016.5.119 I'll fight for as long as I have the strength!
+016.5.120 I'm with ya to the end!
+016.5.121 Let's go! With all our hearts as one!
+016.5.122 Everyone...
+016.5.123 All right, let's go! To Velzeria Castle!
+016.5.124 In the middle of the clearing lies a sparkling garment. Will you pick it up?

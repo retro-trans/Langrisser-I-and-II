@@ -1,0 +1,116 @@
+055.5.000 ...I see.||So that is why he was preparing a defense as soon as we got back to the castle.||To think he would betray us. That boy is quite something.
+055.5.001 Forgive me, <9:15>. If only I hadn't invited him to join us...
+055.5.002 But is Langrisser really that powerful? It's only a single sword, isn't it?
+055.5.003 According to legend, it gives infinite power to the one who holds it... So it has been told.
+055.5.004 Hrm! Here they come.
+055.5.005 Sorry to keep you waiting. I'm going to try out Langrisser's power!
+055.5.006 Only three of them? What fools.||Even with Langrisser, do you think that just three of you can defeat the Empire's four great generals?
+055.5.007 A crowd of small fry doesn't scare me, you know. Haven't you heard of quality over quantity?
+055.5.008 How dare you call us small fry, when you're facing the four great generals!||You'll regret that soon enough!
+055.5.009 How amusing.||Show me just how strong the Rayguard Empire is!
+055.5.010 It really does feel different when we're this outnumbered...
+055.5.011 ...That voice!?
+055.5.012 It's been a long time, brother.
+055.5.013 <9:11>... Why are you here?
+055.5.014 We can catch up after we've beaten these Imperials!
+055.5.015 Why are you lending us your strength?
+055.5.016 <9:11>!? Why are you here?
+055.5.017 Lord <9:22> ordered me to be your ally, that's all.||Now, what should I do? Give me my orders!
+055.5.018 <9:11> has joined you!||<5> <9:17> has joined you!||<5> <9:16> has joined you!
+055.5.019 ...<9:22>? Well, we can talk later.||Either way, it suits me if you'll lend us your strength. You can start right now.
+055.5.020 So <9:22> has betrayed us. Not that I did not expect it.
+055.5.021 We can't let ourselves be disgraced by letting a unit of just three into the castle.||Show them no mercy! We'll teach them the power of our Empire!
+055.5.022 I'll have no mercy on traitors!
+055.5.023 Even if it is <2> we're up against, I never thought we'd have this much trouble...||So leaving the castle short of men to form the invasion army has cost us after all.
+055.5.024 I would not say so. We four generals alone are worth more than a division.||We should take it that the power Langrisser brings is simply that great.||Besides, they have <9:22> on their side. It is only natural that we are having trouble.
+055.5.025 I would not say so. We four generals alone are worth more than a division.||We should take it that the power Langrisser brings is simply that great.
+055.5.026 Heh... You may be right.||But on my honor, I'll keep them from getting in!
+055.5.027 Alhazard has the power to make monsters stronger, and to make them obey.||We cannot let a thing like that fall into the hands of the demons.
+055.5.028 But Alhazard should be in His Majesty's hands.||They won't be able to take it so easily.
+055.5.029 But it's His Majesty who has Alhazard. There's no need to worry, is there?
+055.5.030 <9:22> is the man they called the Prince of Darkness.||He must have some evil scheme in mind. We of the Empire have to stop it.||We cannot let this world be given over to the darkness.
+055.5.032 Obtained a Rune Stone!
+055.5.033 I'll defeat <9:21> and become the ruler of the continent! I've no use for small fry like you!
+055.5.034 Let me through, <9:12>!
+055.5.035 Don't be ridiculous. Did you think I would simply let you pass?
+055.5.036 I know you won't. I'll get through by force.
+055.5.037 I am the leader of the glorious Blue Dragon Knights!||I won't be beaten so easily!
+055.5.038 Damn that Langrisser! Wasn't its power supposed to be infinite...?
+055.5.039 Uwaah!||I knew it. It's crazy to take on the Empire with this few people...
+055.5.042 Damn it! I'm supposed to be the one who cuts down a hundred men... and I blew it!
+055.5.043 Brother. I'll show you how strong I am!
+055.5.044 We have no more use for the Empire. You're an eyesore, so hurry up and lose!
+055.5.045 You people of darkness... Did you mean to betray us from the start...?
+055.5.046 Lord <9:22> serves no one. He had his reasons for joining hands with the Empire!
+055.5.047 Are you all right, <9:11>?!
+055.5.048 Sorry, I made a mistake... I'm falling back!
+055.5.049 BY LORD <9:22>'S ORDER, WE LEND YOU OUR STRENGTH!
+055.5.050 <9:16>! Are you all right?
+055.5.051 GGGH...! MY WOUNDS ARE BAD... I AM FALLING BACK...
+055.5.052 Now, <9:17>! Rampage all you want!
+055.5.053 I KNOW! FOR A WORLD OF DARKNESS, I KILL ALL WHO GET IN THE WAY!
+055.5.054 WOOOH!
+055.5.055 TO MERE HUMANS...
+055.5.056 <2>!||I don't know what you're thinking, but what can you do with just the three of you?!
+055.5.057 With Langrisser, unifying the continent is no dream.||For that, I start by crushing the Empire, since it's in my way.||Once I do, most nations will surrender to us without even a fight.
+055.5.058 True, if the three of you could crush the Empire alone, that is how it would go. But I won't let you!
+055.5.059 I'll do it, just watch me. I've got Langrisser.
+055.5.060 I see... Then I will say no more.
+055.5.061 ...<9:22>. What is he after, at this late hour?
+055.5.062 The revival of the demon sword Alhazard, no doubt.||He, too, holds one of the keys to breaking Alhazard's seal.||So we should take it that he is after the Dark Rod and the Alhazard that we have.
+055.5.063 Heh...||So he means to defeat us, and release the power of Alhazard?||In that case, I can let you through here even less...
+055.5.064 I-impossible... For me to... Kh!
+055.5.065 Heh... Too easy.||Is this all that your strength amounts to?
+055.5.066 How dare you betray us!
+055.5.067 Kh, I can't go on...
+055.5.068 Fall back, <9:18>! Leave the rest to me!
+055.5.069 Yes, sir... I'm so sorry.
+055.5.070 It seems I took you boys too lightly.||But bad children have to be punished!
+055.5.071 You remember this! It won't go this way next time!
+055.5.072 I never liked you people from the start!||I'm going to avenge <9:25> right here!
+055.5.073 This isn't the place where I die. Not yet...
+055.5.074 It may be amusing to see the power of the legendary holy sword with my own eyes...
+055.5.075 So <9:22> has finally betrayed us.||I expected it, but what a bad time for it. So he is after the revival of the demon sword after all.
+055.5.076 Show me the power of Langrisser's protection!
+055.5.077 Tell <9:22> that I will not let him break the seal on Alhazard.||...That is, if you make it back alive...
+055.5.078 What was that?!
+055.5.079 So this is Langrisser. And this is the power of darkness.||I must go to His Majesty, and report that <9:22> has betrayed us.||I cannot die here.
+055.5.080 You scoundrels, trampling over our sacred, inviolable imperial capital! I'll cut you down!
+055.5.081 My aerial attack...
+055.5.082 To attack the imperial capital with no more men than that! Don't make me laugh!
+055.5.083 Gwaah!
+055.5.084 Uwooh!
+055.5.085 Chivalry... is...
+055.5.086 Traitors! Die here!
+055.5.087 Even if it takes all my magic... I'll get them... ... Kuhah!
+055.5.088 You're pretty good! What made you want to fight the Empire, after working with it all this time?
+055.5.089 Lord <9:22> ordered me to.||Lord <9:22> only worked with the Empire so that he could break the seal on Alhazard.
+055.5.090 On Alhazard...!?
+055.5.091 Are you all right, <9:11>?
+055.5.093 I'm all right.||If I gave up over something like this, I'd never get through the battles to come.||Until I've built a world where demons aren't oppressed, I'll bear it, no matter how hard it is.
+055.5.094 Well? Now do you see how strong we are?!
+055.5.095 They were all talk!
+055.5.096 <9:11>...||I've been looking for you ever since the day you disappeared without a word.||When I got home from work, the house was a wreck.||And I had no idea where you'd gone. Even when we fought in the village the other day, you ran off without hearing me out...
+055.5.097 I'm sorry, brother. I had no choice back then. The villagers came storming in...||You were away at work, too, and there was no one to protect me.
+055.5.098 And besides, brother! You came at me with your sword!
+055.5.099 Forgive me... I did that to open your eyes.||It's no use holding a grudge against people forever, is it? And I was going easy on you even then.
+055.5.100 ...I know that. If you'd been serious, that would've been nothing, brother.
+055.5.101 Then why did you run away, when we had that battle?
+055.5.102 Because... when you showed up, you were on the humans' side...||And I'd started that fight on my own, so I didn't want to cause Lord <9:22> any trouble.
+055.5.103 And I was worried about you all this time, too, brother...
+055.5.104 ...Hm. Well, never mind! As long as you've been all right!||From now on, we'll always be together.
+055.5.105 Yes! Brother!
+055.5.106 Come to think of it, you said <9:22> told you to come.||I want you to tell me about <9:22>.
+055.5.119 ...Lord <9:22> is the king of the demons.||People call him the Prince of Darkness, but he's really a kind person. After all, he saved me.||Lord <9:22> said that if monsters were kept in order, the way people are, they wouldn't need to be at odds with humans.||And that for that, he needs Alhazard, the sword that governs darkness.
+055.5.107 I see. So he joined hands with the Empire to make them look for Alhazard.
+055.5.120 One of the keys to breaking Alhazard's seal is in Lord <9:22>'s hands.||It seems that Emperor <9:21> has Alhazard and the Dark Rod...
+055.5.108 Are you all right, <9:11>? Hang on!
+055.5.109 Uhh... Brother...
+055.5.110 Honestly, pushing yourself like that.
+055.5.111 I'm sorry... I made a mistake, brother.
+055.5.112 Hey! Are you all right? Hang on!
+055.5.113 Uhh... I'm sorry...
+055.5.114 Don't be. We won thanks to you. Thank you.
+055.5.115 ...Oh, no...
+055.5.116 By the way, you said <9:22> told you to come.||I want you to tell me about <9:22>.
+055.5.118 All right! While we're defeating <9:21>, let's take Alhazard, too!||Still, <9:11>, <9:16>, and <9:17>... We've gained some reliable allies.||Everyone! We're storming Rayguard Castle right now!

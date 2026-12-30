@@ -1,0 +1,66 @@
+027.5.000 P-please wait.||We can't live without our boats!
+027.5.001 Oh, be quiet! This is what you get for talking back!
+027.5.002 G-gufh!
+027.5.003 H-how awful...
+027.5.004 Hmph!||All forces, burn this village to the ground, too! Make sure the enemy can't use the boats!
+027.5.006 I'll leave this place to you!||The rest of us have to press on!
+027.5.007 Yes, ma'am!
+027.5.008 All right, set the fires! Burn the boats!
+027.5.009 ...Now then, this village is next.
+027.5.010 ! What does the Empire want with us!?
+027.5.011 Quiet!||The Ice Dragon Navy of the Rayguard Empire is borrowing every boat in this village! Got it?!
+027.5.012 But why!? Have we done something wrong...?||Besides, the men are out fishing now, so there are no boats in the village!
+027.5.013 Why, that's all the better!||If we catch you and threaten the men, we'll get our boats with no trouble at all!
+027.5.014 N-no...
+027.5.015 Ah, what a racket!||I could shut your mouths for good right here and now, you know!
+027.5.016 Ah! <2>! It's terrible, <9:14> is going after the villagers!
+027.5.017 !!||<9:14>! We won't let you have your way any longer!
+027.5.018 Tch, you boys again! You've caught up already? That was fast.||But you're not getting any boats!
+027.5.019 You lot, now that it's come to this, just kill the villagers!||Then the fishermen will be in no state to lend out their boats. Whatever happens, those boys won't get a boat!
+027.5.020 Uhee hee. I'm looking forward to that.||I love cutting up women and children.
+027.5.021 Damn it! As if I'd let you!
+027.5.022 What cheek! Turn the tables on them!
+027.5.023 I can't afford to lose to the likes of you!
+027.5.029 I know!||But they sure know how to get in our way when we're in a hurry, those Imperials!
+027.5.030 A chain is lying here. Maybe it was used for a ship's anchor.||Will you pick it up?
+027.5.031 You hear a voice from the chain.||"I shall lend you my strength. For that, I have waited here."
+027.5.032 Obtained Gleipnir!
+027.5.034 Ow, ow! I think I'm done for...
+027.5.039 Whoa! I still need a lot more training!
+027.5.040 Eeek! Somebody, help meee!
+027.5.041 Run to the north! We'll go after the Imperial soldiers in the meantime!
+027.5.042 P-please do!
+027.5.045 No! Stop it!
+027.5.046 M-mother...
+027.5.047 What are you doing?! Somebody, help!
+027.5.048 Aah... Why is this happening to me...?
+027.5.049 Don't you relax just because I'm the only one left.||I'll show you the power of a general of the Empire!
+027.5.052 Gyaaaah! H-how can I... so beautiful...||die out... in the sticks... like... this...
+027.5.053 Retreat!
+027.5.055 Is it over...?
+027.5.056 Thank you very much. The imperial army nearly killed us.
+027.5.057 As thanks, we'll give you the treasure of our village, the Crown.
+027.5.058 Obtained the Crown!
+027.5.059 Thank you! We'll take good care of it.
+027.5.088 Thank you so very much.||Somehow, we were saved. As thanks, please use our boats.||This is all that we can do, but we'll be praying that God protects you.
+027.5.060 Still, that General <9:14> does some awful things.
+027.5.061 Let's hurry, <2>! To Velzeria!
+027.5.062 You need boats too, don't you?||We can't spare many, but we'll lend you ours. Please use them.
+027.5.063 Thank you very much.||All right, everyone, let's hurry! We can't let the Empire have its way any longer!
+027.5.064 You, go after the villagers! Throw them into confusion!
+027.5.065 Heh heh heh! Leave it to me!
+027.5.087 Damn it! Have they caught up already?!
+027.5.067 Lady <9:14>!
+027.5.068 Kuhee hee hee hee... Better run fast, or I'll kiiill you!
+027.5.069 Hee hee hee! This one looks worth cutting up...
+027.5.071 Die, die, die! Uwa ha ha ha...
+027.5.074 Gugyaah! Why...?
+027.5.075 Mgh... Gugh, gufh!
+027.5.076 I-it can't be...
+027.5.077 Impudent wretch! I'll turn the tables on you!
+027.5.078 Lady <9:14>. I'm s-so sorry...
+027.5.080 Aah ha ha ha! Now you won't be getting any boats.||By the time you come on foot, it should all be over! You came all this way for nothing! Aah ha ha ha!
+027.5.081 <9:21> is already dead!||What's the point of going on with a battle you can't win?!
+027.5.082 I told you! The revival of Alhazard was His Majesty's last wish!
+027.5.083 What do you mean? Why does the Empire care so much about Alhazard?
+027.5.089 This is terrible! Hurry and save the villagers!

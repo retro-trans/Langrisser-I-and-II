@@ -1,0 +1,86 @@
+067.5.006 What is it?
+067.5.010 Just you wait! I'll have your head in no time!
+067.5.011 You are as spirited as ever. Spare me the idle talk, and come at me!||I built the Empire with <9:15>, and they call me emperor, but I was once a mercenary whose name was known across the whole continent.||I am not like those kings and nobles who can do nothing. Now, come! I shall show you my strength!
+067.5.012 I'd expect no less. I guess it won't go the way it has until now.
+067.5.013 Well, you know what they say about a cornered rat...
+067.5.014 You! How dare you call us rats!||I won't forgive you!
+067.5.113 What a spirited man. To call us rats.
+067.5.015 What is the matter, <2>? You seem to be out of breath!||Where did all that spirit of yours go!?
+067.5.016 ...You just can't admit you're losing!
+067.5.017 I have not given up yet!
+067.5.112 Enough defending! All of you, attack!
+067.5.018 It doesn't matter how powerful his magic is, if we don't give him the time to chant it!
+067.5.019 Just a little more... and I'd have had... the emperor's head...
+067.5.020 If you really think that you can win, then you are full of yourself!
+067.5.021 That's my line!
+067.5.022 Damn it... It's not fair...!
+067.5.023 I don't care who stands in my way, I'll cut them down!
+067.5.024 You go on ahead to the next world. I'll send you the emperor after!
+067.5.025 You are as foul-mouthed as ever.
+067.5.026 Wh-what?! You're telling me I lost!? Damn it! I'm retreating!
+067.5.027 Don't worry, brother. I'll manage the rest!
+067.5.028 Die!
+067.5.030 ...I blew it. I'm sorry. I'm falling back.
+067.5.031 KILL!
+067.5.032 NNGH...!
+067.5.033 HAH! HUMANS...!
+067.5.034 DIE!
+067.5.035 WOOO...!
+067.5.036 You are quite good! It has been long since I had opponents who could fire me up like this.
+067.5.037 Your Majesty is a warrior to the core.
+067.5.038 Heh... So it would seem.
+067.5.039 It was not for nothing that I chose Velzeria Castle!||This is an encirclement of iron. However united you may be, you will never break through!
+067.5.040 You have done well to make it this far.||As your reward, I myself shall send you to the next world!
+067.5.041 <9:21>! Your age is over!
+067.5.042 Bark all you like, youngster!
+067.5.043 I'm going to finish this in style!
+067.5.044 I am not one to be killed by the likes of you!
+067.5.045 Hey, Emperor, it's about time you paid what you owe!
+067.5.046 Prepare yourself, Emperor!
+067.5.047 Hmph! A mere girl!
+067.5.054 This is my last request... no, my order.||Do not ever think of avenging me.||<2>. If anyone can do it, it must be you, who shattered my dream.||At least... rid this world of conflict... ...Please... ...
+067.5.057 ...Heh. To be honest, with this wound, I am beyond saving...||More importantly, are you all right?
+067.5.060 I have one last request... no, an order.||Do not think of avenging me.
+067.5.066 That's not how it is.||Whether you follow someone's dream or see your own through, it's something you decide by your own will.||So I decided to belong to no one, and to bring peace to the continent myself.||And the friends who chose to fight with me all did it by their own will.||Everyone has the right to choose their own path, don't they?
+067.5.067 That is true... But not everyone is as strong as you are.||Many obey the strong, even as they resent it.||Because they cannot believe even in themselves, they walk a path others have chosen, and look for an easy life.||Those who cannot believe even in themselves could never trust others.||Flattery, suspicion, betrayal... Most people are weak. That weakness gives rise to conflict.||That is why I sought to unify them by force.
+067.5.069 ...I shall expect much of you. Farewell, <2>.
+067.5.070 Rest easy, <9:21>! I'll protect this world.||Anyone who disturbs it, I'll defeat!
+067.5.109 Now there's only the Descendants of Light. Once we defeat them, we'll have no more enemies.
+067.5.110 A world without conflict is about to come true.
+067.5.072 ...Not bad.
+067.5.073 This castle was built to drive back intruders.||In other words, no attacker of ordinary skill can ever break through it.
+067.5.074 I shall defeat you, even if it takes all of my magic!
+067.5.076 ...<9:15>. I have no regrets now. It was the finest of lives...||Rest in peace. I shall be there soon, too.
+067.5.077 ... Heh... ...
+067.5.078 So you've made it this far. But I won't let you go any farther!
+067.5.079 For me... of the Black Dragon Mages... to...
+067.5.080 They put up quite a fight.
+067.5.081 Focus your attacks!
+067.5.082 It seems that this is as far as I... Ugh!
+067.5.083 For the Empire's victory! I'll strike you down!
+067.5.084 Uhh...! Not yet, I can still fight...
+067.5.085 If you think you can get through, then do it by force!
+067.5.088 There is no need for haste. We need only fight by making use of the way this castle is built.
+067.5.090 N... no... It can't be...
+067.5.091 ...Not yet!
+067.5.092 Not yet! The real terror is about to begin!
+067.5.094 Hrnghh... How I regret...
+067.5.095 I couldn't protect... His Majesty...
+067.5.097 You're not bad, but this is the end for you!
+067.5.098 They're... too strong...||Long live the Empire! Long live Emperor <9:21>!
+067.5.099 No... farther... Even if it costs me my life... Here I come, <2>!
+067.5.100 With my sword, I will protect His Majesty, no matter what! Here I come, <9:4>!
+067.5.101 Don't think that you can beat His Majesty with skills like yours! Here I come, <9:10>!
+067.5.102 That's more like it! You should've stayed dead!
+067.5.103 I'll have no mercy now, not even on a woman! Here I come, demon girl!
+067.5.106 <9:12>... I wonder how many lives I have taken.||Among them are the lives of my finest men...||I shall listen to all their grudges at leisure, in hell, one day.||But for the sake of those who have died for me, too, I cannot lose!
+067.5.107 So the soldiers in the hall have fallen. Please be careful, Your Majesty.||I believe they will reach us sooner than expected.
+067.5.111 Do not let it trouble you.||With them as our opponents, I cannot expect things to go as planned.||Only <2> matters. We need only defeat him. The rest are nothing to fear.
+067.5.108 The soldiers in the hall have fallen? It's sooner than we planned...
+067.5.114 That's... far enough... I won't let you... get any closer... to His Majesty...
+067.5.116 Wh-what!? With wounds like that...! What a man...
+067.5.117 <9:12>! Don't push yourself any more! This time, you'll really die!
+067.5.118 I don't care... I have already given my life to His Majesty...||As a soldier of the Empire, I will only carry out my mission to the very end... I won't let you touch him!
+067.5.120 <9:12>, do not push yourself.||There is no need for you to put yourself in danger as well, just to keep me company.
+067.5.121 What are you saying, Your Majesty?!||I entrusted my dream to the Empire, no, to Your Majesty.||I want to stake everything on the dream I believed in, to the very end! Your Majesty, please allow me to fight at your side!
+067.5.122 ...I thank you for your loyalty...

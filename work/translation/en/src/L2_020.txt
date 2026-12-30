@@ -1,0 +1,102 @@
+020.5.002 <9:11>! You must not call forth <9:68>.||You do not know how terrible <9:68> is!
+020.5.003 What I want is...||to destroy the humans who scorned me and shunned me... and everyone who betrayed me!
+020.5.004 We won't let you do that!
+020.5.005 I won't lose to anyone any more! I won't let anyone get in my way!||As long as I have this Alhazard...
+020.5.006 I'll offer the blood of the Descendants of Light to Lord <9:68>!||And I'll revive Lord <9:68>! Everyone, cover me!
+020.5.009 And then I'll destroy everything in this world!||I hate this world! I hate it!
+020.5.010 <9:11>, I understand how you feel.||But not everyone is the way you say they are!
+020.5.102 ...How could you understand how I feel?! You of all people?!||Whenever anything bad happened, the humans suspected it was my fault...||Just because I have demon blood in me...
+020.5.103 But it wasn't only the humans who betrayed me.||Even the demons I thought were my own kind betrayed me!||I used Alhazard to control the demons who mocked me. Now all that's left is my revenge on the humans!||And with the power of this Alhazard, I'll wipe out this whole world!||Everyone can just disappear along with me!
+020.5.012 You're wrong, <9:11>!||I can tell... I can feel the sorrow at the bottom of your heart, and your hatred for humans...||<9:22> only made use of it!
+020.5.013 <9:11>! Humans aren't all as bad as you say!
+020.5.015 Shut up! What do you people know?!
+020.5.016 This is the last of it! All forces, charge!
+020.5.017 The face on the wall speaks to you.||"Do you wish to change from what you are now? Do you wish to start over?"
+020.5.018 Obtained a Rune Stone!
+020.5.019 "I see..."||The face on the wall fell silent.
+020.5.020 We'll seal the power of darkness away, no matter what!
+020.5.021 I am a god! I shall not lose to the strength of men.
+020.5.022 <9:11>, no more of this!
+020.5.023 Shut up, shut up, shut up!
+020.5.024 ...Damn it!
+020.5.025 I-it's no good... The power of darkness is...
+020.5.026 If it's just about being fired up, I won't lose to anyone right now!||Not even to a god!
+020.5.027 Whoaaa! Is this as far as I go...?
+020.5.028 We're going to win this battle!
+020.5.029 I'm all worn out...
+020.5.030 For the sake of this world, we can't leave the darkness on the loose!
+020.5.031 Kuhh... Is this all my strength can do...?
+020.5.032 Raaah! You can just disappear!
+020.5.033 Sorry, everyone...
+020.5.034 I won't flinch! Not even from an evil god!
+020.5.035 It's no good! I'm not strong enough...
+020.5.036 Lady <9:69>, please lend me your strength! The power of light, to defeat <9:68>!
+020.5.037 <9:11>, there's no need for us to fight!||Even humans...
+020.5.038 I can't stand it! You and your goody-goody act!
+020.5.039 I'm sorry, <2>...
+020.5.040 It's not like when <9:22> was controlling me!||You are something that must not exist!
+020.5.041 I'm sorry, everyone...
+020.5.042 Ah... The sky is so blue...
+020.5.045 We... obey... Lady <9:11>'s commands...
+020.5.046 T-to be beaten by humans...
+020.5.047 To think that the strength of humans was this great...
+020.5.048 KYSHAAAAAA!
+020.5.049 KSYAAA!
+020.5.050 GUOOOH!
+020.5.051 That's the Descendants of Light for you! I won't go easy on you any more!||Go, my servants! As the owner of Alhazard commands!
+020.5.052 GYAAAAAA!
+020.5.053 Gyaah!
+020.5.054 GUOOOOH!
+020.5.055 Descendants of Light who hold Langrisser.||Let us see whether you can stop me.
+020.5.056 I shall destroy! I shall return all things to nothing!
+020.5.057 You shall not get in my way. All that gets in my way shall be destroyed.
+020.5.058 Langrisser! Lend us your strength!
+020.5.059 So this is Langrisser. The holy sword of light...
+020.5.060 That's not it. This is a victory for our bond, for all of us who wished for peace!||Langrisser is only a tool!
+020.5.061 That, I tell you, is what Langrisser's power is.||The holy sword's power is not merely its power to destroy.||Do you not know its true meaning, that it gives infinite power to those who hold it?||Langrisser is but a symbol that binds as one the hearts of those who gather around it.||The infinite power that the holy sword gives is the drawing out of the infinite potential that humans have.
+020.5.062 Then why is it called the one sword that can stand against Alhazard...?
+020.5.063 Alhazard, too, is but a symbol for binding the demons together.||The sword itself is not strong. It is those who gather around the sword who achieve so many great deeds!
+020.5.064 But I am the god of chaos. I shall not end like this!
+020.5.065 ...It would seem that it is my turn.
+020.5.066 This life has little time left in any case. I do not begrudge it...||Now I shall seal the darkness away! My last secret art, Darkbane Radiance!
+020.5.067 Wait, <9:15>! If you use that, your life will...!
+020.5.068 O gods who rule the laws of the world!||Turn the soul that dwells within me to radiance, and grant me the power to erase the darkness!||Sam Eldnard Eim, Wilt Eim Low, Leite Lim Holy!
+020.5.069 Uwoogh! H-how do you know that spell?!
+020.5.070 ...Teacher... ...
+020.5.071 Then what was this war for...?
+020.5.072 Then what was the point of this war...?
+020.5.073 It was not in vain.||To break through a world of war, a power with a single direction is needed...
+020.5.075 ...I shall return now.||And when this world falls into war once more, the power of my chaos, the power of <9:68>, will be needed...||For I exist in all of time at once...
+020.5.076 <9:68> is... The waves of darkness are... fading away...
+020.5.077 It was... a long war...
+020.5.078 <9:68>...||From the moment I learned that your revival was close at hand, I have been searching for a way to destroy the darkness!||And now, at last, I will put you in your grave!
+020.5.079 What is this half-dead wretch babbling?||With your body so eaten away by the power of magic, it is a wonder that you've lived this long.
+020.5.080 I can't die until I have defeated you and rid the world of the threat of darkness!||To destroy the darkness, I have given up my whole life. My family, the one I loved... I abandoned everything!
+020.5.081 With all of my magic, I will put you in your grave!
+020.5.082 Impossible!? To die without even sealing away <9:68>...
+020.5.083 Just a little... Just a little more, and Lord <9:68> would come back to life...||I could have destroyed the humans...
+020.5.086 But... it isn't over yet.||I'm done for. But my wish... This Alhazard... Lord <9:68> will grant it.
+020.5.087 No! Alhazard is...!
+020.5.088 Ah, Alhazard!
+020.5.090 <9:68>! Grant my wish!
+020.5.091 I am the god of chaos. By your wish, I have now awakened...
+020.5.092 <2>! It's <9:68>!
+020.5.093 <9:68>!
+020.5.094 My name is <9:68>.||From this moment, I shall fulfill the mission that was laid upon me.
+020.5.095 ...S-so this is the true form of the darkness?!
+020.5.096 I am a power that was created together with the world, to keep it forever in <9:68>.||For the evolution of the world... to preserve <9:68>, I shall destroy all matter.
+020.5.097 We will not let you!
+020.5.098 As if we'd let you!
+020.5.099 Defiance of the laws of the universe is not permitted.||All that hinders the preservation of <9:68> shall be destroyed!
+020.5.100 We won't let you! We'll seal you away with Langrisser!
+020.5.101 Now, come at me. Show me the powerlessness of humans, and their potential...
+020.5.104 This is the end!||We'll seal away Alhazard, Langrisser, everything, and return it all to nothing.||You'll never wake from your sleep again...
+020.5.105 I, too, shall lend you my strength.||To seal <9:68> away, I have gained a forbidden spell. Darkbane Radiance...||In truth, I had meant to accomplish this together with His Majesty, but...
+020.5.106 Darkbane Radiance... So it was to gain that forbidden spell that you...||You must not! That spell uses the caster's own soul as its catalyst!
+020.5.107 This is my way of taking responsibility!||Even Darkbane Radiance won't work as he is now. <2>. You must weaken him!
+020.5.108 ...All right.
+020.5.109 To the very last... she couldn't believe in people... It's kind of sad.
+020.5.110 It's so sad...
+020.5.111 It may all be because Alhazard exists.
+020.5.000 Haah, haah... I've got it at last...||As long as I have this Alhazard, I can revive Lord <9:68>.||And then... I can destroy everything in this world!||Now, Alhazard. Show me your power!
+020.5.001 Ah ha ha ha ha ha ha! Now, now the humans are finished!||Ah ha ha ha ha ha ha!

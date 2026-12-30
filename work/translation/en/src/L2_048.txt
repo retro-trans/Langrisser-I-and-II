@@ -1,0 +1,138 @@
+048.5.001 Princess. Is something the matter?
+048.5.002 Huh? Ah, no. It's nothing...||Still, <9:8>'s late.
+048.5.003 He must be having a hard time with the enemy...
+048.5.004 You're right. After all, he's up against the Empire, and <2>.
+048.5.005 Ah! The enemy! The Empire's here!
+048.5.006 <9:3>! Stop this useless resistance and surrender!
+048.5.007 Where's <9:8>? What happened to <9:8>?
+048.5.008 ...He met a fine end.
+048.5.009 Captain <9:8>...
+048.5.010 ...Then that's all the more reason why I can't surrender.||There are people who gave their lives for us. I can't be the only one to surrender!
+048.5.011 ...Hmph! How foolish!
+048.5.012 Who's there!?
+048.5.013 You would do well to throw away your petty pride.||Who will be glad if you die?
+048.5.014 Emperor... <9:21>!?
+048.5.015 I aimed to unify the continent because I wished for peace in this world.||My goal was never to expand my lands, or to slaughter! Why can you not see that?
+048.5.016 You killed our comrades, and you dare to say that?!||Prepare yourself, Emperor!
+048.5.017 Guh, gufh!
+048.5.018 ...What a waste.
+048.5.019 ...I knew it, I can't surrender!||I could never obey you people, never! Even if it means I'll die!
+048.5.020 How foolish...
+048.5.021 You idiot! It's all over once you're dead!
+048.5.022 I would like to avoid a pointless battle, but we must get the two priestesses back.
+048.5.023 You're right. Do we have to fight after all...?
+048.5.024 There is no need for me to fight enemies like these.
+048.5.025 <2>. I leave this to you.
+048.5.027 It's so cramped that we can't move ahead the way we'd like.
+048.5.028 Hm? What's that?
+048.5.029 Did we make it in time!?
+048.5.030 Everyone! What are you doing here?
+048.5.031 Princess! You can't go leaving us behind!||Please let us help you, too!
+048.5.032 We may all be retired soldiers, but none of us has given up his loyalty to you, Princess!
+048.5.033 Everyone... Thank you!
+048.5.034 Honestly, what a hard castle to attack...
+048.5.035 I see...||So this is the ancient castle from the legends of the war for the holy sword. Twin Castle...
+048.5.036 ...The war for the holy sword. You mean the battles over Langrisser, several hundred years ago.
+048.5.037 Yes.||In search of Langrisser, the Dalsis Empire attacked Baldea Castle, and was itself destroyed. Its capital stood here...
+048.5.038 It's ironic that the Descendants of Light would run to a place like that...
+048.5.039 Really, it should suit you Imperials better.||You're just like the Dalsis Empire, trying to make this world your own with Langrisser!
+048.5.040 Doren once told me about it.||The emperor of the time, Digos, was possessed by his ambition to conquer the continent, and sought the holy sword...||But in the end, he set free the demonic power that Langrisser had sealed away.||And because of that, monsters overran this world...
+048.5.041 One wrong step, and there's no saying the Rayguard Empire won't end up like that, too.
+048.5.042 It'll be all right... I think. After all, we've struck down <9:22>, who led the demons.||<9:22>'s evil waves were controlling the monsters.||Look, they've become so weak now. I can tell...
+048.5.043 Anyway, I'll make this castle your grave!
+048.5.044 Little girl! You're making fun of us!
+048.5.045 All right, everyone! Don't go out and attack them!||We just have to wait until they climb up, and hit them from above!
+048.5.047 I'm counting on you, everyone!
+048.5.048 It looks like now's our chance.||Everyone! Let's strike back, all at once!
+048.5.049 That's <2> for you. Brilliantly done...||But if they break through here, <9:19>, <9:1> and <9:2> will be in danger.||There's nothing for it but to stop them here, whatever it takes.
+048.5.141 We'll fight, too, for as long as our magic lasts!
+048.5.050 Princess. It seems the enemy is advancing faster than we thought.
+048.5.051 That's <2> for you. But whatever happens, we have to hold them off!||We're the only ones who can protect <9:19>!
+048.5.052 Small boxes stand in a row, and on a sign behind them is written:||"Luck is a skill, too. Choose only one of the three."||Which will you choose?
+048.5.053 The box on the right
+048.5.054 The box in the middle
+048.5.055 The box on the left
+048.5.060 What are you saying, at this late hour?!||Besides, if I gave up here, what did <9:6>, Teacher <9:7>, and the soldiers of Kalxath die for?!||For their sake, too, I can't lose!
+048.5.056 ...There was a mushroom inside. It was poisonous, so you threw it away.||The other two boxes vanished!
+048.5.057 ...There was a pebble inside. It was worthless, so you threw it away.||The other two boxes vanished!
+048.5.058 As you opened the lid, the other two boxes vanished.||Obtained a Rune Stone!
+048.5.059 <9:3>, give up! I don't want to cut you down!
+048.5.061 Impossible?! Am I going to die, after coming this far...?
+048.5.062 If we fight, one of us has to die.||If it were only about me, I wouldn't have minded being killed by you...||Goodbye, <2>...
+048.5.063 I'll show you what I can do!
+048.5.064 It's no good... I'm going to get my wounds looked at for a while.
+048.5.065 So you found your sister. I'll at least say congratulations.
+048.5.066 Thanks.||So? While you're at it, why don't you try saying you surrender?
+048.5.067 That's a different matter!
+048.5.068 Damn it! They're better than I thought!
+048.5.069 I show no mercy to those who resist, not even a woman. That is my way!
+048.5.070 That's just what I want!
+048.5.071 Tch! Shall I fall back for now...?
+048.5.072 You're a foolish girl, too. You're really in love with <2>, aren't you?||You should just be honest with yourself.
+048.5.073 S-shut up!
+048.5.074 They got me. I'll leave the rest to you!
+048.5.075 As if I, the general of the Flame Dragon Army, would lose to the likes of you!
+048.5.076 Curse you! To think you'd wound me!
+048.5.077 Before my life burns out, I must unify the continent, and seal away the demon sword once it is no longer needed.||I cannot waste time in a place like this.
+048.5.078 Has my magic run out!? It cannot be helped. I shall rest for a while.
+048.5.079 B-brother...
+048.5.080 Don't push yourself! Fall back!
+048.5.081 All right.
+048.5.082 ...That's <2> for you. Even with the way this castle's built, we couldn't hold them off...||But I'm not giving up! For <9:6>, <9:8>, Teacher <9:7>, and everyone else, I can't give up!||Now, here I come, <2>!
+048.5.083 <2>... Take my sword!
+048.5.084 ... <2>...? Where's <2>...?
+048.5.085 I'm here, <9:3>!
+048.5.086 I knew it. I couldn't beat you...||But I fought to the end, so I wonder if <9:6> and the others will forgive me...
+048.5.087 That's enough! Don't talk any more, <9:3>.
+048.5.088 I really wanted... to fight at your side...||If I weren't the princess of Kalxath, if I'd really been just a drifter, I could've followed you without a second thought...
+048.5.090 ...I'm sorry. I'm only troubling you, saying this...||But... I... with you... ... ...
+048.5.091 <9:3>...
+048.5.092 Fighting to the death with the man she loved... ...What a fool.||Was the mission of the light that important...?
+048.5.093 I nearly ended up like this, too.||If my brother hadn't come for me...
+048.5.094 She was born a Descendant of Light, and carried her comrades' hopes...||Being born the princess of Kalxath must have robbed her of her freedom, too.
+048.5.095 Come to think of it, <9:6> said that <9:3> used to sneak out of the castle a lot.
+048.5.096 The poor thing...
+048.5.097 Hmph! She was a fool!||She should've just thrown all of that away!||But she couldn't do it! She was a coward...
+048.5.098 Lady <9:19> is on the top floor...
+048.5.099 I understand how you all feel, but we can't stay like this forever.||If we don't bring back the two priestesses, the seal on Alhazard will stay broken.
+048.5.100 ... I'm sorry, everyone. I thought I was prepared for it...
+048.5.101 But... we can't stay like this forever.||If we don't bring back <9:1> and <9:2>, we can't seal Alhazard away.
+048.5.102 Shall we go? To the last battle...
+048.5.103 Let's go! To the last battle!
+048.5.104 Please! Cover me!
+048.5.106 We'll protect the princess to the last! Even if it costs us our lives!
+048.5.107 Princess... I'm sorry I wasn't any help...
+048.5.108 Hang on! Please, hang on!
+048.5.109 Gahh...! Now I can go... to my friends...
+048.5.110 How dare you! How dare you do that!
+048.5.111 Princess! I'm coming to help you!
+048.5.112 How dare you turn your sword on the princess!
+048.5.113 Just a little more... At least one more... of the enemy...
+048.5.114 ...That's enough. Don't push yourself any more!||You've fought more than enough. Get a good rest.
+048.5.115 ...Princess, thank you.||I'll take you up on that, and rest... a little...
+048.5.116 They're all dying, for the likes of me...
+048.5.117 If you're going any farther, beat me first!
+048.5.118 Heh... I'd expect no less... Go on ahead.
+048.5.119 It looks like it's my turn at last. With all the strength I have, I'll strike down the enemy now!
+048.5.120 Do your best! And don't let your guard down!
+048.5.121 That's far enough!
+048.5.123 Don't you get carried away!
+048.5.124 C-curse you...
+048.5.125 Lady <9:3>... I'm so sorry...
+048.5.126 Kuhh! That's the elite of the imperial army, famed across the continent!
+048.5.127 I'll stop your advance right here!
+048.5.128 Ugh... I'm so pathetic...
+048.5.129 Now! Fliers, attack from the side!
+048.5.130 Understood!
+048.5.132 !? It wasn't supposed to be like this...
+048.5.133 I can't... let you pass...
+048.5.134 I won't let you kill any more of my comrades!
+048.5.135 Turn to dust before my sword!
+048.5.136 Princess... I'm so... sorry... I was... no help... at all...
+048.5.137 You're playing tricks on us!
+048.5.142 I've already given my life to you, Princess.||There's no need for me to run away now!
+048.5.138 If you want to go on ahead, then beat me first!
+048.5.139 P-Princess...
+048.5.143 Thank you, everyone. For joining me in a battle as hard as this one...
+048.5.144 Please, run!||You're no match for <2>!
+048.5.145 Ahh... How many lives have to be lost before it's over...?

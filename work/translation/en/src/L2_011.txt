@@ -1,0 +1,103 @@
+011.5.000 Welcome back, sir!||How did the battle go?
+011.5.001 W-well...
+011.5.002 There's no need to hide it.||The operation failed, and the Descendants of Light took Langrisser.||Never mind that, gather the troops, and hurry. They'll be attacking at any moment!
+011.5.004 We've finally... made it this far...
+011.5.005 Yeah...||They don't call it the imperial capital for nothing. It's a magnificent castle. Emperor <9:21> is in there...
+011.5.006 <2>, let's hurry!||We've got Langrisser, too, so it'll be a cinch! Let's just get through here, quick!
+011.5.007 I can't let that pass. On the honor of the Blue Dragon Knights, I won't let you take one step beyond this point!
+011.5.008 I'm sorry, Lord <9:12>.||The enemy is attacking elsewhere as well, and these were all the troops I could gather.
+011.5.009 It can't be helped.||We'll buy as much time as we can here. That should let them get ready to fight back inside the castle.
+011.5.010 Understood. Let's teach them that numbers alone won't win a battle.
+011.5.011 It looks like I made it in time.
+011.5.012 <2>, please give me orders, too!||I want you to see what my training has done for me.
+011.5.013 All right. I'll take command of you right away.
+011.5.014 ...So the difference in strength was too great, after all.||But it isn't certain yet that this battle is lost.
+011.5.015 I'll join you, <9:12>.
+011.5.016 <9:20>?!||We Blue Dragon Knights were given the duty of defending this place. Our own forces are enough.||Besides, I'm sorry, but I have no intention of borrowing a woman's strength.
+011.5.017 Unfortunately, I owe you for all sorts of things... I'll do as I please.||And don't lump me in with ordinary women.||You, of all people, should know that...
+011.5.018 I see... Do as you like.
+011.5.019 <9:12>!?
+011.5.020 If you beat <9:12>, you must be tough.||I owe <9:12>, and you look like you'll be fun, so I'll take you on.
+011.5.022 ...They look alike. What in the world does this mean?
+011.5.023 You're right! They're like twins!
+011.5.024 Ho ho, they do look alike, don't they?
+011.5.025 Something has fallen into the hole. Will you look for it?
+011.5.026 Obtained a Rune Stone!
+011.5.027 After we made it this far...
+011.5.028 Yikes! They got me...
+011.5.029 Sorry, I can't fight any more... Let me rest a while.
+011.5.030 Princess... It seems this is as far as I go. I'll be back...
+011.5.031 Sorry, everyone... I'm pullin' out for now.
+011.5.032 It must be my age. I'm all out of breath...
+011.5.033 Did I still not train enough...?
+011.5.034 <2>... I'm sorry for being a burden...
+011.5.035 <9:18>! Let's go!
+011.5.037 Here I come, <2>!
+011.5.038 Listen! If this becomes a war of attrition, we'll be at a disadvantage, with our smaller numbers.||And they're tough. Unless we fight with all our might, you can assume that not even we have any chance of winning!
+011.5.040 Kh, you're good!||But don't forget that your strength comes from that Langrisser.||The revival of Alhazard is at hand. Once that happens, you'll have no chance of winning!
+011.5.041 Even with the power of Langrisser, I never thought you'd beat <9:12>...||I don't care what happens to <9:21>, but I don't take kindly to you wounding <9:12>!||I'll teach you the true power of us, the people of darkness!!
+011.5.042 Stop, <9:2>. We're at a disadvantage here. Fall back!
+011.5.043 <9:12>... But I can't be satisfied like this.
+011.5.044 Just fall back! You don't need to risk your life for my sake.
+011.5.045 ...Is that for <9:21>'s sake?
+011.5.046 Is that what you think?
+011.5.047 I'll let you go this once, for <9:12>'s sake. Next time, I'll show no mercy!
+011.5.048 All forces, retreat!
+011.5.050 Farewell, <2>!
+011.5.051 ...<9:2>, my sister, why...?
+011.5.052 But who is she...? Who is this <9:20>...?
+011.5.108 ...You know, I sensed some kind of, how do I put it, weird magic from her.
+011.5.053 It's true, she didn't quite seem to be in her right mind...
+011.5.054 It seems that someone is controlling her.
+011.5.055 Lady <9:19>! Are you all right? You're not hurt, are ya?!
+011.5.056 Yes, I am fine, <9:8>.
+011.5.057 <9:19>! I'm glad you're safe.||But what did you mean by that just now?
+011.5.058 I sensed a powerful spell working on her mind.||Someone must have robbed her of her will and be using her as their pawn.
+011.5.059 So that's it... But who...?
+011.5.060 There is no time to stand here thinking!||More defenders are on their way here!
+011.5.061 What?!
+011.5.062 We will take charge here. Hurry into the castle, all of you!
+011.5.063 Understood. We're counting on you.
+011.5.064 It's the final battle at last, <2>!
+011.5.065 All right! I'll do my best, too!
+011.5.066 Everyone! This is it, the last battle! We'll storm the castle in one go!
+011.5.067 Kh, in a battle as important as this...
+011.5.068 <9:18>! Leave the rest to me and retreat!
+011.5.070 Is this as far as I go...? I'm retreating...
+011.5.071 Eek!
+011.5.072 They're strong! They're too strong!
+011.5.073 Glory to the Empire!
+011.5.074 I-it's no good, I can't stand any more...
+011.5.075 KYUUU...
+011.5.076 KISHAAA!
+011.5.077 You who bear wings of flame! Answer my call and come forth from the land of the undying!
+011.5.078 Here I come! I'll teach you the power of the demons!
+011.5.079 Don't let your guard down.
+011.5.080 Heh heh... As long as you and I are together, there's nothing to fear.
+011.5.081 Kh... You're pretty good...
+011.5.082 <9:20>! That's enough! Please retreat!
+011.5.083 I can still... fight...
+011.5.084 Defending this place is our mission. There must be something else that you have to do.||Fall back. We can't afford to lose you here!
+011.5.085 All right... Now I owe you one more.||I'll pay you back someday, I promise. So until then...
+011.5.086 I know.||Until the dream that His Majesty and I share comes true, until I see a peaceful world without conflict with my own eyes, I can't die.
+011.5.087 That's a relief to hear, <9:12>.||But be careful! They are the Descendants of Light.
+011.5.088 To think that our Blue Dragon Knights would be beaten...||But I won't flinch! Even if I'm the last one left, I'll fight to the very end!
+011.5.089 <9:12>! The battle is already decided!||There's no need to fight any more.
+011.5.090 Don't make me laugh!||There isn't a single one among us Blue Dragon Knights who would abandon his duty and run!||If you want to get through here, you'll have to defeat me!
+011.5.091 <9:12>...
+011.5.095 <2>! I've been waiting all this time for the chance to fight you!||I'll pay you back for everything, all at once!
+011.5.096 Hey, it's <9:5>! What're you doing here?
+011.5.097 <9:5>!
+011.5.098 <9:19> told me what's going on.||I'll fight with you.
+011.5.099 <9:5> has joined you!
+011.5.100 Please watch what my training has done for me!
+011.5.101 Wait, please! You're my sister, aren't you?! You're <9:2>!
+011.5.092 Your sister? Me? I... I don't have any sister...
+011.5.093 ...Ugh! My head!
+011.5.102 Ah! Are you all right, <9:2>?!
+011.5.094 Shut up!||I have no past! I don't need a past! All I have is a future of darkness! That's enough for me!
+011.5.103 <9:2>!
+011.5.104 Whaaat?! That <9:20> is <9:1>'s sister?
+011.5.105 Your sister? You're saying <9:20> is <9:1>'s sister?
+011.5.106 Yes, I'm sure of it.||The priest told me that <9:2> and I are twins, and that we were left at the entrance to the temple together.||But it seems that someone carried her off while we were still little.||I never thought we'd meet in a place like this...
+011.5.107 So that's how it is.||You didn't have a sister around when I got to know you, <9:1>, so I never knew.

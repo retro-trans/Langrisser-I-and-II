@@ -1,0 +1,21 @@
+097.5.015 All right. We're going, now!
+097.5.025 <9:4>! Please, don't come any closer!
+097.5.044 <9:1>, I'm coming to save you!
+097.5.045 Aah, <9:4>! It's dangerous, run!
+097.5.094 Of course. I meant it so from the first.||Carrying off a woman is dishonor enough. I will not add to it the shame of killing unresisting villagers.||However... anyone who turns a sword on us will be cut down, whoever they are.
+097.5.095 I understand... Then I'll go with you.
+097.5.131 Thank you for saving me, sir.||I'm <9:1>, a priestess of the Temple of Light. Would you tell me your name?
+097.5.136 I'm fine.||But being called "sir" is embarrassing. Just call me <2>.
+097.5.153 How quiet it is. It's as if the fierce battle this afternoon was only a dream...||But what do the Blue Dragon Knights want with <9:1>?||For the knights they call the mightiest even in the Rayguard Empire to make a move...||Is there something so important about <9:1>?
+097.5.154 Can't you sleep, sir?
+097.5.155 No... I can't stop thinking about what happened today.||But could you stop calling me "sir"? It feels strange, somehow.
+097.5.156 I'm sorry, I didn't mean to...||But it's strange... When I'm alone with you like this, I feel as if I've known you for a long time, <2>.||If my father were alive, I think he'd be a strong, kind person like you.||...I don't know why, but...
+097.5.157 Ah! I'm sorry. Saying such strange things, out of nowhere...
+097.5.158 I don't mind.||I hear you've had a hard time of it, <9:1>. <9:4> told me.
+097.5.159 Yes. When I was a baby, I was abandoned at the entrance of the village temple...||Since then, the people of the temple have brought me up in my parents' place.||They're all so kind that I've hardly ever felt sad.
+097.5.164 Doren was... Someone killed him.||So now I'm traveling, looking for whoever did it.
+097.5.166 Don't let it trouble you.||...||It's late. We're leaving early tomorrow, so let's get some rest.
+097.5.167 ...Good night, <2>.
+097.5.169 Hm? Is something the matter?
+097.5.170 U-umm... ...Thank you.
+097.5.197 Everyone in the militia!||I'm begging you! Please don't defy the people of the Empire.||...If I just go to the imperial capital, this will all be over...

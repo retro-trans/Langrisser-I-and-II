@@ -1,0 +1,92 @@
+017.5.011 Humans... They should all just die out!
+017.5.000 Once we cross this bridge, Velzeria is right in front of us.
+017.5.001 And Langrisser's gotten stronger, too, so there's nothing to be afraid of!
+017.5.002 But we mustn't let our guard down.
+017.5.003 It'll be fine!
+017.5.004 To think they let you release Langrisser...||But on the proud blood of the demons, you're all going to die here.
+017.5.005 Come forth, my brothers!
+017.5.006 We will have our revenge for Lord <9:22>!||We do not fear the Descendants of Light!
+017.5.007 THIS TIME, I WILL CRUSH YOU!
+017.5.008 I WILL SHOW YOU THE POWER OF MONSTERS!
+017.5.009 Here they come!
+017.5.010 Everyone, let's go! We'll show them the true power of Langrisser!
+017.5.012 What's going on? They're fighting among themselves!
+017.5.013 You find a small locked box. On the box is written:||"Answer my question. Do you have no regrets about your life, and no need to do it over?"
+017.5.014 The small box crumbled to dust and vanished.
+017.5.015 The box unlocked, and out came a jewel.||Obtained a Rune Stone!
+017.5.016 As you stepped into the bushes, a chain wound itself around you. Will you cut it with your sword?
+017.5.017 The chain crumbled to pieces and vanished.
+017.5.018 When you slowly pulled it off by hand, the chain began to shine.||Obtained Gleipnir!
+017.5.019 A great tree bound with a chain speaks to you.||"You there, human. Take away the chain that binds me."||What will you do?
+017.5.020 Cut it with your sword.
+017.5.021 Take it off by hand.
+017.5.057 <9:11>...
+017.5.023 You cut the chain with your sword, but damaged the tree along with it.||The great tree fell silent.
+017.5.024 You carefully took the chain off by hand.||"Thank you. That chain will surely be of use to you."
+017.5.025 Obtained Gleipnir!
+017.5.026 The great tree gave up and fell silent.
+017.5.027 Whoa! It's an ambush!
+017.5.028 Kh! They're good! We'd better not go near the water carelessly!
+017.5.029 Here I come!
+017.5.030 What?! Did they get me...?
+017.5.032 Yikes! I let myself go. Sorry!
+017.5.033 How meeean! That really hurts!
+017.5.034 You're pretty good!
+017.5.035 I won't lose!
+017.5.036 Kh... I can't win...
+017.5.037 Don't underestimate the forces of Kalxath!
+017.5.038 You're good... To think you'd do this well against me!
+017.5.039 You think you can beat me?!
+017.5.040 Damn it! They got me!
+017.5.041 Please, just go back quietly to your own world...
+017.5.042 I'm sorry. I'm falling back for now...
+017.5.043 <9:22> is gone now. Open your eyes!
+017.5.044 Kh... I don't think I can go on... I'm sorry...
+017.5.045 Why...? Why did this happen...?||If not only humans, but even the demons hate me, then what in the world am I...?
+017.5.046 I can't die! Not like this! I'll never die like this!
+017.5.047 Humans! I hate humans!
+017.5.048 Come on, if you're coming! But I'll never lose!
+017.5.049 Die!
+017.5.050 Why?! Why are you doing this?!
+017.5.051 ...Ugh!||I hate this. I can't beat you like this... But I'm not giving up!||The humans who treated me like a monster, and the monsters who betrayed me! I'll destroy you all!||I'll borrow the power of <9:68>, the god of chaos, and I'll do it!
+017.5.052 N-no... But I can't die like this...||Lord <9:68>... The power of Lord <9:68>...
+017.5.053 <9:11>!||If you call forth <9:68>, it won't be just humans. The world itself will disappear!
+017.5.054 I don't care what happens any more!||Humans hate me, and even the demons I thought were my friends persecute me! And my brother's gone, too!||There's no place anywhere for me, is there?! I wish this world would just be destroyed!
+017.5.055 Damn! The odds are against us. Retreat!
+017.5.056 <9:11>...
+017.5.058 The poor thing, betrayed by everyone...
+017.5.059 By the way, <2>, what do we do now?||I think we should go straight on to Velzeria.
+017.5.060 But what should we do now?||I think we should go to Velzeria, but... I'm worried about what <9:11> will do, too...
+017.5.061 Head for Velzeria?
+017.5.062 All right, let's go to Velzeria! First, we have to defeat <9:21>, who has Alhazard!
+017.5.063 I'm worried about what the Empire will do, but we should stop the revival of <9:68> first.||All right, we're going after <9:11>!
+017.5.064 You filthy human half-breed! I'll get rid of you first!
+017.5.065 I never liked you! Die, you disgrace to demonkind!
+017.5.066 Wh-why?!
+017.5.067 N-no, it can't be!
+017.5.068 KH, STRONG...
+017.5.069 <9:16>!
+017.5.070 SORRY... <9:11>...
+017.5.071 Y-YOU ARE GOOD...
+017.5.072 GYAAAAA...
+017.5.073 GUAAAAA!
+017.5.074 DESCENDANTS OF LIGHT... STRONG...
+017.5.075 <9:17>!
+017.5.077 MUH...
+017.5.078 BHOOW...
+017.5.079 GGGGG!
+017.5.080 Destroy everything! Such was Lord <9:22>'s will...
+017.5.081 So these are the Descendants of Light I've heard so much about.||It's true, they seem to have great power... We, too, shall have to fight in earnest.
+017.5.082 This is the end! I shall end this now.
+017.5.083 Gufh!||To think that you'd wound me... Gwaaaaaaagh!
+017.5.084 How could this be?! Lord <9:48>, beaten...?||But don't you underestimate the power of us, the people of darkness!
+017.5.086 KEYYY...
+017.5.087 SHAAAA...
+017.5.089 Hmph! Do as you like. We shall go and amuse ourselves on our own.
+017.5.090 I'm counting on you! Destroy the humans!
+017.5.091 ...I'll thank you not to give me orders.||It was only because Lord <9:22> commanded it that I have followed you until now without complaint.||But now that Lord <9:22> is gone, I have no reason to take orders from you!||...Hmph! I shall start by giving you a bloodbath!||You disgrace to demonkind, tainted with human blood!
+017.5.092 Oh ho ho ho! Now, that sounds like fun! I never liked her, either!
+017.5.093 N-no! Are you all serious?!
+017.5.088 I CARE NOTHING FOR YOUR WHIMS. THE DESCENDANTS OF LIGHT COME FIRST!
+017.5.094 THAT IS RIGHT. CRUSHING THE DESCENDANTS OF LIGHT COMES FIRST!
+017.5.095 Here we come, Descendants of Light! We shall have our revenge for Lord <9:22>!

@@ -1,0 +1,87 @@
+062.5.043 Don't you see that it's pointless to fight any more?!
+062.5.044 We can't let the darkness rule us!||Even if it destroys me, I won't do as you people of darkness tell me!
+062.5.045 Kh! Impossible...
+062.5.047 So this is as far as I go, too...
+062.5.048 Heh... You've gotten better, <2>. But I won't let you pass!
+062.5.049 I'm sorry, at a time like this...
+062.5.050 Damn it, how pathetic...
+062.5.051 ...I'm a little tired.
+062.5.053 AGYAAA!
+062.5.055 <9:12>. I do not want to kill you...||So won't you join us?
+062.5.056 I must refuse.
+062.5.057 Then at least surrender!
+062.5.058 I refuse that, too. As a soldier of the Empire, I will carry out my mission.||I'd be grateful if it were you who surrendered, though...
+062.5.059 I refuse, too... So we have no choice but to fight. Here I come, <9:12>!
+062.5.062 Aaah! Wh-why...?
+062.5.063 Here we go! This is our last charge!
+062.5.064 How could this be...? I'm the only one left of the Empire's glorious Blue Dragon Knights...||...But I'm not giving up. The future of mankind depends on this battle!
+062.5.065 <2>! Why did you sell your soul to the darkness?||As a fellow human being, I can't forgive you!
+062.5.066 Darkness or Empire, those with power rule this world.||That's only the natural way of things.
+062.5.067 ...How far you've fallen, <2>.
+062.5.068 I can't... let you... pass...||...Kh! Forgive me, <9:18>. I couldn't... avenge you...
+062.5.069 Ghh... uhh!
+062.5.070 Lord <9:12>! Please hang on! Lord <9:12>!
+062.5.071 ...Calm down, <9:18>. I won't die... from something like this...||Something... like this... ...
+062.5.072 Someone! Take Lord <9:12> to the back!
+062.5.074 Please rest easy, Lord <9:12>. I, <9:18>, will do it, even if it costs me my life...!
+062.5.076 Lord <9:12>! Please fall back!
+062.5.077 I can't fall back over a wound like this!||The future of all mankind depends on this battle!
+062.5.079 That's exactly why! Please leave this to us!
+062.5.080 Y-you men...||All right. I'm counting on you...
+062.5.081 If we're defeated here, there's no tomorrow for the Empire... for humans!||Whatever happens, we can't lose this battle! Charge! Don't let them get to His Majesty!
+062.5.082 <2>! I'm going to take you down, if it's the last thing I do!
+062.5.083 What!?
+062.5.084 You betrayed Lord <9:12>! I'll never forgive you!
+062.5.091 Why, <2>? Why did you become a servant of the darkness...?
+062.5.092 I'm sorry... Lord <9:12>. This was... the best... I could do...
+062.5.093 I'd expect no less!||But we can't fall back a single step in this battle! Not even if it costs me my life!
+062.5.095 L... Lord <9:12>... I'm sorry...
+062.5.096 Forgive me... That you should lose your lives in a place like this...
+062.5.097 Take them down! Don't let them get to His Majesty!
+062.5.098 Can you break through my iron defense?!
+062.5.099 If I'm beaten here...
+062.5.100 Rest easy! I'll see to the rest... No matter what!
+062.5.101 Glory to the Rayguard Empire!
+062.5.102 I lived by the sword, and I have no regrets that I fall by it...
+062.5.103 Here we come! This is the end for you!
+062.5.104 I couldn't make the most of our mobility...
+062.5.106 I-it hurts! I never knew that dying hurt this much!
+062.5.107 Come on, my sea dragon, do your best!
+062.5.108 My sea dragon. You did well, all this time, for someone like me...
+062.5.109 Here I come! See if you can take my magic!
+062.5.110 I'll avenge Lord <9:12>!
+062.5.111 I can't let you... get to His Majesty...
+062.5.112 If I don't stop them...
+062.5.113 <9:12>, of the Blue Dragon Knights... He was a tough opponent.
+062.5.115 He was a real man, but he was our enemy, so it couldn't be helped.||Now we can get into the castle. Is this the end of the Empire at last?
+062.5.116 Yes. All that's left is Emperor <9:21>.||If we defeat him, the Rayguard Empire is finished. After that, we only have to get rid of those hateful Descendants of Light...
+062.5.118 You're right. First, let's defeat <9:21>.
+062.5.119 Now all that's left of the Empire is <9:21>.||We'll defeat him, and after that, we just have to get rid of the Descendants of Light.||Then we, the darkness, will rule the world!||Now, let's go, everyone!
+062.5.121 Lord <9:12>! The plan worked!
+062.5.122 No, not yet! This is <2> we're up against! Don't let your guard down until the very end!
+062.5.123 They had an ambush ready?! Hurry, get ready to meet them!
+062.5.124 It's our turn. Let's go!
+062.5.125 There were still more of them?!
+062.5.126 We'll assault them from the sky!
+062.5.000 <9:14> has fallen, I hear...||The final battle is here at last, <9:18>. We're heading for that place.||Are our men in position?
+062.5.001 Yes, sir. We're ready.
+062.5.002 But, Lord <9:12>. Are you sure we should leave here?||Wouldn't it be easier to fight if we defended the front of the castle...?
+062.5.003 At the castle, we can't use our greatest weapon, our mobility.||It's easier for us to attack on the plain than to defend at the castle.
+062.5.004 That's why I had the men take up positions where they'll pass.
+062.5.005 And attacking suits me better than defending.
+062.5.006 I'll explain the plan.||We strike when the enemy's line has stretched out sideways. Don't misjudge your chance.||All right, it's time we were going!
+062.5.007 We'll be at Twin Castle soon.
+062.5.008 You won't get past here!||I'll never let you get to His Majesty!
+062.5.009 ...<9:12>. So you've come at last.||But do you think you can stop us with no more men than that?!
+062.5.010 You'd better be careful, <2>.||Knowing him, he's sure to be up to something!
+062.5.011 Yeah, I know.||But if we don't break through here, we can't get to <9:21>.||Whatever it takes, we have to defeat the Blue Dragon Knights!
+062.5.012 You're well prepared, <2>!||The time has come at last to settle things with you! I won't go easy on you!
+062.5.013 Now, come at me! I'll make this place your grave!
+062.5.014 I'll throw those words right back at you!
+062.5.019 Glory to the Rayguard Empire and the Blue Dragon Knights! We will now eliminate the enemy!
+062.5.022 <9:12>! We should have no need to fight each other. Won't you join hands with us?
+062.5.023 I stained my own hands with blood to rid this continent of war.||After all that, there's no way I could join hands with the darkness.
+062.5.024 But why...? If it's the unification of the continent you speak of, isn't it the same no matter who does it?||And the darkness isn't so bad.
+062.5.025 How sad you are. <9:22> is controlling you.||That's why you can say such things. Humans and darkness can never live side by side...
+062.5.026 I see... If you go that far, then it can't be helped.
+062.5.127 There were still more of them!?||Is this the last of them? If there are any more... it's going to be hard...

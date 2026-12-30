@@ -1,0 +1,144 @@
+068.5.000 Everyone, tell me how the work is going!
+068.5.001 We're only stopping the ruins from working, so we have to be careful.||Please give us a little more time.
+068.5.002 It's the same here. It'd be over sooner if we were just destroying it...
+068.5.003 No, we can't do that. This is the only place where we can commune with the goddess <9:69>...||When I think of what's ahead, destroying it would be a bad idea. We only need it to stop working for now.
+068.5.004 I'm a little worried about Lady <9:19>...
+068.5.005 <9:8>, you're like a different person when it comes to Lady <9:19>...||How did you two meet? Won't you tell me, if you don't mind?
+068.5.006 ...When I was a kid, I was on a ship with my old man. He was a pirate, see.||Well, I say pirate, but he was more like a mercenary, takin' treasure back from the real pirates and such.||One time, we fought a tough bunch. My old man and our mates were all killed, and the ship was goin' down.||I was just a kid of nine. I couldn't do a thing to fight back. All I could do was wait to be killed...||The one who saved me was Lady <9:19>, before she was reborn. That's how it was.
+068.5.007 So that's what happened...
+068.5.008 After that, Lady <9:19> brought me up.||That's where I met <9:15>. She was bringin' him up, too.
+068.5.009 ...?||Then is <9:15> about the same age as you?
+068.5.010 He's a little older. He only looks that old 'cause he overdid it with his magic research.
+068.5.011 Hmm.
+068.5.012 ...It was a while after that, when we'd grown up.||Lady <9:19> was gonna turn into a baby with her secret art of rebirth. So now that we were adults, it was our turn to look after her.||Then again, <9:15> disappeared right away.
+068.5.013 Huh... Wait. Lady <9:19> is twenty, isn't she? Then how old are you, <9:8>?||You're over thirty? ...No way! I thought you were younger!
+068.5.014 ...!?
+068.5.015 Looks like that's it for the small talk. Here they come!
+068.5.016 Well, well, you seem to be having a great time.
+068.5.017 So they've finally found us.
+068.5.018 Hm? What... is this place...?
+068.5.019 This is... It's a gate that joins the heavens and the earth.||Long ago, <9:22> told me that you can use it to climb to the world of the gods.
+068.5.020 But it looks like they're trying to break it...
+068.5.021 Come to think of it, <9:1> and <9:19> aren't here.
+068.5.022 If they've used the gate to go to <9:69> in the heavens...||Ah! We have to stop them, quickly! They'll seal away Langrisser's power!
+068.5.023 That's bad! We'll get rid of these people quickly, and go up to the heavens ourselves!
+068.5.024 Oh, no, you don't! Don't forget about us, <2>!
+068.5.025 Are you going to get in our way?!
+068.5.026 <9:3>, hurry up and shut down the ruins! I'll hold 'em off, even if it's only a little!
+068.5.027 All right! Don't push yourself, <9:8>.
+068.5.028 Stay on the defensive! We'll buy time, and keep 'em from gettin' to Lady <9:19>!
+068.5.029 They're about to break through at the entrance! Everyone, hurry up with the work!
+068.5.030 We know!
+068.5.134 All right...! The end of the work is in sight!
+068.5.031 Hurry! Finish it as soon as ya can!
+068.5.032 Hurry! They're desperate, too!
+068.5.135 A little more! Just a little more, and we're done...
+068.5.033 All right... We've gotta hold out, whatever it takes...!
+068.5.034 You can do it! Just a little more!
+068.5.136 The work is done!
+068.5.035 All right! Well done! Now Lady <9:19> will be safe!
+068.5.036 Thank you! Now the ruins are sealed!
+068.5.037 Lady <9:3>, <9:8>, sir. Good news! The plan has worked!
+068.5.038 ...! Langrisser's light is fading!?||Damn it! Did we take too long here?! If Langrisser's power is gone...
+068.5.039 So they're trying to stop the ruins from working...
+068.5.040 If the ruins stop working, they'll build up their strength with <9:69>.
+068.5.041 What should we do? Tell me!
+068.5.042 Put all the magic tablets on the altar back where they were.||Then it should work again, just as it did before.
+068.5.043 So that's it! Then we'd better hurry.
+068.5.044 You set the left magic tablet, which had almost been removed, back in place. It is working again.
+068.5.045 You set the center magic tablet, which had almost been removed, back in place. It is working again.
+068.5.046 You set the right magic tablet, which had almost been removed, back in place. It is working again.
+068.5.047 This is bad! They're breakin' through!? After 'em, boys!
+068.5.048 Here they come! Be careful!
+068.5.049 Let me through, <9:8>!
+068.5.050 "Sure, go right ahead." If that's the answer you're after, you're a fool!
+068.5.051 Move aside, <9:3>. You can't win.
+068.5.052 D-don't make fun of me! Why don't you give up!?
+068.5.053 ...Then I've got no choice.
+068.5.054 Uhh...! No... Not in a place like this... My eyes... are going dim...
+068.5.055 So long, <2>.
+068.5.056 It was hard to see you so mad with ambition... Goodbye, <2>.
+068.5.057 Take this!
+068.5.058 Have ya gotten a little stronger?
+068.5.059 Why don't you find out for yourself!?
+068.5.061 Are you all right, <9:4>!? This isn't the end of it. Fall back and rest for now!
+068.5.062 ...All right. I'm sorry...
+068.5.063 Hey! Get out of my way!
+068.5.064 Kh! It's just a scratch...
+068.5.065 Don't push yourself, <9:10>! I'm still going to need your help!||Play it safe, and get some rest!
+068.5.066 Sorry...
+068.5.067 I'm going to get you! Take that!
+068.5.068 Aaah! ...They got me...
+068.5.069 You idiot! Don't push yourself! If you died on me...
+068.5.070 Don't do anything dangerous. Now, get some rest together with <9:10>.
+068.5.071 I'm sorry for always worrying you. All right, I'll fall back.
+068.5.072 GWOOH!
+068.5.073 NNGH... DID THEY GET ME?
+068.5.074 Are you all right!? You can rest now! Okay?
+068.5.075 NNGH...
+068.5.076 ...PTUI! HUMANS TASTE BAD THESE DAYS. ...WHY!?
+068.5.077 That's because you're turning back into what you really are.||<9:22> was the one who made you attack humans. Now that he's dead, the suggestion that humans taste good is wearing off.
+068.5.078 WE EAT PEOPLE... BECAUSE <9:22> SET US UP TO DO IT...?
+068.5.079 I WILL EAT YOU!
+068.5.080 UWOOO... HOW COULD THIS BE?!
+068.5.082 I AM SORRY...
+068.5.084 That's because you're turning back into what you really are.||<9:22> was the one who made you attack humans. Now that he's dead, the suggestion that humans taste good is wearing off.
+068.5.085 WE EAT PEOPLE... BECAUSE <9:22> SET US UP TO DO IT...?
+068.5.086 Here I come, <9:3>!
+068.5.087 Come at me! Don't hold back!
+068.5.088 Won't you surrender? I'm not into cutting down women.
+068.5.089 No. If you won't come to me, then I'll come to you!
+068.5.090 Hah! What a hopeless princess!
+068.5.091 I want to bet on <2>!||On a world where people and monsters can live together!
+068.5.092 But monsters and people can never live side by side!
+068.5.093 You don't understand at all! That was <9:22>'s fault!
+068.5.094 I won't lose! Watch me, <9:6>!
+068.5.096 Are ya all right, <9:3>?!
+068.5.097 ...It's... no good... I can't... fight any more... ...I'm sorry... everyone...
+068.5.098 <9:3>!
+068.5.099 How dare you... Not <9:3>... ...I can't forgive this! I'll never forgive you!
+068.5.100 ...It's... no good... I can't... fight any more...||<2>... I wonder why... it had to turn out like this for us...||Once, we could fight side by side... for the same goal...||Those days... were so good...||...Oh... It's getting dark... I can't see... I can't... see anything... Don't leave me... alone... ...
+068.5.139 It's impossible to remove the center magic tablet now...||We have to succeed, at least, whatever it takes, or we'll never be able to face Lady <9:3>!
+068.5.101 Don't let 'em get to the back! If they make it to the heavens, we haven't got a chance.
+068.5.102 Ugwooh!
+068.5.103 <9:8>! Are you all right, <9:8>!?
+068.5.104 Guhh! ...To be honest... I ain't all that all right...||My friend... <9:6>... Forgive me... for dyin' before I could see your precious princess safe...
+068.5.105 No! You can't! <9:8>!
+068.5.106 Don't cry... <9:3>... If you cry on me... it makes it... hard...
+068.5.108 ...So... long... ...
+068.5.109 ... <2>. I'll never forgive you now!
+068.5.110 I won't let you kill any more of the people I care about!
+068.5.111 ...Damn it! I'm so pathetic...||Never mind a single girl, I was too weak to even protect myself...||But maybe buyin' this much time, against you people, is pretty good...||By now, I bet Lady <9:19> is... wipin' out Langrisser's power...
+068.5.113 ...Oh, it's you, <9:6>. You came for me...||I figured ya hated me, 'cause I couldn't protect <9:3>. ...Yeah, all right. I'm comin'... now... ...
+068.5.114 Ain't you good!
+068.5.115 Damn... it... How pathetic...
+068.5.116 O goddess! Grant my comrades victory... Uhh!
+068.5.117 S-stop the ruins... quickly...
+068.5.118 To die so close to the gods... It seems I'll find my way to the next world without getting lost...
+068.5.119 What are you saying?! Live! You can't die!
+068.5.120 Even if it is an order from you, Princess, I'm afraid I can't obey it. I'm sorry, Princess...
+068.5.121 <9:8>, sir... I'm sorry...
+068.5.122 My magic... has run out...
+068.5.124 Why!? Why can't I win?!
+068.5.125 Removing the left... magic tablet... It failed...
+068.5.126 Uhh... The tablet... Guhh!
+068.5.127 The right magic tablet... It's no good...
+068.5.128 Farewell, <9:8>, <9:3>. Rest in peace.
+068.5.129 Now we're going up to the heavens, aren't we?
+068.5.130 Now we're going up to the heavens, aren't we...?
+068.5.131 Hey, are you serious? They were breaking it, weren't they? Are you sure we can get back?
+068.5.132 It should be all right. This one is only for going there. The way back is a different one.
+068.5.140 <2>! If we don't hurry, they'll wipe out Langrisser's power!
+068.5.133 You're right. After coming this far, I won't let them do that!||Let's go! Even if it's a goddess we're up against!
+068.5.141 We did it! The magic circle is moving!
+068.5.142 We did it! The ruins are working again!
+068.5.143 Damn it! They've gone and started up the ruins! Lady <9:19>'s in the heavens...
+068.5.144 How could this happen?! After we worked so hard!||We can't let them go to the heavens!
+068.5.145 It's no use! We'll never make it in time!
+068.5.146 We're attacking the heavens right now!
+068.5.147 Right! Let's give them a real show!
+068.5.148 Damn it!
+068.5.149 What... have we been fighting for?||Hurting our own friends, and killing each other... If we'd surrendered back when they took Langrisser...||...But then... Aah... ...
+068.5.150 Lady <9:3>... I'm so sorry...||We weren't enough to hold out to the end...||Lady <9:19>... Please be safe...
+068.5.137 The second tablet!||We have to protect this one, at least, whatever it takes!
+068.5.138 This is bad. If it's come to this, we'd be better off destroying it... No, we can't do that after all! Do your best, everyone!

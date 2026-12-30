@@ -1,0 +1,174 @@
+069.5.000 ...I understand what you are saying.||But do you not think that sealing away Langrisser is a matter to consider with care?
+069.5.001 <9:22> has been defeated, and Alhazard has fallen into human hands.||Now that this has happened, I believe that Langrisser is no longer needed.||That holy sword was born of <9:71>, to stand against Alhazard.||We will take Alhazard back, whatever it takes, and have <9:1> and <9:2> seal it away.
+069.5.003 What is the matter, <9:1>?
+069.5.004 Ah, no. It's nothing...
+069.5.005 It must be hard for you, <9:1>. To fight him...
+069.5.006 ...<9:1>. You do not have to force yourself to fight.||If you wish to go to them, I will not stop you...
+069.5.007 <2>...||You're a Descendant of Light, so why did it have to come to this...?
+069.5.008 Lady <9:69>! Why did he...?!
+069.5.009 ...It may be that the mission of the Descendants of Light, too, is about to end.||If people strike down the darkness with their own hands, without relying on the Descendants of Light, then perhaps that is for the best.||After all, without counting on the strength of others, he is trying to do what he can, in his own way...
+069.5.011 ...I want to carry out my mission as the priestess of light to the end, too.||But I can't go on like this. ...I just can't fight. So...
+069.5.013 So please, erase my memory!||Make me forget about him... about <2>!
+069.5.014 ...<9:1>...
+069.5.015 ...O heart of mercy that dwells within me.||Heal the painful memory that weighs upon this one's heart, and wipe away her sorrow.||La Pies Memry, La Delit Mintis!
+069.5.016 ...? Why am I... here...?
+069.5.017 ...<9:1>.
+069.5.018 It seems that he has come.
+069.5.019 So this... This is the world of the gods...
+069.5.020 We're really something, aren't we? We've barged right in on a goddess!
+069.5.021 So that is <9:69>, the goddess of light...
+069.5.022 Ah, <9:1>'s here, too!
+069.5.023 We were too late... If only we had sealed the sword's power sooner...
+069.5.024 I won't let you do that! I'm going to unify the continent! You won't get in my way!
+069.5.025 Lady <9:69>, please stay back. We will manage here!
+069.5.027 Everyone, take your positions! We will meet the enemy!
+069.5.028 To come trampling in on Lady <9:69> like this! I'll never forgive you!
+069.5.029 I will not let you run wild in the presence of Lady <9:69>!
+069.5.030 ...I cannot just watch in silence after all.
+069.5.031 But, Lady <9:69>!
+069.5.032 It is all right. I must see their strength for myself.
+069.5.033 Bodies of the heroes who sleep within my memory.||Come back to life here once more, and be my strength. Eimul Esim Altoral, Da Ray To Sieg!
+069.5.034 Sieg! And Ledi... King of Baldea!
+069.5.036 How many hundreds of years has it been, Lady <9:19>? You are as beautiful as ever.
+069.5.037 Sieg... But you became Langrisser...
+069.5.038 Of course, neither of them is the real one.||They are shadows, so to speak, that I have brought back from my memory. Though they are no different from the real ones.
+069.5.039 So the goddess of light herself has appeared. ...But I won't lose. I'm the one who will rule this world!
+069.5.041 <9:1>, won't you join us? If you're all right with it...
+069.5.042 Who are you? Why do you know about me?
+069.5.043 What's the matter? Don't you know who I am?
+069.5.044 ...I don't know. But I do know that you're our enemy!
+069.5.048 <9:12>... Did you kill him?
+069.5.049 Yes. He held to his own will to the end, and died splendidly.
+069.5.050 ...How cruel. He was a kind man. And you...!
+069.5.051 ...No. He's badly wounded, but his life shouldn't be in danger.
+069.5.052 I see. Thank goodness. Now I can fight without hatred.
+069.5.053 As if I'd let you take Langrisser's power!
+069.5.054 You may have the holy sword, but without strength of your own, you can never govern the world.
+069.5.055 I'll do it! Beyond nations, beyond races, I'll rid this world of conflict!
+069.5.056 <2>... You who carry my blood.
+069.5.057 Wh-what!?
+069.5.058 I mean that I'm your ancestor. My blood does flow within you.||<2>... Why do you abandon the mission of the Descendants of Light?
+069.5.059 The mission of the Descendants of Light has nothing to do with me.||I even defeated <9:22>! I'll rid this world of fighting with my own strength!
+069.5.060 ...Blood will tell. I thought the same way when I was young.||I thought that if I conquered the nations that start wars, there'd be no more war on this continent...||But rule by force only lasts for a time.||When the ruler loses his strength, rebellions break out everywhere, and in time the nation splits apart.||Right now, you have strength. But not even you have eternal life.||There's no saying that your rule will go on after you die.
+069.5.061 That's all right. Even a short peace is better than a war that never ends.
+069.5.062 So you're the one who came up with the Descendants of Light and their stupid mission?!
+069.5.063 When I was still a man, <9:22> led the darkness, and attacked while mankind was in turmoil.||Had we left him alone, the darkness would have ruled mankind.||The sword of darkness was terribly powerful. To stand against it, we could only forge a holy sword that gathered the strength of men.||But there were ambitious men who sought the power of the holy sword itself. And so we needed people to protect it, from the darkness and from men alike.
+069.5.064 Alhazard is in my hands. That's one less reason for your mission, at least!
+069.5.065 Then I shall see for myself whether you have the strength to bring peace to the world.
+069.5.066 ...I... Are you saying that I can't do it...?
+069.5.067 If things were different, I'd have wanted you to teach me magic!
+069.5.068 You can have no need of a teacher, as you are now. Show me that strength of yours!
+069.5.069 I don't really want to fight you, <9:1>...
+069.5.070 He doesn't want to fight me...? I wonder why he knows about me.||But I have to do this now. I have to fulfill my mission as a Descendant of Light!
+069.5.071 You really are just like <9:1>!
+069.5.072 You must have plenty to spare, at a time like this!
+069.5.073 But I'm not going to go easy on you!
+069.5.074 I wonder if this is all right...? Picking a fight with a goddess.
+069.5.075 It was you who made that choice, was it not? Now, come at me!
+069.5.076 I never even dreamed I'd fight someone out of a legend! But I won't lose!
+069.5.077 To come this far and drop out... It's not fair!
+069.5.078 I'll teach you that it's pointless to run away to a world like this!
+069.5.079 What a rude man you are.
+069.5.080 I sleep badly after cutting down a woman, so won't you surrender?
+069.5.081 Why should I have to surrender!?
+069.5.082 I thought so...
+069.5.083 Surrender! That's what <9:12> wants, too!
+069.5.084 How dare you talk like that, after you killed <9:12>!
+069.5.085 <9:12>... What happened to him?
+069.5.086 Sorry, but he isn't alive.
+069.5.087 Aah, <9:12>! Even when <9:22> was controlling me, he was kind to me...||I will avenge you!
+069.5.088 He's wounded, but I don't think he'll die.
+069.5.089 I see. Then I can fight with an easy heart!
+069.5.090 Heh! I'm really something! Imagine me, fighting a goddess!
+069.5.091 I don't care if you're the king of Baldea or what you are. Langrisser is ours now!
+069.5.092 Don't worry. You won't be able to hold it. Not you, who aren't a Descendant of Light!
+069.5.093 Shut up!
+069.5.094 A chance to fight a hero of legend! I couldn't ask for more!
+069.5.095 Come...
+069.5.096 Damn it! Are you telling me this is as far as I go!? Damn it!
+069.5.097 After coming this far, there's no turning back!
+069.5.098 I was steeped in darkness once! There's nothing I'm afraid of!
+069.5.099 Aaah! And we were so close...
+069.5.100 I WILL DO MY BEST, EVEN IN THE WORLD OF THE GODS! I WILL NOT LOSE!
+069.5.101 UGOOH!
+069.5.102 I STAKE ALL OF MY STRENGTH! FOR LADY <9:11>!
+069.5.103 THEY... ARE IN ANOTHER CLASS...
+069.5.104 Lady <9:69>... Was I wrong?||If the strength of people can grow this great, can their hearts, too, become stronger than they are now...?
+069.5.105 It is possible. Whether he can do it is up to him...
+069.5.106 I may have thought so much of my mission that I failed to see how people were growing...
+069.5.107 That's right! I could never give up right from the start!
+069.5.108 I won't let you go any farther!
+069.5.109 Stop it, <9:1>!
+069.5.110 There's nothing to talk about!
+069.5.112 Are you all right?! I'll see to your wounds right away...
+069.5.113 ...No, it's no use. I think I'm done for...||But I'm glad... that you didn't have to die... <2>...||Please... build a peaceful world...
+069.5.114 ...Yeah. I promise.
+069.5.115 Thank you...||I knew it... I couldn't... defeat you...||...Because I... <2>... I lo...
+069.5.116 <2>...? Wh-why... was I... with... you...?
+069.5.117 Your memory's back? Don't talk, <9:1>! I'll see to your wounds...
+069.5.118 ...No, it's no use. I think I'm done for...||...Good...bye... ...I... love... ...
+069.5.119 <9:1>! ...Hang on, <9:1>!
+069.5.120 Langrisser, the incarnation of Lord <9:71>.||They say its power against the darkness is infinite...
+069.5.121 How dare you... How dare you let <9:12> die! I won't forgive you!
+069.5.122 ...Thank you. For not letting <9:12> die.
+069.5.123 It's nothing to thank me for. We don't know what'll become of us, either.
+069.5.124 This is for <9:12>!
+069.5.125 I won't throw away the mission of the Descendants of Light!
+069.5.126 I didn't throw it away!
+069.5.127 We may have been comrades when <9:22> was controlling me, but now you're my enemy!
+069.5.128 But now I'm fighting so that people and monsters can live together!||I'm not like you, tied down by your mission!
+069.5.129 Is this what I get... for having lived as <9:22>'s servant...? But now... ...
+069.5.130 So you have come this far after all...||I expected it, but I did not think that you would go to such lengths... Now, there is no need to hold back. Show me the strength of humans!
+069.5.131 See if you can withstand my power!
+069.5.132 Have the Descendants of Light truly become unneeded? Can this be left to you...?||Let me test you!
+069.5.133 Aah!
+069.5.134 To think that you could master Langrisser so well... It seems your strength is real.||I acknowledge it. You may be able to do it.||But remember this, at least.||What has been brought together by force will be broken by another force.||And to prevent it will take hardship such as you cannot imagine...
+069.5.135 ...I know that. That's why I'm not asking anyone else to do it. I'll carry it myself...
+069.5.136 ...<2>.||You've won, but the world is in turmoil. Unless you do something about that, it isn't a real victory...||Goodbye, <2>... I'm going to look for what I can do.||I don't suppose we'll ever meet again...
+069.5.173 So now it's really over...
+069.5.174 But... for that, <9:1> had to...
+069.5.175 But the really hard part starts now. We have to bring this world together...
+069.5.176 We've chosen a hard way to live, haven't we...?
+069.5.138 But it's to make a world where people can live in peace.||Everyone, won't you go on lending me your strength?!
+069.5.177 We've come this far. I'm with you all the way!
+069.5.178 It's the same with me as with my brother.
+069.5.179 Me, too...!
+069.5.139 Thank you...||Everyone, let's build the world of our ideals!
+069.5.140 Lady <9:69>. Would you tell us why you have called us?
+069.5.141 I want you to lend me your strength.||The time has come to judge whether the Descendants of Light are to end their mission.||You will see for yourselves the strength of your own descendants.
+069.5.143 So they're coming around this way? Be careful, <9:1>.||You can let them through to me, so don't do anything dangerous.
+069.5.144 But I'm a Descendant of Light, too. I can't give up right from the start!||...You're kind, <9:70>.
+069.5.145 When I look at you, it reminds me of the old days. The young days I spent with my wife.
+069.5.146 Are you coming... my descendants...?
+069.5.147 I've seen your strength... Maybe you can...
+069.5.148 Be careful, <9:2>. The power of the holy sword is mighty.
+069.5.149 I know.||As a priestess, I have been told more than anyone about the power of the two swords, Alhazard and Langrisser.
+069.5.150 It is awkward to say so myself, but that sword is half of me, you see.
+069.5.151 So you have come. That is Langrisser for you!
+069.5.152 It seems that you have mastered Langrisser... my power. ...You may be able to do it...
+069.5.153 I'm... I'm sorry, Lady <9:19>...
+069.5.154 Well?! How does my magic taste?!
+069.5.155 My magic was supposed to be stronger in the heavens...
+069.5.156 I have to cut down their forces, even if only a little...
+069.5.157 I'm a knight who guards the heavens!||I'll get rid of people like you, who come trampling into the heavens!
+069.5.158 I'm a knight who guards the heavens... To the likes of you... Gwahh!
+069.5.159 I... I'd expect no less from people who'd attack even the heavens.
+069.5.160 What strength! But I can't lose!
+069.5.161 They've broken... the right wing... of the vanguard... I'm so... sorry...
+069.5.162 They've broken through... the left wing... of the vanguard... Uhh!
+069.5.163 O goddess... grant me your protection! Here I come!
+069.5.164 Your strength is greater... than the goddess's protection...
+069.5.165 A sword has been thrust into a pedestal, and on the pedestal is written:||"You who seek the mighty sword that slew the great beast, draw it while calling out my name."||What will you call out?
+069.5.166 Langrisser
+069.5.167 Dragon Slayer
+069.5.168 Alhazard
+069.5.169 The sword turned to stone. It seems that was the wrong name.
+069.5.170 With a dull sound, the great sword came out.
+069.5.171 Obtained the Dragon Slayer!
+069.5.172 You pulled too hard, and the sword snapped in the middle.
+069.5.184 To think that my spell would be broken... Does <2> mean that much to <9:1>...?
+069.5.185 The spell is broken!? I never thought that her memory would return...||Does <2> mean that much to <9:1>...?
+069.5.186 <9:1>! Do you know who I am?!
+069.5.187 <2>...||Lady <9:69> was supposed to have sealed away my memory... And yet, I've remembered...
+069.5.190 ...I can't. I'm... the priestess of light. A Descendant of Light...||Protecting Langrisser is my mission... That's why I have to... ...Aah!
+069.5.193 It's all right, I know. I was only being selfish just now... Now, let's fight.||For our own ideals.

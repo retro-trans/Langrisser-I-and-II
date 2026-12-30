@@ -1,0 +1,28 @@
+026.5.002 Eeek!
+026.5.007 Well...? How are the preparations?
+026.5.008 They are proceeding without delay.||More to the point, should you not be resting your body?
+026.5.009 Who do you think I am?||It is true that the ritual demands a great deal of magic and willpower.||An ordinary human could never bear it. But for me, the Prince of Darkness...
+026.5.010 Heh, how very reassuring.
+026.5.020 I think <9:22> is most likely controlling her.
+026.5.026 Wipe out the Descendants of Light!
+026.5.027 Leave it to us! Let's show these humans our power!
+026.5.035 Stop, <9:2>.||You're human, aren't you? Why do you serve the people of darkness?
+026.5.036 Don't use my name so freely!||What is wrong with serving Lord <9:22>, the Prince of Darkness!?||Accursed Descendants of Light! Your fate, too, runs out here!||I'll make this place your graveyard!
+026.5.039 Fwa ha ha ha! Do you hate me? Do you want to kill me?||That hatred and that anger are the source of our power... Now, hate me! Hate me more!
+026.5.040 Don't, <2>! If you fight with nothing but anger and hatred, you'll be no different from them!
+026.5.053 Kh! When we've finally made it to Velzeria...
+026.5.071 Curse you, how dare you...
+026.5.072 Bufh!
+026.5.075 QYUUUU!
+026.5.076 KYSHAAA!
+026.5.085 This is the last chance that Lord <9:22> has granted me.||I can't be allowed to blunder like last time. I'll end the bloodline of the Descendants of Light right here.
+026.5.087 Don't get cocky!||Mere humans could never beat us, who've been given our power by Lord <9:22>!
+026.5.088 You're good...||But it's reckless to defy Lord <9:22> with no more than that. A miserable death is all that awaits you in Velzeria...||For Lord <9:22> as he is now, it's easy to create others as strong as me.||If you have trouble with the likes of me, turning your swords on Lord <9:22> is the same as going to your deaths. I'll be waiting for you in hell...||Fwa ha ha... Gufh!
+026.5.102 Impossible... Are you saying that whole force was destroyed?||What terrifying strength. Is this the power of the Descendants of Light?
+026.5.103 Lady <9:20>!||Lord <9:22> says that the ritual preparations are complete. Please return at once.
+026.5.104 Ugh, all right.||I can't die until the demon sword is revived... For the sake of the age of darkness!
+026.5.105 All right.||Soon, the demon sword will be revived! At last, the age of darkness will come to this earth!
+026.5.108 We won't let you hinder the revival of Alhazard.||To create our world of darkness, we will protect Lord <9:22>!
+026.5.114 I am sorry to be late.||It took me some time to find the Temple of Darkness.
+026.5.120 <9:62>! You can't run any more! Prepare yourself!
+026.5.121 Don't make me laugh! I'll give you the same treatment I gave that old geezer!

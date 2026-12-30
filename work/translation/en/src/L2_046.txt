@@ -1,0 +1,133 @@
+046.5.000 ...I see. So <9:11> has turned on us.
+046.5.001 ...YES.
+046.5.002 So one who has grown used to humans could never be made a demon again...||Perhaps I should have killed her much sooner, like her father...
+046.5.003 GU...!? ARE THEY HERE?!
+046.5.004 So <9:11> is dead...||Hmph. I had hoped for more from her, but she was less use than I thought.||In the end, she was only the child of a traitor.||She must be in the next world by now, meeting her father, whom I killed.
+046.5.005 <9:22>! What did you just say?
+046.5.006 Heh... So you heard me...
+046.5.007 You... You killed my father?!
+046.5.008 Don't you mess with me! ...What do you think people's lives are?!||I can't forgive you! I'm going to kill you, no matter what!
+046.5.009 <9:22>! What did you just say!?||You're the one who killed <9:11>'s father?!
+046.5.010 Heh... And what if I am?
+046.5.011 You fiend! This is for <9:11>! I'm going to kill you myself!!
+046.5.012 There's nowhere left to run, <9:22>!||Your ambition ends here!
+046.5.013 ...Hmph! You're nothing but worms...
+046.5.014 <9:22>.||You have done well to revive Alhazard for our Empire. We shall make good use of it, with our thanks.
+046.5.015 Heh... What are you saying?||Alhazard is in my hands!
+046.5.016 You will only be holding that sword for a little while longer.||We will take Alhazard for His Majesty!
+046.5.017 How amusing. Now that I've recovered from the ritual, mere humans are nothing to me!||Taste the power of Alhazard for yourselves! Come forth, my servants!
+046.5.018 ...Wow. To summon so many monsters all at once...
+046.5.019 Did you see that?! This is the power of the demon sword Alhazard!||As if mere humans could ever beat it!
+046.5.020 I'll thank you not to forget. We have Langrisser.
+046.5.021 Don't make me laugh!||Without the Descendants of Light gathered around it, Langrisser is nothing but a blunt sword.
+046.5.022 Find out for yourself whether our strength falls short of the Descendants of Light's.
+046.5.023 Then let me see you make it as far as this!
+046.5.024 I'll give you credit for reaching the depths of Velzeria.||But this is a hall made for repelling intruders.||From the moment you set foot in here, you had already lost!||Now, my servants! Play with them to your heart's content!
+046.5.025 Kuhh, what stubborn creatures. To think that mere humans could do this much.||...Is it the power of Langrisser...?
+046.5.026 I wonder if it is only that...
+046.5.027 I never thought you'd come this far. But to go any farther means your deaths.
+046.5.028 I wonder about that!
+046.5.029 Go back to the darkness quietly!
+046.5.030 Wait, <2>! Let me be the one to avenge <9:11>!
+046.5.031 I can't forgive someone who plays with people's hearts! Take this! It's for <9:11>!
+046.5.032 It is the truth of this world that the strong may do as they please with the weak!
+046.5.033 Vanish from this world, <9:22>!
+046.5.034 Oh no! Now the world will be ruled by darkness...
+046.5.035 I've gotten a lot stronger, too! I won't lose to the likes of you!
+046.5.036 Damn it! Right when it matters!
+046.5.037 Move! I've got no business with you!
+046.5.038 How dare you deceive <9:11> all this time!
+046.5.126 Heh... The one who's deceived is simply a fool.
+046.5.039 Do you know how much <9:11> suffered because of you?||You're going to pay for it! With your life!
+046.5.040 What nonsense!
+046.5.041 Heh... It was <9:11> who hated the humans.||I merely made use of it.||Then again, it was I who spread the plague in the village where you lived...
+046.5.042 How dare you deceive <9:11> and use her!
+046.5.043 What a fuss, just because your sister died.
+046.5.044 What did you say?!
+046.5.045 While I'm at it, I'll tell you something interesting.||It was also I who spread the plague in the village where you lived.
+046.5.046 <9:11>... You be the one to defeat <9:22>!
+046.5.047 Leave it to me, brother. I'll defeat <9:22>, no matter what!
+046.5.048 ...You've gotten strong, <9:11>. Now I can fall back with an easy mind.
+046.5.049 <9:22>... I wanted to kill you myself, if I could...||<2>! I'm counting on you!
+046.5.050 I know that you've been controlling nations from the shadows, and bringing about this age of war...||I will cut off the root of all the evil in this world right here!
+046.5.051 Oh...? A mere human means to defeat me, the Prince of Darkness?!
+046.5.052 Kh! What a disgraceful blunder!
+046.5.053 Hmph! Get out of my sight...
+046.5.054 How dare you, when you're only monsters! I'll remember this!
+046.5.055 For the sake of my beloved wife and daughter, too, I can't let anyone live who throws the world into chaos!
+046.5.056 Nngh... Did I misjudge the distance?!
+046.5.057 Even without the Descendants of Light, I shall put the darkness in its grave with the power of our Empire!
+046.5.058 From the moment I learned of your revival, I have been searching for a way to destroy the darkness!||And now, with the power of the Empire, I shall put you in your grave!
+046.5.059 Silence, you half-dead wretch!||With your body so eaten away by the power of magic, it's a wonder that you've lived this long.
+046.5.061 That is Velzeria Castle for you... The people of darkness are even stronger here...
+046.5.062 I won't say it's for the humans' sake, but it's for a world where my brother and I can live!
+046.5.063 How dare you deceive me all this time!
+046.5.064 All the suffering I've been through! I'll pay you back double!
+046.5.065 This is for my father! How dare you deceive me all this time!
+046.5.066 Have you lost your mind?! Do you think you can win by defying me?||But before you die, I'll tell you something. It was I who spread the plague in the village where you lived!
+046.5.067 What did you say?
+046.5.068 And while I was at it, it was also I who had people spread the rumor that it was you.||What fools humans are. That was all it took to make them believe that you'd spread the plague!
+046.5.069 Because of you... Because of you, I...!
+046.5.070 It was to welcome you among my people of darkness.||Even if I'd left things as they were, the humans would have persecuted you sooner or later...
+046.5.071 Don't try to fool me! I'll pay you back double for all the suffering I've been through!
+046.5.072 Uhh... <9:22>!
+046.5.073 <9:11>, don't push yourself! Leave him to me, and rest!
+046.5.074 ...All right. Be careful, brother.
+046.5.075 I'm sorry... brother. I couldn't defeat <9:22>.
+046.5.076 It's all right! I'll defeat him for you!||<9:10>, <9:11>, don't worry, and rest!
+046.5.077 Thank you, <2>.
+046.5.078 Heh heh heh! Worms!
+046.5.079 I have no more use for you. It's time for you to die!
+046.5.080 As if I'd ever be killed by the likes of you!
+046.5.081 Ugh... guh... Gwahh! ...Why?!||Why is my ambition always...||Why?! For me to lose to mere humans!
+046.5.082 Don't you underestimate humans!
+046.5.083 It's true that we humans are foolish, weak creatures!||But humans have hope, and with it, we can get back up from any hardship!||We have friends who believe in us and support us!
+046.5.084 You have no friends to share your dreams with, so I don't suppose you'd understand.
+046.5.085 I don't believe it... I won't believe it...||I haven't lost yet! Alhazard! Now, give me your power!
+046.5.086 Wh-what's this?||My body... My body is melting away...||My magic... the sword is drinking it up...||Why, Alhazard?!||Alha...zar... ...
+046.5.088 What in the world happened?
+046.5.089 Exhausted by the ritual, his body could not withstand the power of Alhazard.||What a fool. He tried to force its power out, and was absorbed by the sword instead.
+046.5.090 It looks like he couldn't withstand the power of Alhazard, and it absorbed him instead.
+046.5.091 Hah! What an idiot!
+046.5.092 All right, now the threat of the darkness is gone. All that's left is to unify the continent!
+046.5.093 Langrisser and Alhazard.||With the power of these swords, the continent is as good as unified.
+046.5.094 This is terrible, Lord <9:12>!
+046.5.095 This is terrible, <2>!
+046.5.096 What is it, <9:18>?
+046.5.127 What was left of the Descendants of Light's army has carried off the two priestesses.||I'm very sorry!
+046.5.098 <9:1> and <9:2>?
+046.5.099 Honestly! Those people just won't give up.
+046.5.128 That is a problem...||Without those two, we cannot seal the demon sword away again.
+046.5.100 Huh? You're going to seal it again, after we went to the trouble of breaking the seal?
+046.5.101 What do you mean? You're going to seal it again, after breaking the seal once?
+046.5.129 Yes. Once we have unified the continent, we will have no need of a sword with the power of darkness.||To keep it from being misused, it must be sealed away, and its very existence erased. That is why we got Langrisser.||Those who have too great a power bring about war. It has happened time and again.||Our Empire will not be so foolish as to repeat the same history.
+046.5.102 In any case, we must get the two of them back. And as soon as possible!
+046.5.103 All right! Anyway, let's hurry and set out!
+046.5.104 Heh heh heh. Foolish humans! Die, and become my food!
+046.5.105 What business have you lowly people with me, a noble?!
+046.5.106 I am immortal, and yet...
+046.5.107 I'll give you credit for making it this far. But this is as far as you go.
+046.5.108 Blood... I need more blood...
+046.5.109 To think you'd defy me... You don't know your place!
+046.5.110 Uwoooh!
+046.5.111 GUGIGI...
+046.5.112 GUOOOON!
+046.5.113 NYGYAAAAH!
+046.5.114 BUOOOON!
+046.5.116 Heh heh, I'll show you a dream you'll never wake up from.
+046.5.117 My beauty is eternal...
+046.5.118 This is where you fall!
+046.5.119 Ahh...
+046.5.120 YOU WILL NOT GET NEAR LORD <9:22>!
+046.5.121 DEATH TO TRAITORS!
+046.5.122 I CANNOT... MOVE... ANY... MORE...
+046.5.123 LET ME SEE THE POWER OF HUMANS...
+046.5.124 I WILL KILL TRAITORS!
+046.5.125 I AM... FADING... AWAY...
+046.5.130 ...Because of that... Because of that, <9:11> was...||Just because she had demon blood in her, the villagers suspected her, and she was driven out of the village!
+046.5.131 I'll tell you one more thing.||The rumor that it was <9:11>, the half-demon, was also my doing. I had people spread it.||What fools humans are. That was all it took to make them believe that <9:11> had spread the plague!
+046.5.132 ?! So you were behind all of that?!||I'll never, ever forgive you!
+046.5.133 Heh heh heh! Be angry! Hate me! Follow your feelings, and fall into darkness!
+046.5.134 Oh...? Is this the power of Langrisser...?||To think that of my army of darkness, which has Alhazard, I am the only one left. ...I mustn't take you lightly.
+046.5.135 <9:22>! This is the end for you!
+046.5.136 You have yet to see what Alhazard can really do!

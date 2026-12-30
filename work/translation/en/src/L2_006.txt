@@ -1,0 +1,225 @@
+006.5.000 This is the village I used to live in. ...Nothing's changed... Takes me back.
+006.5.001 You lived here with your sister, right, <9:10>?
+006.5.002 ...Yeah... that's right...
+006.5.003 <9:4>!
+006.5.004 Ah... Sorry, <9:10>...
+006.5.005 No, it's all right...||Anyway, take it easy here today.
+006.5.006 That is, if my house is still standing and fit to use.
+006.5.007 WAOOOOON!
+006.5.008 Ugh... Somebody... help... me...
+006.5.010 Why are you doing this...?
+006.5.011 Are you saying you've forgotten me?||What a selfish bunch you are. That's why I hate humans!||All of you, go wild as much as you want!
+006.5.012 GAAAAH!
+006.5.013 Yikes! Big trouble, <2>!||It's a horde of monsters!
+006.5.014 I've never seen a horde this big.||...It looks like she's controlling the monsters.
+006.5.015 Hm? Looks like there are some humans who're worth killing!||Just what I wanted. Let's have some fun!
+006.5.016 ...?||I sense something in her besides demon...
+006.5.017 !?||It can't be... No...
+006.5.018 ...?||<9:10>, what's wrong?
+006.5.019 ...No, it's nothing.
+006.5.020 Anyway, let's protect the villagers!
+006.5.021 Y-yeah!
+006.5.022 Let's go, everyone! We'll take them down!
+006.5.023 Come forth, brothers who share my blood!
+006.5.024 Lady <9:11>. Did you call?
+006.5.025 Did you say <9:11>?! It is you, isn't it, <9:11>?!||<9:11>! It's me, <9:10>! Have you forgotten me?
+006.5.027 <2>, I've got a favor to ask.
+006.5.028 ...? What's this all of a sudden?
+006.5.029 The woman commanding those monsters might be my sister...
+006.5.030 What did you say?
+006.5.031 I want to make sure. Let me get close to her!
+006.5.032 It's dangerous. Will you do it anyway?
+006.5.033 ...Please.
+006.5.034 All right. Let's try it!
+006.5.035 <2>, was it? This time, I will lend you my strength.
+006.5.036 The Empire's going to help us? Will this be all right?
+006.5.037 I can't explain it, but I feel like I can trust that man.
+006.5.038 I think we can trust him, too.||The Blue Dragon Knights are a unit made up of the very best in the Empire.||There isn't a soldier who doesn't know that they're not only strong, but also hold chivalry in the highest regard.
+006.5.039 Hmm. So that's how it is...
+006.5.040 ...I see. Thanks. Lend us your strength!
+006.5.041 ...<9:10>. Was she your sister after all?
+006.5.042 Yeah. No mistake. But why would she do this...?||<9:11> was so gentle... and now she's killing people...
+006.5.043 Then I'm sure it's somebody else with the same name!
+006.5.044 Are you sure?
+006.5.045 As if I'd mistake her! She's my half-sister, the one I've been looking for.||<9:11>'s father was a demon. She was always persecuted for it.
+006.5.046 And that's why she hates humans? Not to be able to trust people... The poor thing...
+006.5.047 And that's why she hates humans?
+006.5.048 That's right. And this is the village where <9:11> and I grew up.
+006.5.049 I wonder if the people here did something awful to her?
+006.5.050 I don't really know, but it seems she has a grudge against the people here.
+006.5.051 I don't know the details, either.||<9:11> left this place while I was away from the village for a while on a job.||But to meet again like this...
+006.5.052 It looks like her heart is full of hatred for people right now.||But let's do everything we can. It's too soon to give up.
+006.5.053 Thanks, <2>. I owe you one.
+006.5.054 There was nothing in the dresser.
+006.5.055 A mushroom with a strange scent is growing in the forest.
+006.5.057 AT went up by 1 point!
+006.5.059 Whoa! I got careless because they were only monsters...
+006.5.060 Heh heh... Sorry. They got me.
+006.5.061 <9:11>! It is you, <9:11>!
+006.5.062 Rohga!
+006.5.063 Why are you hurting the villagers?! If you won't stop no matter what, I'll stop you by force!
+006.5.064 What are you doing?!||Do you know what these people did to me while you were gone?!||Nobody's going to believe anything I say anyway!||I hate you...! I hate humans!
+006.5.065 D-damn it! Beaten by this...? <9:11>...
+006.5.066 Tch! With <9:11> right in front of me... <9:11>!
+006.5.067 Oh no! It's not like me to make a mistake like this!
+006.5.068 Damn it! Not bad for a bunch of monsters!
+006.5.069 <2>... I'm sorry.
+006.5.070 Eeek! Heeelp!
+006.5.071 It... hurts... Why me...?
+006.5.072 No! Stop!
+006.5.074 ...My eyes are growing dim. Has the wound still not healed?||So it was too much to take on a dragon alone...||But right now, helping the villagers comes first. I cannot rest.
+006.5.075 Let's go, <9:18>! We'll hold back the undead!
+006.5.076 Please wait!||What about the wound you took in the battle with that monster the other day?
+006.5.077 ...The wound from the dragon...?
+006.5.078 It's a wound that might well have killed an ordinary man!||Please, don't push yourself. If anything were to happen to you, we Blue Dragon Knights would...
+006.5.079 Heh, forgive me. I won't push myself. You needn't worry.||But as a soldier who protects the people, now is the time to put the villagers' lives before my own!
+006.5.080 ...Wh-what?! So it was too much with this wound...
+006.5.081 Follow Lord <9:12>! Drive back the monsters!
+006.5.082 To think that monsters could be this strong! ...We've no choice but to retreat.
+006.5.083 You shall die here.
+006.5.084 Impossible...
+006.5.085 GAAAAAW!
+006.5.087 Lady... <9:11>...
+006.5.088 GUH...
+006.5.090 Curse you, mere humans...
+006.5.091 What are you people?||Humans, daring to defy us?! Humans! Humans! Humans!!
+006.5.092 ...Ahh, dark... cold... feelings... flowing into me...
+006.5.093 Kh! By mere humans...! I'll pay you back for this one day...
+006.5.094 <9:11>!
+006.5.095 She's gone.
+006.5.096 Heh heh heh... Suffer.||You humans have no right to live on this earth.
+006.5.097 ...Kh! I have less strength than I thought...
+006.5.107 ...<9:11>.||How could this happen? <9:11> was so gentle... Why...? Damn it!
+006.5.108 Well done, <2>. You may be the enemy, but that was impressive.
+006.5.109 For now, let me thank you.
+006.5.110 No, there's no need for thanks.||As one of the Blue Dragon Knights, I simply couldn't forgive what she did.
+006.5.111 Thanks anyway. Is your wound all right?
+006.5.112 You worry about your enemy? What a strange man you are.
+006.5.113 ...<9:12>. There's something I want to ask you.
+006.5.114 What is it? Go on.
+006.5.115 You hate needless fighting, so why are you in the army?||You must know that war brings nothing but sorrow.
+006.5.116 I cannot bear it... to see powerless women and children fall victim to war...||Someone must rid this world of conflict. But if we merely wait, war will never disappear.||So even if I must walk a bloodstained path, I chose to aim for peace under the rule of absolute power.||It's true that it can't be called real peace. But it's far better than this world torn by war.
+006.5.117 I won't say that your way is wrong.||But I don't think there's any such thing as good or evil in war.
+006.5.118 In the end, you and I simply think differently.||But remember this! You, too, have struck down a great many soldiers of the Empire!
+006.5.119 Farewell, <2>!
+006.5.120 It's true, that may be one way of thinking.
+006.5.121 ...||<2>! The strength of one man could never make this a world without war.||Only unification by a mighty nation can put an end to needless fighting on this continent, and in the world.||...What do you say? Will you not join me and put an end to this age of war?
+006.5.122 Will you fight alongside <9:12>?
+006.5.123 It's true. To bring real peace to this world, we need a nation with great power.
+006.5.124 Everyone...||This is goodbye. I'm going with <9:12>.
+006.5.125 Whaaat?! <2>, you're going over to the Empire?
+006.5.126 Yeah.||It's true that the best way to calm this war-torn world is for a nation with great power to unify it.||The Empire has that power. And from what I see of <9:12>, he doesn't look like a man who acts out of selfish greed.||I'm going to try lending the Empire my strength.
+006.5.098 Then I'm coming, too.||I mean, I still haven't finished paying you back for saving my life, <2>.
+006.5.099 I'm going, too.||The rumors that my sister <9:11> is working with the Empire were true.||If I'm in the imperial army, I'm sure to see her again.||I can't just leave her like that, now, can I?||Anyway, it doesn't look like anyone but me could stop <9:11>.||Even if it means cutting <9:11> down...
+006.5.127 Wait, <2>! The Empire has joined hands with the creatures of darkness.||If you care for real peace, joining hands with the darkness is something that must never be!||Please! Think again!
+006.5.128 Will you fight alongside <9:12>, even if it means leaving <9:1>?
+006.5.129 I'm sorry, <9:1>.||Please understand. To make a peaceful world, we need power!
+006.5.130 I don't understand! I don't understand at all!||You can't make peace with power!||All that will ever come of the power you seek is a great deal of sorrow!||And Alhazard is not a power that humans can control!
+006.5.131 I've made up my mind. Goodbye, <9:1>...
+006.5.132 <2>, I know...||...I know you'll understand someday... I... believe in you...
+006.5.133 ...You're right.||Real peace doesn't mean holding down conflict by force.||It means everyone coming to understand each other and giving up conflict itself.
+006.5.134 I'm sorry, <9:12>. I can't go with you.
+006.5.135 <2>...||To think I'll have to fight you...
+006.5.136 <9:3>...
+006.5.137 Tch! I thought better of ya!||Was that ideal of yours somethin' you could get by such an easy way?! ...See ya!
+006.5.138 I had thought that you, of all people, wouldn't misjudge the true nature of things...||What a shame...
+006.5.140 What do we do now?
+006.5.141 We get hold of Langrisser, so that it can't be used to stop the revival of Alhazard.
+006.5.142 <9:18>! Lead the Blue Dragon Knights and search Baldea Castle.
+006.5.144 I'll send <9:18> ahead and have him search Baldea Castle.
+006.5.146 ...I'm sure it was in this village...
+006.5.147 "...Here lies the cleric Iculus..."||So this was the place.
+006.5.148 You know Iculus?
+006.5.105 Yes... He was my father's best friend.||I'd heard that he died some ten years ago, but I never had the time to visit his grave in my father's stead.
+006.5.149 ...I see.
+006.5.150 ...He was kind. He was a good man.
+006.5.151 ...Yes.
+006.5.152 Did you know him?
+006.5.153 So that's how it was.
+006.5.154 From now on, we're comrades. I'm counting on you.
+006.5.155 <9:12> has joined you!
+006.5.156 I think it's time we went.
+006.5.157 You're right.||All right, let's go. To Baldea Castle...
+006.5.158 See you, <2>.
+006.5.160 ...The next time we meet, we'll be enemies.
+006.5.161 Yeah...
+006.5.162 A pity. I thought you were a man I could fight alongside...||Farewell, <2>!
+006.5.163 It looks like he's gone...
+006.5.100 Um...||Could we ask to rest in this village today?||It's still quite a way to Baldea, so...
+006.5.164 Yeah.||At this rate, we'd be sleeping outdoors.
+006.5.165 Oh, I'm for it, too.||I'm worn out today.
+006.5.166 Huh. So even you get tired, <9:3>.
+006.5.167 What's that supposed to mean?!||I'm a delicate girl, so of course I get tired.
+006.5.168 Delicate, huh...?
+006.5.169 Did you say something?
+006.5.170 N-nothing.
+006.5.106 Please do. The sun will be setting soon, too.
+006.5.171 All right. Let's rest in this village tonight.
+006.5.172 ...||Okay, got it. Well, see you tomorrow...
+006.5.173 Yeah, good night.
+006.5.174 Hey, <2>?
+006.5.175 Hm? What is it, <9:3>?
+006.5.176 Oh, um...
+006.5.177 No... never mind...||Well, good night... <2>.
+006.5.181 <9:1>...
+006.5.182 Ah, <2>.||I just wanted to feel the night breeze for a while...
+006.5.183 ...It's quiet, isn't it...?
+006.5.184 So this is where... <9:10> and <9:11> lived, just the two of them...||With no one to turn to...
+006.5.185 I hear you've had a hard time of it, too, <9:1>... <9:4> told me.
+006.5.186 A hard time? Oh, no...
+006.5.187 I... was left at the entrance to the village temple as a baby...||But the people at the temple became like parents to me and raised me.||They were all so very kind that I never once thought it was hard...
+006.5.188 I see...
+006.5.189 <2>...||Why are you traveling, <2>? Tell me, if you don't mind.
+006.5.190 It's not that I had any great purpose, at first.||Both of my parents died while I was still little...||After that, a man named Doren, who had served my father, raised me as we traveled.||Doren knew a lot, and he taught me all sorts of things.||He was especially strict about the sword. Though he's dead now.||Only...
+006.5.191 ...Only?
+006.5.192 Doren... was killed by someone.||All that was left was a demon's arm, and the name "<9:62>."||So I've been traveling in search of the one who killed him.
+006.5.193 So that's why...||I'm sorry for making you remember something so painful...
+006.5.194 Don't let it bother you so much.||Besides, I've found a new purpose for my journey.
+006.5.195 To stop them from unleashing Alhazard?
+006.5.196 Yeah, there's that, too, but...
+006.5.197 I guess it's to protect... my precious friends... I don't want to lose anyone again.
+006.5.199 Well, it's late now. We leave early tomorrow, so let's get some rest.
+006.5.200 Yes... ...Good night, <2>.
+006.5.201 Good night, <9:1>.
+006.5.202 Thank you so much for saving us.||It isn't much, but please use this.
+006.5.203 Obtained 300P!
+006.5.204 Big trouble, <2>! It's the Blue Dragon Knights!
+006.5.205 <9:12> and <9:18>?! At a time like this...
+006.5.206 !? <9:12>?!
+006.5.207 Lord <9:12>! It's them!
+006.5.208 So it is. I came because something seemed wrong in the village...||But I didn't think we'd meet in a place like this.
+006.5.209 Tch! <9:12> of the Blue Dragon Knights!
+006.5.210 If you mean to work with our Empire, then I'll have you stop acting in ways that drag its name through the mud!
+006.5.211 Shut up! Don't you order me around!
+006.5.212 ...What a difficult girl.
+006.5.213 ...Lord <9:12>, there'll never be a better chance.||Let us work with the demons here and make up for our last defeat!
+006.5.214 ...<9:18>. Have you forgotten the code of our order?||Why must we attack those who are protecting people who can't fight back?||On the honor of the Blue Dragon Knights, I will never allow people who've done nothing wrong to be dragged into this.
+006.5.215 But, Lord <9:12>, our Empire is, so to speak, allied with the demons.||To make trouble with them would be...
+006.5.216 I don't care! I'll take the responsibility!
+006.5.217 ...<2>, was it?||Was it you who saved the villagers?
+006.5.218 Yeah, it was.
+006.5.219 The girl who was commanding those monsters is an ally of our Empire...
+006.5.220 And you want to pay us back for it?
+006.5.221 No, let me thank you. We are in your debt.||We have never had any intention of killing people who can't fight back.||If you hadn't been here, I meant to stop that girl myself.
+006.5.222 I see... I won't stop you. Do as you please.
+006.5.101 ...<2>. Sorry to do this to you, but I'm going with <9:12>.||I know just how he feels. ...Besides, if I'm in the imperial army, I'm sure to see <9:11>.||I can't just leave her like that, now, can I?||Anyway, it doesn't look like anyone but me could stop <9:11>.||Even if it means cutting <9:11> down...
+006.5.102 <9:12>! I like you. Let me come with you!
+006.5.223 A mercenary? What's your name?
+006.5.103 My name's <9:10>.||If you're a general of the Empire, you'll at least have heard of it.
+006.5.224 So you're <9:10>. I have heard that you're a mercenary of great skill.||Very well. You may come with us.
+006.5.104 Thanks. You won't regret it!
+006.5.225 <9:11>... What have you done...?
+006.5.226 Stop it, <9:11>!
+006.5.227 Who's that? Who's calling me?!
+006.5.228 Have you forgotten me?
+006.5.229 Brother... <9:10>?!
+006.5.230 It is you, isn't it, <9:11>?! Stop hurting the villagers!
+006.5.231 Why? Why are you stopping me?||So you're on the humans' side, too...
+006.5.232 I've been looking for you all this time. I...
+006.5.233 No! It's because you're human, too! That's why you're taking their side!
+006.5.235 Humans! They should all just die out!||You humans... I'll never... I'll never ever forgive you!
+006.5.236 <9:11>! Wait, <9:11>!
+006.5.238 <9:11>! Don't hurt the villagers any more! If you won't stop, I'll cut you down!
+006.5.239 I don't take orders from you! That's enough!
+006.5.240 Ah ha ha ha! Aah, that feels better!
+006.5.241 Oh no!||If only I'd been stronger...

@@ -1,0 +1,80 @@
+052.5.000 You're a stubborn pair. I never thought that just the two of you could hold out for this long.||But it looks like you're finally running out of breath.
+052.5.001 ...Damn it! They just keep coming, there's no end to them!
+052.5.002 Do not push yourself, <9:18>.
+052.5.003 I can still go on! It's you who must be tired, Your Majesty.||I'll hold them here! Please fall back!
+052.5.004 A man who cannot even protect his own castle has no right to be king.||Besides, it is not bad to take up a sword now and then...
+052.5.005 You two really don't know when to give up. But it's only a matter of time!
+052.5.006 Wait! You won't lay a hand on His Majesty any longer!
+052.5.007 Damn it! You got here faster than I thought.
+052.5.008 ...So it is you, <9:11>.
+052.5.010 You have done well to come.||You must be weary from your campaign, but will you deal with these scoundrels for me?
+052.5.011 Nothing could be easier!
+052.5.012 Please do not push yourself, either, Your Majesty.||...<9:18>, take care of His Majesty!
+052.5.014 All right! We'll take care of them, down to the very last one!
+052.5.015 We'll split into two groups and attack!||<9:16> and <9:17>, you go after <9:21>! The rest of you, hold up the reinforcements!
+052.5.016 I KNOW!
+052.5.017 LEAVE IT TO US!
+052.5.018 Now, first of all, scatter those reinforcements!
+052.5.019 Sorry, <2>.
+052.5.020 ...<9:10>. You don't have to say it. I know.||Go to <9:11>. We'll cover you as best we can.||If you can stop her, we won't have to fight. And His Majesty won't be in danger any more.
+052.5.024 Is it because of Alhazard!? To think that the army of darkness has gotten this strong...
+052.5.025 I'm supposed to be covering you all... Sorry.
+052.5.026 I'm sorry, <9:11>. This is for His Majesty's sake, too!
+052.5.027 Brother! Don't give me your lame excuses!||You just hate me because I have demon blood in me!
+052.5.028 Damn it! I have to retreat without even talking <9:11> round...?
+052.5.029 Forgive me, <2>. Take care of His Majesty...
+052.5.030 Things have been a little rough lately...
+052.5.031 Nguhh... To mere monsters...
+052.5.032 To think that mere monsters could move so effectively...||Alhazard, what a wonderful power...
+052.5.033 I built an Empire in a single generation. I'll show you the power of such a ruler!
+052.5.034 Heh heh... It reminds me of my mercenary days!
+052.5.035 You pitiful girl... They tell me you are <9:10>'s sister.||<9:22> is deceiving you, you know...
+052.5.036 Don't speak ill of Lord <9:22>!
+052.5.037 As if a mere monster could defeat me!
+052.5.038 Ungh! To come this far... And my... my dream is...
+052.5.039 Your Majesty!
+052.5.040 Ha ha ha! Lord <9:22> will be so pleased!||The age of darkness is about to begin at last!
+052.5.041 How could this be?! We couldn't protect His Majesty...
+052.5.042 <9:18>! Don't move from there for a while!||If you move carelessly, you'll leave His Majesty exposed! Stay on the defensive until we get there to help you!
+052.5.044 As long as I, <9:18>, am here, I won't let you attack His Majesty!
+052.5.049 ...I've lost yet another comrade...
+052.5.050 Your Majesty... It seems... this is as far... as I go...
+052.5.051 That is enough. Do not talk.
+052.5.052 Please, your dream... Please... unify... the continent...
+052.5.053 ...<9:18>. I shall not let your life go to waste.||I shall unify the continent, without fail.
+052.5.054 Kh! At this rate...! Prepare yourself, <9:21>!
+052.5.055 What is the matter, girl? Is your attack over already?
+052.5.056 Shut up! Don't think you'll live after defying us demons!
+052.5.057 Why don't you give up? You're cornered. Do you still mean to fight?
+052.5.058 I won't let you get in the way of Lord <9:22>'s plan!||It's the first step toward a world of demons!||I'm more than enough for you Imperials, all by myself! I'll kill every last one of you!
+052.5.059 Stop it, <9:11>!
+052.5.060 Be quiet! Don't order me around any more!
+052.5.063 It's your fault, brother!||This is what you get for getting in my way!
+052.5.064 Eeek!||H... how dare you... How dare you...||The next time we meet, Lord <9:22> and I will put you all in your graves!
+052.5.065 GHOOH!
+052.5.066 GRUSH!
+052.5.067 GUOON!
+052.5.069 SYUH... SYU...
+052.5.070 UHH... MY STRENGTH...
+052.5.072 Fools who defy Lord <9:22>! Off to the next world with you!
+052.5.073 A human could never beat me, a noble... I see. Langrisser...
+052.5.074 LADY <9:11>... I AM FALLING BACK... AHEAD OF YOU...
+052.5.077 Phew... We managed to drive them off.
+052.5.078 Your Majesty, you're safe!
+052.5.079 You have done well this time. I commend you.||But if the army of darkness has begun attacking in earnest, then we may take it that <9:22>'s power has returned.
+052.5.080 It seems to be much sooner than we planned.||If it is because the power of Alhazard has been released, then things will become a little troublesome.
+052.5.081 ...In that case, we'd better go after him right away.
+052.5.082 I cannot even give you the time to rest, but bear with it.||If we leave <9:22> alone, now that he has the mighty power of darkness, not only the Empire but all the people of this world will be in danger.
+052.5.083 I know, Your Majesty. This time, we will destroy the darkness.
+052.5.084 Please wait, Lord <9:12>! Please use this lance!
+052.5.085 What is this lance?
+052.5.086 It was given to me as thanks, when I freed a town from barbarians.
+052.5.087 Hm, it's a fine weapon. I will make good use of it.
+052.5.088 Obtained the Flame Lance.
+052.5.089 Now, let's go! This time, we're going to defeat <9:22>!
+052.5.090 <9:11>! It's time you stopped siding with <9:22>!
+052.5.091 Why?! Lord <9:22> understood me!||When the humans were persecuting me, he saved me!
+052.5.092 That's not how it was!||Think about it!||If you'd never met him, you'd never even have thought of taking revenge on humans, would you?||He planted that thirst for revenge in you. He's just making you his pawn!
+052.5.093 I'm... ...a pawn...?||You won't fool me! You're just one of the Empire's pawns yourself, brother!
+052.5.094 No, I'm not. I'm here of my own will. If I get sick of it, I'll leave.
+052.5.095 ...||You can only say that because you don't know how terrible Lord <9:22> really is, brother!||It's too late now. I can't escape from the darkness... from Lord <9:22>!||...But I don't have the forces left to make this operation succeed.||I'll fall back this time, but the next time we meet, I'll fight you with all my might, brother.

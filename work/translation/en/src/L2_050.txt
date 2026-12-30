@@ -1,0 +1,71 @@
+050.5.000 We've walked a long way, but we just can't catch up with them.
+050.5.001 I didn't think we'd given them the time to run that far...
+050.5.002 Those people are quick on their feet when it comes to running away, at least.
+050.5.003 Maybe we marched so fast that we've passed them?
+050.5.004 It seems that isn't the case.
+050.5.005 This place would be the finest of battlefields for <9:8>.
+050.5.006 I see. So it's an ambush after all.
+050.5.007 I was gonna stay hidden and take ya by surprise, but... I'm impressed ya noticed.
+050.5.008 <9:8>. I must thank you.||For watching over Lady <9:19> all this time...
+050.5.009 ...<9:15>. You sure are a strange one.||Thankin' a man you're about to fight to the death.||How about you tell me now? The reason you left Lady <9:19>.
+050.5.012 When I learned of <9:22>'s revival, I thought of ways to destroy the darkness.||And the conclusion I came to was to suppress the forces of darkness with overwhelming military might, without relying on the Descendants of Light.||I could have waited with Lady <9:19> for the Descendants of Light to appear. But I do not have the time.||That is why I took the way that seemed certain. Before long, just as I planned, we shall sweep away the forces of darkness.||...But before that, we must suppress the rebels who go on resisting us in vain.
+050.5.013 Rebels, ya say?!||If you people hadn't gone around invadin' places, the flames of war would never have spread all over the continent!
+050.5.016 Is that all you have to say?||You people can't even tell ideals from reality. You have no right to slander our Empire.
+050.5.018 <2>. We make the first move!||If we give them any more time, we'll lose track of the ones who ran on ahead!
+050.5.019 All right. Let's go, everyone!
+050.5.020 It's about time. We're goin' for an all-out attack! Don't mess it up, boys!
+050.5.023 All right! Show 'em what men of the sea are made of!
+050.5.024 Not yet! Don't move yet!||We have the terrain on our side. We'll stay on the defensive and buy time for Lady <9:19> and the others to get away!
+050.5.025 ...Heh, you get it.||That's how it is, boys! But if ya see an openin', sink your teeth in right away!
+050.5.026 Leave it to us!
+050.5.027 Hold it, imperial army! We won't let you do as you please any longer!
+050.5.028 Damn it! Reinforcements!
+050.5.029 You men! What are ya doin' here...?
+050.5.030 We've come running to protect Princess <9:3>!
+050.5.031 Let's make their heads a gift for the princess!
+050.5.032 All right! You men hit 'em from behind!||We'll catch 'em between us!
+050.5.033 All right! You men hit 'em from behind and throw 'em into confusion!
+050.5.042 We simply think differently.||Merely chasing after ideals will never bring peace, however long you wait. That is my own conclusion.||In time, our Empire will destroy the darkness, and take most of the continent into its hands...
+050.5.043 You're takin' the power of darkness way too lightly!||Even while we're here wearin' each other's forces down, they're buildin' up theirs!
+050.5.044 Heh heh heh... It would seem that it is you who takes our power too lightly.
+050.5.047 The box unlocked, and out came a jewel.
+050.5.055 That's you all over, <9:8>... Should I have thought about the terrain after all...?
+050.5.057 Damn it! How careless of me!
+050.5.060 I'm a little tired. I'll leave the rest to you.
+050.5.061 I don't have the time to go on playing with small fry like you!
+050.5.068 I can't let you go any farther than this.||I'm gonna put an end to your ambition right here.
+050.5.070 It is not that I did not look. But it is impossible for me. For me, there is no more...
+050.5.071 You idiot! Don't go givin' up before you've even tried!
+050.5.074 <2>...||The forces of darkness are closin' in, and here we humans are, fightin' each other. Don't ya think it's a joke?||But ya know... The Empire's unification by force ain't nothin' but a passin' peace.||Once your generation's gone and the nation loses its power, it'll go right back to bein' a world of war.||That's why we've been lookin' for a peace that comes from understandin' each other, even if we had to stake our lives on it.||I dunno which one of us is right, though...
+050.5.075 ...And ya know, <9:15>.||Back in the old days, I used to think of you as my big brother. So let me tell ya somethin', as your brother...||Please don't fight Lady <9:19>...
+050.5.076 <9:8>. That is the one thing I cannot promise.||If Lady <9:19> means to fight, then I shall fight as well.
+050.5.077 Yeah...? That's just like you.||Looks like ya haven't changed completely after all...||...So long... brother... ...Now I can... rest easy... ...Lady... <9:19>...
+050.5.078 Don't worry. We'll destroy the forces of darkness, no matter what!
+050.5.079 ...Yeah? That's... a promise...||...Damn it... My eyes... are goin' dim...||I still... had things... to talk about... with <9:15>, too... ...So... long...
+050.5.081 The spirit never to fall back, whatever may happen. He was our enemy, but he was splendid...
+050.5.082 It may sound cold, but we have no time to give in to our feelings.||If we don't hurry after them, we may lose sight of them.
+050.5.083 You're right. Let's get going.
+050.5.084 ...Farewell, my friend.
+050.5.085 Let's go, boys! Show the imperial army how strong we sailors are!
+050.5.086 Don't get smart with me!
+050.5.087 You're kidding... Me... die...?
+050.5.088 You're in my way!
+050.5.089 Damn it all!
+050.5.090 It wasn't supposed to be like this...
+050.5.091 I-I'm cold...
+050.5.092 Don't give them a chance to strike back! We'll dive in all at once!
+050.5.093 See if you can take my aerial attack!
+050.5.095 Ungh...
+050.5.096 Here we go! Charge!
+050.5.097 Your life is mine!
+050.5.098 Nngh... Is this as far as I go...?
+050.5.099 I will just go on fighting, until my magic runs out!
+050.5.100 To think they'd be this strong...
+050.5.101 We'll charge before they can get into formation!
+050.5.102 Even the Imperials are only human! They can be beaten!
+050.5.103 Impossible!
+050.5.104 Damn it! They're quick to react!
+050.5.105 I never knew they were this...
+050.5.106 Damn it! So now it's just me!||If that's how it is, then I'll take as many of ya to hell with me as I can!
+050.5.109 Shut up! All forces, charge!
+050.5.110 So they got the other unit. That's <2> for ya. He's a good commander.

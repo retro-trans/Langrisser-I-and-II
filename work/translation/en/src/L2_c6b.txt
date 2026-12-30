@@ -1,0 +1,16 @@
+007.6.003 <5>• Within 18 turns, defeat
+007.6.004 <5><5><9:28>
+013.6.003 <5>• Within 23 turns, defeat
+013.6.004 <5><5><9:14>
+014.6.004 <5><5>all enemies
+026.6.003 <5>• Within 16 turns, defeat
+026.6.004 <5><5>all enemies
+036.6.003 <5>• Within 19 turns, defeat
+036.6.004 <5><5><9:8>
+058.6.004 <5>• Bring <9:11> next to <9:1>
+058.6.005 <5><5>on the map
+060.6.003 <5>• Within 20 turns, defeat
+060.6.004 <5><5><9:13>
+061.6.003 <5>• Within 25 turns, defeat
+061.6.004 <5><5><9:14>
+065.6.004 <5><5><9:13> and

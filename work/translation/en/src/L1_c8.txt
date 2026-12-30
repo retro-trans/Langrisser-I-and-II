@@ -1,0 +1,50 @@
+017.8.000 For his strength in this war, he is appointed captain of the Knights of Baldea.
+017.8.001 A few years later, he loses his footing while training the young knights in swordsmanship, and is badly injured.||He passes away quietly, never having recovered.
+017.8.002 Courteous, and calm at every moment, he wins distinction on many battlefields.||In time, his name is handed down to later ages as a knight among knights.
+017.8.003 After the war, he returns to Fort Anzel on the frontier and guards the border once more.
+017.8.004 But a few days later, bandits attack, and he loses his life in the confusion.
+017.8.005 Bandits and monsters attack from time to time, but he is said to have lived out his days in peace.
+017.8.006 She remains in Baldea as court mage and becomes a trusted adviser to Ledin.||Later she devises an excellent code of laws, and leads the country to great prosperity.
+017.8.007 But this earns the resentment of a hostile nation, and an assassin sent by them takes her life.
+017.8.008 Her laws become the model for those of many nations, and her name is known across the continent.
+017.8.009 Weary of war, she withdraws to the quiet mountains and begins to decipher an ancient book of magic.
+017.8.010 But even her knowledge is not enough to decipher it. It is said that she set out on a journey in despair.
+017.8.011 Thanks to this, much lost knowledge is rediscovered, and it is said to have served people well in their daily lives.
+017.8.012 Whatever is on his mind, he suddenly sets out on a journey with no destination.
+017.8.013 Some years later, on his travels, he fights a notorious sorcerer who is plotting to take over a country.
+017.8.014 He defeats the sorcerer and rescues the captive princess. Hailed as the hero who saved the country, he marries her.
+017.8.015 He manages to defeat the sorcerer, but the wound he took grows worse, and he is said to have left this world while still young.
+017.8.016 But he is caught up in a war in a neighboring country, and all word of him ceases. No one has seen him since.
+017.8.017 Decades later he returns to the town of Salrath, and is said to have spent the rest of his life there in peace.
+017.8.018 With the war over, he sets out for home: his domain of Salrath, where his family waits.
+017.8.019 Safely back in Salrath, he works day and night to make his domain prosper.
+017.8.020 But perhaps the overwork takes its toll. He leaves this world, and leaves behind his wife and young daughter.
+017.8.021 His efforts are rewarded: Salrath prospers as much as any royal capital. His statue still stands in the town's central square.
+017.8.022 But bandits attack him on a mountain road along the way, and his return to Salrath becomes a dream that never comes true...
+017.8.023 And he is said to have lived a peaceful life together with his family.
+017.8.024 At Ledin's earnest request, Taylor takes command of Baldea's very first navy.
+017.8.025 He builds an invincible fleet, but in a sea battle with a great power, a poisoned arrow comes flying and strikes him down.
+017.8.026 In battle at sea he shows the full measure of his talents, and builds an invincible fleet.||After many fierce battles, Baldea wins command of the seas, and gains enormous wealth through trade.
+017.8.027 With Ilzak gone, he leaves the kingdom, turns pirate and returns to the sea.
+017.8.028 But his own men betray him, and his life comes to a sad end.
+017.8.029 He preys on the ships of crooked merchants and on other pirates, and is said to have gained a vast fortune.
+017.8.030 To master the way of the sword, she leaves the kingdom on a journey of training.||Having gained confidence in this war, she sets out to destroy an evil cult that is ravaging the west of the continent.
+017.8.031 But perhaps she was overconfident. What Narm finds there is not glory, but a cruel death.
+017.8.032 After a fierce battle she wipes out the cult, and wins great glory and treasure.||Afterward, she is said to have served many countries as a sword instructor.
+017.8.033 Through this war she has come to feel that she lacks strength, and she sets out on a journey of training.
+017.8.034 As she fights battle after battle, she comes to feel the limits of her own strength.||In despair, it is said, she vanished from the sight of others.
+017.8.035 As she fights battle after battle, she feels the limits of her own strength.||She gives up the sword, and is said to have led a modest but happy life as an ordinary woman.
+017.8.036 For the sake of Ledin and the others, Lance took on the monsters of Velzeria alone.||He went off to battle, and nothing more was ever heard of him...
+017.8.037 Lance survives his fierce battle with the monsters of Velzeria, but his wounds rob him of his memory.
+017.8.038 But when he meets Narm, his memory returns, and within a single generation he founds the Kingdom of Kalxath.
+017.8.039 But when he meets Narm, his memory returns, and the two of them begin a journey to train with the sword.
+017.8.040 In time the two are united, and they are said to have spent long and happy days together.
+017.8.041 She returns to Baldea, and at last she and Ledin are married.
+017.8.042 And this spring, she gives birth to the long-awaited first prince. In exchange for her own life...
+017.8.043 And this spring, she gave birth to the long-awaited first prince.||Now she lives happily with Ledin and their son.
+017.8.044 When the war ends, she begins her pilgrimage once more.
+017.8.045 But the pilgrimage is harsh, and the wounds she took in battle grow worse.||In the rain, burning with fever, she leaves this world, never to return...
+017.8.046 On her pilgrimage, she visits the beautiful mountains to the north of Baldea.||Moved by their solemn beauty, she founds a convent there, and lives out her days in peace.
+017.8.047 After taking the throne as king, he seals Langrisser away once more.||And for the sake of a world without war, he sets out to unify the continent.
+017.8.048 His army, called the strongest on the continent, sweeps across much of the land with irresistible force.||After that, it is said, there were hundreds of years of peaceful rule.
+017.8.049 But his enemies resist fiercely, and with little to show for it, his plan comes to nothing...

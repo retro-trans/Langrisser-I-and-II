@@ -1,0 +1,54 @@
+082.5.000 Ahh, I'm beat. Isn't it about time we got to the Baldea?
+082.5.002 I see. Let's hurry on ahead as much as we can...
+082.5.003 Kyoeeeeeh!
+082.5.004 Mmm, you never change, do you, I-zuka?
+082.5.005 Are you the Imperials who are bothering the people around here?
+082.5.007 Answer... my... questiooooon!
+082.5.008 That's right! We're K-izumi and his merry friends!||We're on our way to the pub Baldea for a drink. Did you want something?
+082.5.009 Nngh, I knew it! Prepare yourselves!
+082.5.010 Wait!||We only want to go for a drink!||I want to avoid any fighting we don't need. Please get out of our way, I-zuka!
+082.5.011 Why didn't you invite me?! Take... me... tooooo!
+082.5.012 But you don't drink, I-zuka!
+082.5.013 Kyoeeeeeh!||Even if you know I don't drink, it's only good manners to invite me!||Now I'm angry! Hmph, hmph!
+082.5.014 Uh-oh! I-zuka's serious!
+082.5.015 Either way, there's no time to go around, mew.
+082.5.016 Then we've got no choice. Let's take him on, but not so hard that we kill him.||Once he's run wild for a bit, he'll get tired of it.
+082.5.017 Hey, Shind-O. Did you find two hundred bugs yet?!
+082.5.018 I'm sorry, I've only found eighty so far.
+082.5.019 You idioooot!||Do you think you can be the captain of debugging like that?!
+082.5.020 Oh, come on, that's crazy!
+082.5.022 After taunting us like that, it looks like they're staying on the defensive, meow.
+082.5.024 No!||Knowing I-zuka, he's sure to be up to something!
+082.5.025 ... (Moving is such a bother. I wish they'd hurry up and get here.)
+082.5.026 They aren't attacking. Knowing I-zuka, he's up to something.
+082.5.027 He might not be thinking of anything at all. Well, just in case, we should be careful.
+082.5.030 It looks like they were hiding in the water.
+082.5.033 Yay, yay! They're surprised!||Now's our chance! Catch the enemy between us!
+082.5.036 Who cares?! A woman needs charm, a man needs nerve! All we can do is charge!
+082.5.037 Isn't that a little dangerous?
+082.5.039 I told you, don't mix up being confident with being reckless!
+082.5.040 Oh.||... ... ...||... It was just my imagination. It's nothing.
+082.5.049 ...All things must pass!
+082.5.051 Uwah! You idiot! I'll get you for this!
+082.5.052 Fmyaa, don't pick on meee!
+082.5.053 Aaa... iii... eee!
+082.5.054 Huh...!?
+082.5.056 K-izumi, sir! Please give me your orders!
+082.5.057 What should we do, Shind-O? He's still green. He can't hold his own against the enemy.
+082.5.058 You're right. Should we have him wait here...?
+082.5.059 ... ...Shall we kill him?
+082.5.060 Hey, now!
+082.5.065 Ungh! K-izumi, sir...
+082.5.066 Ha ha, they got you!||Well, don't push yourself! Leave this to us and fall back!
+082.5.068 Never mind that, fall back. We need you to show us the way to the Baldea.
+082.5.070 Don't push yourself. We need you to show us the way to the Baldea.
+082.5.071 Damn you, imperial army, you're good!||But old as I may be, my sword isn't dull yet. Now, fight me fair and square!||Kyoeeeeeh!
+082.5.072 It'll be bodyboarding season soon!||I don't mean anything by that.
+082.5.075 That's all for today! I'm sure we'll meet again.||Until then, you'd better wash your balls and wait.||Kyoeeeeeh!
+082.5.076 As lively as ever.
+082.5.092 You fliers, use your mobility to hit the enemy's weak spots!||But don't pick on the weak at school!
+082.5.097 Of course! We aren't drunks who've drowned in our own strength!||We're drunks to the bone!
+082.5.100 Ahh, I'm beat. It's finally over.
+082.5.101 After you've worked up a sweat, the beer tastes great!
+082.5.103 Anyway, now there's nothing standing between us and Baldea, meow...
+082.5.104 All right, let's head straight for Baldea Castle!||There's a huge drinking party waiting for us!

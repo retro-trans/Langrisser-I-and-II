@@ -1,0 +1,265 @@
+008.5.011 <9:7>?!
+008.5.000 That's one big river. Is there nowhere else to cross?
+008.5.001 The current is too strong anywhere else. We could never make it across.
+008.5.002 The enemy's got a line set up on the far bank. They're waiting for us.
+008.5.003 We have no choice.||We'll force our way through!
+008.5.004 So they're making their move.||Just as I expected, they mean to force their way through here!
+008.5.005 Then let's fight to our hearts' content!
+008.5.006 We will never let them cross the River Whirl!
+008.5.007 The enemy has sailors!
+008.5.008 We'll be at quite a disadvantage fighting on the water.
+008.5.009 Let's lure those monsters onto land.
+008.5.010 Right. That should be less dangerous.
+008.5.012 Heh. It's been a while, <2>.||I never thought I'd run into you while out hunting monsters.
+008.5.013 Kh!||Not now, of all times!
+008.5.014 Tch! They got away.||Forget the monsters! We're going after them!
+008.5.015 It looks like we're through.
+008.5.016 But what were those monsters?
+008.5.018 They're not with the enemy, that's for sure.
+008.5.020 Don't tell me it's the evil power?!
+008.5.022 I fear you are right.
+008.5.024 Then the monsters are after Langrisser, too?!
+008.5.026 They might be.||All right, let's hurry on!
+008.5.027 Don't stop!||Run! Break through!
+008.5.028 Kh...||So this is as far as I go...
+008.5.029 Take that!
+008.5.031 Hm?!
+008.5.032 Damn!||Is this the end?!
+008.5.033 Hyah!
+008.5.034 !
+008.5.035 I'll show you what I can do!
+008.5.036 Tch!||I let my guard down!
+008.5.037 Make light of my power and you'll get hurt!
+008.5.038 I will fall back for now.
+008.5.039 You will let us through here, whatever it takes!
+008.5.040 Not bad...
+008.5.041 <9:7> has come to back us up! This is our chance! Turn the tables on them!
+008.5.042 Understood!
+008.5.043 Haah!
+008.5.044 Gyaaah!
+008.5.045 I c-can't breathe!
+008.5.046 Fool! You think you can beat me on this battlefield?!
+008.5.047 Don't mess with me!
+008.5.048 L-Lady <9:20>...
+008.5.049 I'll scatter you all!
+008.5.050 I-impossible...||Gwaaagh!
+008.5.051 Lord <9:14>...||I, <9:20>, will avenge you. I swear it!
+008.5.052 It won't go like last time!
+008.5.053 I'm not going to lose!
+008.5.054 Lord <9:14>...||I'm coming to be with you...
+008.5.055 GUGIIIII!
+008.5.056 GYOGYOOO!
+008.5.058 I'll pay you back for everything, all at once!||Attack!
+008.5.059 Don't think you can beat me with that!
+008.5.060 <2>!||This time, we settle this!
+008.5.061 That's just how I want it!
+008.5.062 Kh! Am I not strong enough to beat them?!
+008.5.063 It seems we've beaten them all.
+008.5.064 But what were those monsters?
+008.5.068 Then the monsters are after Langrisser, too...
+008.5.070 GYAGIIII!
+008.5.071 GISYAAAAA!
+008.5.072 What are those monsters?! Are they on the enemy's side?
+008.5.073 What's going on?!
+008.5.074 What?! Why are these things here?!
+008.5.075 What good will panicking do?!||Crush them along with that lot from Baldea!
+009.5.011 Crush them!
+009.5.000 That's an ironclad defense...
+009.5.001 My prince, if this battle drags on, enemy reinforcements will arrive.
+009.5.002 All right, we launch our final assault.||This time, we finish it!
+009.5.003 The enemy is attacking again!
+009.5.004 Hmph! They never learn, do they?
+009.5.005 I'll teach them well that it's useless, no matter how often they try!
+009.5.006 The enemy seems to be waiting for reinforcements.
+009.5.007 Then we'd better be careful.
+009.5.008 Wh-what?!
+009.5.009 <2>, enemy reinforcements!
+009.5.010 Don't panic!||We have to take the castle, fast!
+009.5.012 Reinforcements!||Reinforcements are coming!
+009.5.013 Ohh, at last! Good, now we strike back!
+009.5.014 We'll take the castle before the enemy reinforcements get here!
+009.5.015 Let's go!
+009.5.016 We were so close to Dalsis Castle...
+009.5.017 This is Valk Castle, famed as impregnable. How conceited of you to think you could take it! Ha ha ha!
+009.5.018 Don't take me lightly just because I'm a woman!
+009.5.021 Damn!||They got my shoulder!||Take care of the rest!
+009.5.024 Outta my way!
+009.5.025 Damn!||You're not half bad!
+009.5.026 I will not let you interfere!
+009.5.027 Ah, I can't fight any more!
+009.5.028 There!
+009.5.029 Is this the end...?
+009.5.030 Die!
+009.5.032 I'll feed you to the fish!
+009.5.034 Your advance ends here!
+009.5.035 Damn!||Gehuh!
+009.5.036 Oh no, they're breaking through the gate!
+009.5.037 Kh, you're good! But you won't get through here!
+009.5.038 I'll give you something to remember!
+009.5.039 Now die!
+009.5.040 Next time we meet, you won't get off so lightly!
+009.5.041 I'll drown you in blood!
+009.5.042 You've done well to come this far.||But this is the end!
+009.5.043 It seems God has forsaken me...
+009.5.044 Argh!||Aren't those reinforcements here yet?!
+009.5.045 Valk Castle will never be yours!
+009.5.046 Lord <9:13>, I'll atone with my death...||Gufh!
+009.5.047 What foolishness...
+009.5.048 The last of the soldiers are running away.
+009.5.049 We can let them go.
+009.5.050 <2>!||There's someone here who wants to see you.
+009.5.051 It has been a long time, my prince.
+009.5.053 Let me fight alongside you.||Or would I only slow you down?
+009.5.054 Not at all. You'll be a great help.
+009.5.055 Dalsis Castle lies before us at last.
+009.5.056 Yes.||We leave as soon as we're ready.
+009.5.057 By the way, I came across this a little while ago.
+009.5.058 That is a Wand.||It will be useful. Let us take it with us.
+009.5.059 Obtained a Wand!
+009.5.060 My prince!||We're ready to leave!
+009.5.061 Good. We march straight on to Dalsis Castle!
+009.5.062 Those Baldeans are getting too full of themselves!
+009.5.063 Make way for <9:28>!||Move, move, mooove!
+009.5.064 How dare you do that to my earth dragon!||I won't forget this!
+009.5.065 You must want to die!||I'll trample you flat!
+009.5.066 How could I...||be so careless?!
+010.5.000 This is the castle of Emperor <9:13>... Twin Castle!
+010.5.011 Nonsense! I'll finish off these things first, then deal with you at my leisure.||Just you wait!
+010.5.001 <9:13> must be at the top of this castle.
+010.5.002 Good. Emperor <9:13> is the only one we want!||Ignore the small fry and follow me!
+010.5.003 So that's the boy they call <2>?||The coward who left his friends behind and ran away alone when we took Baldea Castle?||Heh heh heh...
+010.5.004 My prince, I cannot forgive that man.||Allow me to teach him some manners!
+010.5.005 You were lucky enough to live. Do you want to throw that away?||Then this time I'll finish you off!
+010.5.006 Tch! I'm too late!||<2>, I won't let you do any more. This time, we settle this!
+010.5.007 KISYAAAA!
+010.5.008 ?! Monsters again?!
+010.5.009 Impossible!||Why would these things attack this castle?!
+010.5.010 <9:7>! Don't you see that something is very wrong?!
+010.5.012 There is a strange object flying in the sky above. As you watch it for a while, something falls from it.||Obtained a Rune Stone!
+010.5.014 You fools!||Heh heh heh...
+010.5.015 Will I fall before I even get to fight <9:13>...?
+010.5.016 We're going to get to <9:13>, no matter what!
+010.5.017 Kh!
+010.5.019 Damn!||Take care of the rest!
+010.5.022 You bastard!
+010.5.023 Damn it all!||Are we losing to this lot?!
+010.5.024 I shall fight to my heart's content.
+010.5.025 I cannot fight any more.||I'm falling back!
+010.5.027 It's no good!
+010.5.029 How shameful, to be beaten in a place like this...
+010.5.030 Whoa there. Nobody gets past here!
+010.5.031 Lord <9:13>! Help meee!||Gufh!
+010.5.032 I'll teach you to respect the power of magic!
+010.5.033 Ahh...||The sky is so high...
+010.5.034 The likes of you could never beat me!
+010.5.035 Kh, very well.||I'll be waiting for you up above, you brats of Baldea!
+010.5.036 Burn, burn!
+010.5.037 Gyaaah!
+010.5.038 The toll here is steep!
+010.5.039 Impressive, warriors of Baldea. I'm utterly defeated...
+010.5.040 GYSHEEEE!
+010.5.043 You're no match for me!||Die!
+010.5.045 <9:7>, withdraw from here!||You can't fight with those wounds!
+010.5.046 Are you showing me mercy?!
+010.5.047 I have no wish to fight needlessly.||All we want is to defeat <9:13> and take back Langrisser!
+010.5.048 Do you really believe you can beat His Majesty?!
+010.5.049 There can be no peace unless we take back Langrisser.||Those monsters are rampaging because Langrisser's seal was broken!
+010.5.050 ... I can't believe that.
+010.5.051 Captain! Are you all right?!||This way! Hurry!
+010.5.052 ...
+010.5.053 Captain!
+010.5.054 Listen, and remember this. Without power, there can be no peace.||And Langrisser is that power!||His Majesty wanted power to put an end to war.||He rose up for a noble cause.||He will never lose to the likes of you! Farewell!
+010.5.055 <9:7>...
+010.5.056 <9:13> is on the top floor!||We're taking back Langrisser!
+010.5.057 The time has come for our final battle with <9:13>.
+010.5.058 For all our friends who died because of him, we can't afford to lose.
+010.5.059 Come, let us hurry!
+010.5.060 <2>, there are two entrances!!
+010.5.061 All right. We'll split up and storm our way to the top floor, where <9:13> is!
+010.5.062 W-wait! Are you running away, you cowards?!
+011.5.000 Where are we...?
+011.5.001 So you're the brats from Baldea...
+011.5.002 Are you <9:13>?!
+011.5.003 Too bad.||You'll never get to meet Lord <9:13>.||Because your lives end here!
+011.5.004 Don't make me laugh! Bring it on!
+011.5.005 I'll show no mercy this time!
+011.5.006 Kh! You never give up!
+011.5.007 So the brats of Baldea have come.||Let me enjoy watching you fight.
+011.5.008 Just wait, <9:13>!||I swear I'll defeat you!
+011.5.009 In the end, you were never strong enough to defeat me. Fwa ha ha ha...
+011.5.010 Is this the limit of my strength...?
+011.5.011 This is for King <9:10> and <9:9>!
+011.5.015 Damn! They got my arm! I leave the rest to you!
+011.5.018 You're not getting away!
+011.5.019 Tch!||Losing to this lot? How pathetic.
+011.5.020 <9:13> must atone for the crime of reviving that evil!
+011.5.021 You will let us through to <9:13>.
+011.5.023 We've come this far. We can't lose now!
+011.5.026 Guh!
+011.5.027 I can't let you beat me!
+011.5.029 You die here!
+011.5.030 I won't let you go any further! Any... G-gufh!
+011.5.031 Beat me if you can!
+011.5.032 Impossible... that I... Ugh!
+011.5.033 Is <9:13> in here?!||<9:13>!||We're taking Langrisser back!
+011.5.034 Ho, the brat from Baldea.
+011.5.035 Do you have any idea what you've done?!
+011.5.036 Heh! Nonsense!||Might is justice. Those with power rule the world!
+011.5.037 It's thinking like that which revived the evil, and it will lead the world to ruin!
+011.5.038 How noisy you are! Once I defeat you people, the world will be mine!
+011.5.039 This time I'll slaughter you all!
+011.5.040 I should have chased that boy down and killed him back then...||Lord <9:13>, please avenge me...
+011.5.041 I will avenge my pupils!
+011.5.042 I'm coming to join you all...||Wait for me...
+011.5.044 Th-this can't be happening...||Gwaaah!
+011.5.046 I'll praise you for getting this far.||But you can't defeat me!
+011.5.047 Obtained Langrisser!
+011.5.048 Obtained a Masaya Sword!
+012.5.000 Why are there so many statues in this town?
+012.5.001 ?! Something's coming from both sides!
+012.5.002 Ah! Those are basilisks!
+012.5.003 What?!||Then these statues are people who were turned to stone?!
+012.5.004 At this rate, we'll be turned to stone, too.
+012.5.005 If only we had something that could undo the petrification...
+012.5.006 This mirror...?||Whoa! It lit up!
+012.5.007 What is this mirror...?||The mirror... the mirror is glowing?!
+012.5.008 I can... I can move again!
+012.5.009 The petrification is gone?!||All forces, charge! Scatter those lizards!
+012.5.010 <9:7>!||What are you doing here?!
+012.5.011 We'll talk later!||First, we get rid of those damned lizards!
+012.5.012 All right.||Let's go, everyone!
+012.5.013 We'll drive out every last one of them!
+012.5.014 Are we going to lose to mere monsters...?
+012.5.015 Take that!
+012.5.016 I can't fight any more.||Take care of the rest!
+012.5.017 Why, you!
+012.5.018 Damn!||They got my leg! I leave the rest to you!
+012.5.019 Everyone, be careful not to get turned to stone!
+012.5.020 <9:2>, are you all right?!
+012.5.021 Yes!||I'll fall back for a while!
+012.5.022 You damned monsters! Drop dead!
+012.5.023 I'm falling back for now!||Sorry!
+012.5.024 Someone seems to be controlling those monsters.
+012.5.025 You will not escape!
+012.5.026 I can fight no more.||I will fall back for now.
+012.5.027 Oh no!
+012.5.028 I let my guard down...
+012.5.030 Kuh...||I leave the rest to you!
+012.5.031 How dare you do that to me!||I won't forgive you!
+012.5.032 <9:7>, are you all right?!
+012.5.033 This is nothing!
+012.5.034 Leave the rest to us!
+012.5.035 I owe you!
+012.5.038 We finally beat them...||<9:7>, as you promised, will you tell us what's going on?
+012.5.039 We finally beat them...
+012.5.041 The petrification is gone?!
+012.5.044 PUSYA!
+012.5.046 GAEEEN!
+012.5.047 GUGAAAA!
+012.5.048 GOOON!
+012.5.051 After I escaped from Dalsis, the monsters hunted me, and I was caught here.||The monsters have been growing stronger lately.||At this rate, people will suffer everywhere.
+012.5.052 ...||It's all because Langrisser's seal was broken, and the evil has awakened.
+012.5.053 So it seems the story of that sword sealing away an evil was true.||Under the circumstances, I'll help you.||But only until we've beaten them.||After that, I will settle things with you!
+012.5.054 I hope we both live that long.
+012.5.055 Heh, so do I.||Don't die, <2>.
+012.5.056 You either, <9:7>.

@@ -1,0 +1,30 @@
+081.5.013 If we don't hurry, Shind-O and the others'll get here!
+081.5.014 K-izumi. Is it far to the pub?
+081.5.016 Something's fishy here.
+081.5.017 A-a-anyway, let's cross this bridge, and think about it on the other side.
+081.5.018 ...I knew it.
+081.5.019 Hi-D, sir! The imperial army is here!
+081.5.023 We can still make it. Hurry, everyone!||F-no and his bunch are after Langrisser, too! There's no time to go around! We cross that bridge at a run!
+081.5.024 There are fewer enemies than you'd think. Let's scatter them before they bring down the bridge.
+081.5.026 Here they come! Hold them off!
+081.5.027 ... Stopping our breakthrough? Give us a break... through...
+081.5.028 ...||...I'm going home.
+081.5.029 Hi-D, sir...!?
+081.5.030 I can't take this!||I'm going home!
+081.5.031 You idiot!||Now the enemy's gone home! What are you going to do about it, Shind-O?!
+081.5.032 I don't believe in pointless conflict.
+081.5.033 What about the experience points? The experience points!?
+081.5.034 Oh? Is it over already?
+081.5.035 Hiya, Big Sis <9:14>!
+081.5.036 ... Oh, well, it can't be helped.||Anyway, I'm taking my share of the experience points.
+081.5.038 Then let's go on to the next one.
+081.5.000 Honestly, that Shind-O is just hopeless!
+081.5.001 Hi-D, you shouldn't speak ill of people so much.||Well, with Shind-O, what's done can't be un-Shind-One, you could say.
+081.5.002 ... ...
+081.5.003 It seems that my highly refined joke has gone over your heads.
+081.5.004 ...||It's no use complaining about what's past.||Right now, we should be thinking of how to protect Langrisser from the Empire.
+081.5.006 Don't be so angry!||They're too crazy about drinking to care about Langrisser. I'm sure it'll be all right.
+081.5.007 Still, this is a problem.||If the Empire finds out where Baldea is...
+081.5.008 Hi-D!?
+081.5.009 I just remembered something I've got to do. I'm off to Lylim.
+081.5.010 That's Hi-D for you. What a Hi-D-ous guy. ...Just kidding!

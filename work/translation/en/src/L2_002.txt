@@ -1,0 +1,220 @@
+002.5.000 Did you all sleep well last night?
+002.5.001 Yeah. I slept like a log.
+002.5.002 Sorry for making you put me up, too.
+002.5.003 Please leave Lady <9:1> to us.||Even the imperial army would surely never attack this holy temple.
+002.5.004 Huh?||Father, where'd all the cleric warriors go? I don't see them anywhere.
+002.5.005 A pack of monsters attacked a nearby village, so I have sent them to drive it off.
+002.5.006 Please take good care of <9:1>.||But why is the Empire after her? Does it have something to do with <9:1> being a priestess of light?
+002.5.007 ... Well... I'm afraid I couldn't say.
+002.5.008 I think there must be something about <9:1>, enough to make the Blue Dragon Knights move...
+002.5.009 Father! Terrible news! The imperial army!
+002.5.010 What?!
+002.5.011 What business have you in this holy place?
+002.5.012 I'm Captain <9:25>, right-hand man of Lord <9:13>, general of the Flame Dragon Army.||You're gonna hand over the stone tablet in this temple.
+002.5.013 You mean you are after the tablet about the seal on Alhazard?!||Now that I know that, I could never hand it over!
+002.5.014 Then we'll take it by force!
+002.5.015 The old geezer and the men I leave to you, <9:25>.||Leave the young women to me! Uhya hya hya hya...||Oh?
+002.5.017 Why, isn't that the girl the Blue Dragon Knights were looking for?||How perfect! Let's take that girl along while we're at it.||Uhya hya hya hya...
+002.5.018 Things have gotten serious.||<9:25> is a master of arms. Even in the Flame Dragon Army, they call him General <9:13>'s right hand.||<9:26> belongs to the Black Dragon Mages, a corps made up of first-rate sorcerers.||I think we can assume they're both tough opponents.
+002.5.019 <9:1>! You stay right where you are!
+002.5.021 Let's take 'em in one go, <9:26>!
+002.5.022 I don't care for your calling me by my bare name.||Call me Lord <9:26>. Lord <9:26>!
+002.5.023 In this operation, I'm supposed to be your superior.||If you don't like your bare name, I'll call you "<9:26>, my boy."
+002.5.024 Mukiii! To be made a fool of by this muscle-brained idiot!
+002.5.025 What?! I don't wanna be called an idiot by a madman like you!
+002.5.026 Mukiii!||You infuriating man! You infuriating man! You infuriating man! You infuriating man!
+002.5.027 They don't seem to get along at all, do they?
+002.5.028 Argh, this is a waste of time! Forget about him and attack, now!
+002.5.029 It looks like the enemy has dark elves.||They attack from a distance, so be careful!
+002.5.030 Elves have weak defense, don't they?
+002.5.031 Yes. So if you attack them directly, you can beat them right away.
+002.5.032 But elves don't hit that hard, either, do they?
+002.5.033 That's right. I think a unit with high defense can fight them safely.
+002.5.034 I see... So if we just watch out for their ranged attacks, they're not that scary.
+002.5.035 You know so much, <9:5>.
+002.5.036 My father taught me tactics until I was sick of them.
+002.5.037 Man, you guys just don't give up!
+002.5.038 Ee hee hee! I shall take that as a compliment!
+002.5.039 You really are as creepy as you look.
+002.5.040 Mukiiii!
+002.5.041 They're tougher than they look.||If we don't stay sharp, we'll be the ones to fall!
+002.5.042 Too late to notice that now!
+002.5.043 Mukiii! Why are you dawdling with opponents like these?!||<9:25>! Charge, and let us finish this in one go!
+002.5.044 You're a hothead, aren't you? You can't take the enemy lightly just because there're few of 'em.||And I'm in command of this unit. I won't have you acting on your own!
+002.5.045 Mukiii!||You infuriating man! You infuriating man! You infuriating man! You infuriating man!||As if I'd take orders from you!
+002.5.046 ...Sheesh, I can't bear to watch!
+002.5.047 What?! I don't need to hear that from you!
+002.5.048 Then how about this. You try commanding me. I'm a mercenary by trade, after all.||I'll see for myself whether you've really got what it takes to lead! Well, what'll it be?
+002.5.049 ...Interesting! I'll show you how we fight!
+002.5.050 That so? Then give me my orders, right now!
+002.5.051 <9:10> has joined you!
+002.5.052 Everyone, be careful.||Kalxath has fought the imperial army many times and won, but those wins were never easy.
+002.5.053 Big trouble, <2>!||There're Imperials lying in ambush!
+002.5.054 Ha ha ha! That's the art of war for you! The tablet's ours!
+002.5.055 Everyone! Don't let the imperial army into the temple!
+002.5.056 All right, I'll do my best, too!
+002.5.057 An ambush! Everyone! Don't let the imperial army into the temple!
+002.5.058 Walking through the forest, you come out into a small open space.||In the middle, there is a spot where sunlight falls through the leaves, as if it were pointing at something.
+002.5.061 Mukikikiki!||I shall remember your faces!
+002.5.062 Out of my way!
+002.5.063 Kh... It wasn't supposed to be this way...
+002.5.064 Don't underestimate me!
+002.5.065 Ow! I'm done for... Sorry, <2>.
+002.5.066 I can fight as well as anyone! I'll show you!
+002.5.067 I'm sorry. I'm pulling out for now.
+002.5.068 Eeek!
+002.5.069 Ahh... <2>...
+002.5.070 I never thought it would come to this...
+002.5.071 Now, girl! Kill that man!
+002.5.072 Stop! It's me! Don't you know me?!
+002.5.073 Uhya hya! It's no use. Why don't you give up and fight?!
+002.5.074 Die!
+002.5.076 Uhya hya hya! She's dead, she's dead! She's DEEEAD!!
+002.5.077 Oh no! The priestess of light...!
+002.5.078 I never thought it would come to this...||<9:1>... Aaaaaagh!
+002.5.079 Though she had been under a spell, <9:1> died at the hands of her own friends...||With the death of <9:1>, the seal on the demon sword Alhazard could never be broken again.||Unable to gain the power of the demon sword, the Rayguard Empire was forced to mobilize all its troops, and after a long war, it was defeated.||Even now, countries that dream of unifying the continent come one after another, and the order of the world remains lost.||After a long age, this continent would come to be called the cursed land...
+002.5.080 Ugh...||Huh?! I... I was under a spell... and to everyone, I... I'm... so sorry...
+002.5.081 Hyaa hya hya hya! I feel simply wonderful.||I really must thank you all.
+002.5.082 Kh! Should we have taken that man down first...?
+002.5.083 What the hell, they're all small fry.||Well, I owe you for the night's lodging. It's a pain, but I guess I'll lend a hand...
+002.5.084 If it's such a pain, you don't have to help us.||Stay there and watch how we fight!
+002.5.085 Interesting! Then I'll stand here and see how good you are.
+002.5.086 Well, what are you gonna do, <2>?
+002.5.087 Uwoooooh!
+002.5.088 ...You idiot! You got me beaten!
+002.5.089 Is this all the strength I've got...?
+002.5.090 <9:3> of Kalxath, here I come!
+002.5.091 ...<9:3>...? I feel like we've met somewhere before.
+002.5.092 ...It looks like the battle is nearly decided.||I'll guard one of the temple entrances for you. But I leave that <9:1> girl to you!
+002.5.093 Yeah, thanks.
+002.5.094 Hey, what should I do?
+002.5.095 Guard the right entrance.
+002.5.096 Guard the left entrance.
+002.5.097 Stay where you are.
+002.5.098 Would you guard the right entrance?
+002.5.099 Sure.
+002.5.100 Would you guard the left entrance?
+002.5.101 Got it.
+002.5.102 Stay there and take the center entrance.
+002.5.103 I understand.
+002.5.104 I won't let the imperial army do as it pleases!
+002.5.105 I guess I got a little carried away... Let me rest for a bit.
+002.5.106 Priestesses, take shelter deep inside the temple!
+002.5.107 Yes, Father!
+002.5.108 Oh... God...
+002.5.109 Father!
+002.5.110 <9:1>! It may sound cold, but there's no time to grieve! More are coming!
+002.5.111 Y-yes...
+002.5.112 Ahh, Lady <9:69>...
+002.5.114 Heh heh heh... There's nothing like nice warm blood, is there?
+002.5.115 I show no mercy to anyone who gets in my way!
+002.5.116 I'll show you what I can do!
+002.5.117 I-impossible! That I should be weaker than these fledglings...||Damn you, I won't forget this!
+002.5.118 Mukiki...||Dear me, I very nearly lost my composure.||Let me try out on the girl the amusing magic item Lord <9:15> gave me!
+002.5.119 O spirits that rule the heart...
+002.5.120 Mukiki? ...I forget the rest, but never mind.||Levilla, Tol, Leketheta!
+002.5.121 Ugh! M-my head...
+002.5.122 <9:1>! Are you all right?!
+002.5.123 Now, girl! Start by giving that man a bloodbath!
+002.5.124 ...
+002.5.125 It seems the spell didn't quite take full effect.||Well, I suppose it'll do.
+002.5.126 Hah! Can't even cast a spell right. Pathetic.
+002.5.127 Mukiii! I needn't hear that from a muscle-brained idiot!
+002.5.128 Then I'd like you to do a slightly more decent job, <9:26>, my boy.
+002.5.129 Mukikiki! ...Well, never mind.||But I think you had better watch your back, Captain <9:25>. Hee hee hee!
+002.5.130 What's wrong?! Snap out of it, <9:1>!
+002.5.131 It's no good...||It looks like his spell has robbed her of her senses. What should we do...?
+002.5.132 That man... <9:26>! Defeat him!||Then I think <9:1> will come back to herself, too.
+002.5.133 Got it! We just have to beat <9:26>!
+002.5.134 Uhya hya hya hya! You intend to fight me?||If you want to be zombies that badly, I'll grant your wish right away.
+002.5.135 Kiiii! Raising a hand against me calls for punishment!!
+002.5.136 Savor my power to the full!
+002.5.137 Mukikiii! How dare you wound me!!||I'll make you regret this one day!
+002.5.138 Ugh...||Huh?! Wh-what was I...?
+002.5.139 You've come to. We wounded <9:26>, so he must have lost his concentration on the spell.
+002.5.140 I'm sorry, <2>.
+002.5.141 I-impossible...
+002.5.142 Gwoogh!
+002.5.143 Uhya hya! I'll kill every last one of you.
+002.5.144 Die!
+002.5.145 They completely... g-got me...
+002.5.146 I messed up! Captain <9:25>, I'm sorry...
+002.5.147 Heh heh heh... Here we go!
+002.5.148 Heh heh heh... Die!
+002.5.149 I don't wanna die yet...
+002.5.150 Curses...
+002.5.151 Blood... there's blood...
+002.5.152 Mukkiiiiiiii!
+002.5.153 Pathetic! Pathetic! Pathetic!||All forces! We're retreating for now!
+002.5.154 Hmm, you're not bad! Then I'll show you my power!||All forces, charge!
+002.5.155 Mukiiii! You're too slow! Too slow! Too slow!||With a fool of a <9:32> like you, we'll lose even the battles we could have won. Really...
+002.5.156 Oh no! They're after <9:1>! We have to hurry and help her!
+002.5.157 Hmph! Not bad at all! Not as good as me, though!
+002.5.158 Ho, you're pretty good.
+002.5.160 Hyaa hya hya hya! What an amusing show. Keep on fighting just like that.
+002.5.161 Hyaa hya hya hya! Naive! You are far too naive.||To defy the imperial army, to defy me, with so little strength!
+002.5.162 Ha ha ha! You're still too soft! You took the Flame Dragon Army lightly!
+002.5.163 Uhya hya! Go on a nice big rampage!||Teach them well how foolish it is to resist us!
+002.5.164 Now! We're going in!
+002.5.159 So she's the one the Empire is after?||Let me see... Then I think she'd be safe at Kalxath Castle, just up ahead.
+002.5.165 Kalxath Castle, huh...?
+002.5.166 It's true, Kalxath might be able to protect <9:1>.
+002.5.167 That's right. Kalxath has lots of strong soldiers besides me.
+002.5.168 Found you, imperial army! I thought something was off around here, and there you are!||Now that I'm here, you won't have things your own way!
+002.5.169 Ukiki! Young lady, be good and run along home.||Then you won't have to throw your young life away.
+002.5.170 Hya hya hya!
+002.5.171 Wh-what's with you, you pervert sorcerer?! You've got a dangerous look in your eyes.
+002.5.172 Hmm. On that point, I agree.
+002.5.173 Mukiii!
+002.5.174 Uh-oh, some weird girl's shown up.
+002.5.175 How rude! And here I was going to help you.
+002.5.176 ...Oh? Hey, you're pretty good-looking.
+002.5.177 Maybe I'll try a little harder, just for you?
+002.5.178 Whaaat?! You mean me? Aw, you're making me blush...
+002.5.179 Are you stupid?! Who'd do it for somebody like you?!
+002.5.180 Tch! You don't have to put it like that.
+002.5.181 ...||A-anyway, thanks for the help.
+002.5.182 Heh heh. You're all red. That's so cute!
+002.5.183 Oh no! We couldn't protect them...
+002.5.184 It looks like it's over.
+002.5.185 Thank you, you saved us. I'm <2>. And you?
+002.5.186 I'm <9:3>. Nice to meet you.||We of Kalxath have formed an anti-Empire league with the countries nearby. I came because I heard there were imperial soldiers in the area.||But for the Empire to attack even the Temple of Light... What in the world are they thinking?
+002.5.187 Ow, ow, ow...
+002.5.188 Are you all right? Um...
+002.5.189 I'm <9:3>. How embarrassing, getting beaten like that...||We of Kalxath have formed an anti-Empire league with the countries nearby. I came because I heard there were imperial soldiers in the area.||But for the Empire to attack even the Temple of Light... What in the world are they thinking?
+002.5.190 <9:26> controlled me, and I attacked you, <2>...||If you had died, <2>...||I... I'd have...
+002.5.191 No, as long as everyone's safe, that's what matters.||And... a smile suits a girl best.||So won't you stop crying?
+002.5.192 ...Thank you.||I'm always causing you trouble, <2>. I'm truly sorry...||But I'll try to cheer up now. So don't worry about me...
+002.5.193 Yeah. Cheer up soon.
+002.5.195 I'm sorry. I almost attacked you all...
+002.5.196 It's not your fault, <9:1>. It was all because of <9:26>'s spell.
+002.5.197 Thank you... for being so kind...
+002.5.198 Oh, that's right. What shall we do about <9:1>?
+002.5.199 In the end, even the Great Temple of Light was no good...
+002.5.200 What should we do now?||It seems the Temple of Light can't look after her...
+002.5.201 Right. That may be a good idea.
+002.5.202 <2>... Um...
+002.5.203 Hm? What is it, <9:1>?
+002.5.204 Please, let me fight, too!
+002.5.205 No way! Fighting's too dangerous for a girl!
+002.5.206 I can't bear it any longer. Because of me... um...||...everyone keeps getting hurt.
+002.5.207 Let her. Or aren't you confident you can protect her?
+002.5.209 ...All right. But you must never push yourself. Okay?
+002.5.210 Thank you, <2>!
+002.5.211 <9:1> has joined you!
+002.5.212 You're pretty good! And I like that manly streak of yours, too!
+002.5.213 Thanks. I'm glad to hear it.
+002.5.214 I've got a feeling you're gonna do something big.||I'll stick with you for a while. I don't think I'd ever get bored.||Good to have you with me, <2>!
+002.5.215 Likewise. A strong friend like you is more than welcome, <9:10>.
+002.5.216 Sheesh! For all your big talk, you're hopeless!||You've got the makings of something good, and you're wasting it all!
+002.5.218 I've got a feeling you're gonna do something big.||Besides, it looks like there'd be money in sticking with you.||But not the way you are now. You're nowhere near good enough! I'm gonna drill you hard!||<2>! I'll make a real commander out of you!||So live up to my hopes. Don't worry, I'll make you a man who can earn a fortune!
+002.5.219 ...
+002.5.220 Well then, let's hurry to Kalxath. I'll show you the way!
+002.5.221 <9:3> has joined you!
+002.5.222 I'm sure everyone will be happy to have you.
+002.5.223 Please wait! At least let us thank you for saving us...
+002.5.224 This temple was saved thanks to all of you.||No one will be punished for giving you a little thank-you.
+002.5.225 Please take this Cross.||May good fortune always be with you on your way...
+002.5.226 Obtained a Cross!
+002.5.227 There's nothing else we can do, but please, at least let us pray for your safe journey.
+002.5.228 All right! Let's go, everyone!

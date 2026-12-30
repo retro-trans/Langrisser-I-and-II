@@ -1,0 +1,83 @@
+071.5.000 This cave... I can feel people in here...!
+071.5.047 Ding dong...||You're pretty good!!
+071.5.050 Then here's a question!||It's a music question. Name the following piece.
+071.5.051 Requiem
+071.5.052 Big Brother
+071.5.053 Hubba Hubba with <9:1>
+071.5.054 Bzzzt.||Why don't you get it?
+071.5.055 Correct!
+071.5.056 Bzzzt. What a weirdo...
+071.5.057 Bye-byeee!
+071.5.058 Now, here'sh a question!||Where is Masaya located?
+071.5.059 Nakameguro
+071.5.060 West Shinjuku
+071.5.061 East Shinjuku
+071.5.062 Bzzzt. Take a look at the package!
+071.5.063 Ding dong! You looked at the package!
+071.5.064 Bzzzt. Mmm, so close!
+071.5.065 Ahh...
+071.5.066 Here'sh a question!||In the SFC game "Hashiriya Tamashii," what's the name of the character with the beard?
+071.5.001 Everyone! Welcome to the hidden stage!
+071.5.002 It's time for the Masayan Quiz!||I'm your quizmaster, Kanio.||How are you liking Der Langrisser?||When you've finished playing, please be sure to fill in the questionnaire card.||You don't have to write what you thought of this stage, though.
+071.5.003 Who in the world is he talking to?||What a weirdo.
+071.5.004 For various reasons, we couldn't spend much time on this hidden stage.||We're making it in a hurry, so it might not work properly.||If it doesn't work, sorry.
+071.5.005 Umm, now I'll explain the rules.||Please challenge the units placed on this map to battle.||Before the battle starts, each commander will give you a quiz question.||If you answer correctly, you'll have a normal battle.||If you get it wrong, the unit will retreat.||You clear the stage when you beat Ukkie, who is the victory condition.||If you get all the questions right, there's a little present for you.||Now, everyone, do your best!
+071.5.006 Oh. So we just have to attack all of them.
+071.5.007 I can't help feeling this is a waste of time...
+071.5.008 ...||It looks like it was pointless to come.
+071.5.009 Anyway, now that we've come into this cave, it can't be helped.||Let's go, everyone!
+071.5.017 They got me.
+071.5.018 Here's a question! Now, who am I?
+071.5.019 Ukkie
+071.5.020 Uukki
+071.5.021 Ukiki
+071.5.022 That's right, ook.||Now we'll settle it by force, ook.
+071.5.023 Hauaah!
+071.5.024 Here's a question! Now, who am I?
+071.5.025 Akitarn
+071.5.026 Arkitan
+071.5.027 Akikurn
+071.5.028 That's riiight.||Then, attack mode on!
+071.5.029 Wrong. Farewell!
+071.5.031 Op.
+071.5.032 Here's a question!||But I've got no material. So there isn't one.
+071.5.033 Noooooo!
+071.5.034 Now, a question! What comes after "Assault Suites"?
+071.5.035 What's that?
+071.5.036 Valken
+071.5.037 Valkem
+071.5.038 C-correct...||I'd expect no less of you, to see that it isn't "Assault Suites," but "Assault Suits."||Now, let's settle it with swords!
+071.5.039 Wrong.||Let me tell you, you really are wrong. It's not a bug!||Try reading the question carefully. Then, farewell!
+071.5.040 Wrong...||Farewell!
+071.5.041 Gueeeeeh!
+071.5.042 Then here's a question!||What goes with "big brother"?
+071.5.043 Protein
+071.5.044 The flesh
+071.5.045 Posing
+071.5.067 <9:38>
+071.5.068 <9:40>
+071.5.069 <9:39>
+071.5.070 Bzzzt. Goodbye!
+071.5.071 Ding dong! You really know your stuff!
+071.5.074 Here'sh a question!||What's the catchphrase of this game, Der Langrisser?
+071.5.075 Now It's On SFC
+071.5.076 The Title of "Der"
+071.5.077 Running Wild on SFC
+071.5.078 Bzzzt. Look it up in the ads!
+071.5.079 Ding dong. Did you see the TV commercial?
+071.5.080 Bzzzt. As if it'd be that!
+071.5.081 Oh, no...
+071.5.082 Here'sh a question!||Which floor of the KF Building is Masaya on?
+071.5.083 2F
+071.5.084 3F
+071.5.085 4F
+071.5.086 Bzzzt.
+071.5.088 Ding dong! What sharp intuition!
+071.5.089 Now I'll announce the results, ook.
+071.5.090 Congratulations. You got a perfect score, so you can have this.
+071.5.091 Got a Necklace!
+071.5.092 You got a perfect score, but we're out of prizes.
+071.5.093 You've still got a way to go. You got one wrong, so no prize for you, ook.
+071.5.094 There's still a long way to go.||Now, do your best, ook.
+071.5.095 N-now, let's pull ourselves together and get going...
+071.5.096 Wrong. But I feel sorry for you, so I'll fight you anyway.

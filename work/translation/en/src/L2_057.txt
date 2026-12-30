@@ -1,0 +1,81 @@
+057.5.012 Lord <9:37>, it's terrible! Monsters have surrounded the manor!||A-and <2> is with them!
+057.5.013 What!? What is going on? Weren't they fighting the Empire...?
+057.5.014 A-anyway! Get the soldiers to their posts! Hurry!
+057.5.016 <9:37>! We have business in Kalxath. Let us through here!
+057.5.017 I refuse! I cannot let monsters into my domain!
+057.5.018 I didn't want a pointless fight, but it looks like we'll have to use force!
+057.5.019 I misjudged you! Not only have you betrayed Princess <9:3>, you've even joined hands with monsters!||We of Salrath will stop your march, by force if we must!
+057.5.020 You fool... If you surrender quietly, I'll at least spare your life.
+057.5.022 Don't worry. The castle of Salrath won't fall to enemies like these!||Think back carefully on the tactics I taught you.
+057.5.023 It's only a small manor, but they've got a lot of soldiers.
+057.5.024 This is probably everything they have. Salrath has no strength to spare beyond this.||It's a question of how fast we can get through, without losing men.
+057.5.025 A long fight would be bad for us.||If the battle drags on, Kalxath will find out that we're invading.||If that happens, they'll be ready to meet us before we can attack.
+057.5.026 With the forces we have, we can't take Kalxath once it's fully prepared.
+057.5.027 I know that. But we can't avoid going through here.||If we go the long way around, that'll give Kalxath time, too.
+057.5.028 You just have to make good use of my magic!||Then the fight will get easier.
+057.5.029 All right. <9:4>, you support the attack units!
+057.5.030 As things stand, the defenders have the advantage.||<9:5>, watch for your chance, and escape from here!
+057.5.031 Then we'll make an opening for Lord <9:5> to escape.
+057.5.032 I'm counting on you.
+057.5.034 I'll say it just once more. Won't you surrender?
+057.5.035 Why must we surrender?||People who borrow the hands of demons can never create peace!
+057.5.036 I can't trust anyone who would borrow the hands of monsters!||And I'll uphold my father's will to the very end!
+057.5.037 Going out of your way to choose death... What fools you are.
+057.5.038 <9:5>!||The enemy is stronger than I thought. Find an opening, escape, and go to Kalxath Castle.||Then tell them that <2> and the demons are attacking!
+057.5.040 This isn't a matter for us alone.||The fate of everyone living on the continent depends on it.||Do you understand, <9:5>? Don't miss your chance!
+057.5.041 This is bad! Don't let <9:5> get away!||If Kalxath learns that we're coming, our plan fails!
+057.5.042 Damn it! This has gotten troublesome!
+057.5.043 All right, I've broken through!
+057.5.044 Well done, <9:5>!
+057.5.045 Father, please wait for me!||I'll win in Kalxath, no matter what!
+057.5.046 Father, please watch me from heaven.||I'll win in Kalxath, no matter what!
+057.5.070 I won't let you run wild any longer!
+057.5.056 <2>! Why are you with monsters...?
+057.5.057 It doesn't matter who unifies the continent, does it?||Not even if it's me!
+057.5.058 You just don't know when to give up. To think you still don't see how pointless it is to defy us!
+057.5.059 If you give up over every little thing, a dream will always be just a dream.||To make it come true, there are times you have to stake your life and fight.
+057.5.060 The world was... just about to... be...
+057.5.061 You can't win any more, you know!
+057.5.063 You've got some nerve, turning your sword on me!
+057.5.064 Guhh, to think you'd wound me!
+057.5.065 The peace you people talk about is a peace that only suits humans!||I won't accept a world like that!
+057.5.066 You human! How dare you!
+057.5.067 DIE, HUMANS!
+057.5.068 GUZEEE!
+057.5.069 GYAAAA!
+057.5.071 I can't fall until <9:5> has gotten away safely!
+057.5.072 Ungh! Is this as far as I go?! Forgive me, <9:5>...||I was never able to do a thing for you as a father...
+057.5.074 I was always making you study chivalry and tactics...||You must have wanted to play, and do all kinds of things, like any other child...
+057.5.078 Ungh! Is this as far as I go?! ...<9:5>. I leave... I leave the rest to you!
+057.5.079 ...Father! I'll get to Kalxath, no matter what. Please watch over me from heaven.
+057.5.080 So this is the end of my Salrath...||Forgive me... <9:5>... ...Avenge... us...
+057.5.081 Now, <9:5>! Go to Kalxath!
+057.5.082 Yes, sir! ...Father, please be safe.
+057.5.083 I will. I'm counting on you...
+057.5.091 <9:5>!!||I have never, not even once, thought of you as someone else's child.||Even if we weren't tied by blood, you were a son I was proud of. And now... And now you...||Curse youuu! You monster! I'll never forgive you!
+057.5.092 Uhh... Kh!||...<2>, why did you... join hands... with the forces of darkness...?
+057.5.093 I use whatever I can use. That's all.||And once I've unified the continent, there'll be no more pointless wars.
+057.5.094 The darkness is... dangerous... Someday, you... too...
+057.5.095 I'll protect Lord <9:37> and Lord <9:5>!
+057.5.096 I'll protect Lord <9:5>, at the very least!
+057.5.098 This is where you die!
+057.5.099 Ugh, gwahh! So this is as far as I go, too...
+057.5.100 How could this be...?
+057.5.101 Your... your lordship!
+057.5.102 Uwoooh! It's all over now!
+057.5.103 I couldn't... protect Lord <9:5>...
+057.5.104 M-my mission is...
+057.5.105 Raaah! Die!
+057.5.106 They got me...
+057.5.107 I'm sorry, everyone!
+057.5.108 Not bad! But I won't let you get to the back gate!
+057.5.109 Phew, we did it!
+057.5.110 I'm worn out. That was pretty hard.
+057.5.111 If you give up over something like this, we'll never take Kalxath Castle.||That's the only country that can stand up to the Empire, you know.
+057.5.112 And <9:1> and the others are there, too...
+057.5.113 Now that Salrath has fallen, there's nothing between us and Kalxath!
+057.5.114 Let's keep going, just like this!
+057.5.115 We're heading straight for Kalxath!
+057.5.116 Damn it! We let him get away!
+057.5.117 Now our plan has failed. We'll never be able to take Kalxath...
+057.5.118 I should have fought more carefully...

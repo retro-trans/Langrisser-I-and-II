@@ -1,0 +1,135 @@
+078.5.011 T-terrible news, Shind-O!
+078.5.001 Hey, woman! If you don't wanna die, answer my question!||Is that the house where the girl called Ishi-D lives?
+078.5.004 K-izumi, sir! I found the girl we're after!
+078.5.005 Mmm, well done!
+078.5.006 Matsu-2! Give him a cushion!
+078.5.007 I wonder about that. (Smirk)||Never mind that, shouldn't we hurry? If this goes on, the lord might show up with his soldiers.
+078.5.008 Piece of cake!
+078.5.009 Hurry, <9:24>. Though this is a stage where Shind-O and the others kill you and we lose anyway.
+078.5.010 ...Uhh, I don't wanna die!
+078.5.012 What's the matter, T-ra?
+078.5.013 This is the stage where the Empire's soldiers attack the edge of the village, isn't it?
+078.5.014 Oh, that's right. We're supposed to fight K-izumi.||Ah. If I remember right, isn't that where your childhood friend lives, T-ra?
+078.5.015 She's not exactly my childhood friend.||Well, I guess we might as well save her.||But you know, even if we are just following the script...
+078.5.016 to call me, the great T-ra, by my name without so much as a "Mr."...||You've gotten pretty high and mighty, haven't you, Shind-O?!
+078.5.017 Now, now, please don't get so angry, squeak.
+078.5.018 !!||That voice! Not that there's any voice acting.
+078.5.019 Hellooo, everyone!
+078.5.020 Huh?
+078.5.021 I can't hear you!||If that's all you've got, Kanio Man will lose to the bad guys!||Now, let's all cheer for Kanio Man in a big, loud voice!
+078.5.022 What is this guy?
+078.5.024 Whew, I was completely off in my own little world there (lol).||To everyone playing this game, nice to meet you, m(__)m.||I'm Kanio, the director. How did you like Langrisser?||If you have any thoughts, that it was fun, that it was boring, or anything else, please write them on the questionnaire card and send it in.||The whole staff has been looking forward to it. For that, we've worked all night, every night, and put up with being broke (rofl) (^^).
+078.5.025 Hey, Kanio! Your line's too long!!||And stop using (^^) and other symbols that only people on dial-up boards understand.
+078.5.026 Oh, what's the harm? This is Super Der Lang, after all.||<5><5><5><5>Oh, I've gotten way off track. Then, one last word.||Kanio is currently looking for a girlfriend (lol).||So if there are any brave ladies out there who wouldn't mind being Kanio's girlfriend,||please write to "I Want to Be Kanio's Girlfriend." Well then, farewell!
+078.5.027 What was with that guy?!
+078.5.028 It's just before mastering, and he's completely lost it.
+078.5.029 Well, anyway, let's get on with the story.
+078.5.030 Yes, let's do that.
+078.5.031 Shind-O!||Those Imperials mean to carry off Ishi-D! Not that I care.
+078.5.032 Why in the world would they?||We can think about it later. Anyway, let's hurry!
+078.5.035 Eva...||We may be only bit players, but our love is eternal...
+078.5.036 <9:65>...||We may be only bit players, but our love is eternal...
+078.5.037 Umm, I'm coming to save you.
+078.5.038 Please, hurry and run!||I'd really like you to save me, though.
+078.5.039 Ishi-D! I'm coming to save you! ...It's a pain, though.
+078.5.040 Ohh, is that sooo?
+078.5.041 All right, the operation is over. Back to headquarters, for a drink to celebrate!
+078.5.043 Oh, come on. I'm not <2>, I'm Shind-O.||Hauh! While I was saying that, I lost...
+078.5.044 This is bad, Shind-O! At this rate, they'll carry off Ishi-D!
+078.5.046 It's a pain, so why don't we quit?||I'm kidding. What a pain. Honestly...
+078.5.047 At this rate, they'll carry off Ishi-D.||All right, let's focus our attacks on that commander, <9:24> or whatever he's called.
+078.5.054 Aah... I lost...
+078.5.055 Umm, that's far enough!
+078.5.056 Ohh, is that sooo?
+078.5.057 I'm starting not to want to save her.
+078.5.058 Don't think you can do as you please any longer!||Ooh, I'm so cool!
+078.5.059 Shind-O went up a level.||AT went up by 256. DF went up by 128. MP went up by 64.||He found 80 bugs. His allowance went down by 2000 yen. He lost 15 hairs.||...What the heck is thiiis?! ... ...Just kidding!
+078.5.060 I'm tired... I'm going home.
+078.5.061 Ishi-D, I'm coming to save you!
+078.5.062 Ohh, is that sooo?
+078.5.063 Hey, I'm going to stop saving you!
+078.5.066 K-izumi, sir! What about the villagers?! They've seen what we're doing.
+078.5.067 ...||Let's kill 'em!||Oops, sorry, just kidding!||No needless killing. Our mission isn't to murder people.||...It's to kidnap them! Right, Matsu-2?
+078.5.068 ...K-izumi...||Let's pull ourselves together... You secure <9:24>'s line of retreat!
+078.5.070 Attention, everyone!||Kill 'em! Kill 'em! Slaughter them all!
+078.5.071 ...K-izumi...
+078.5.072 Oops, sorry, just kidding!||Attention, everyone! I forbid all needless killing!
+078.5.075 ...We're kidnappers. (Mutter)
+078.5.078 You can't do that, <9:24>.
+078.5.082 Eeek! <9:65>, you're so cool!
+078.5.090 What are you saying?! It's all right, it's only a scratch.
+078.5.094 Then let's go and support <9:24>!||Yeaaah!
+078.5.095 ...Is that so?
+078.5.096 Matsu-2, follow me! We'll run wild, and sweep the enemy away!!
+078.5.098 ...Huh?||That's weird. I'm the captain of the Blue Dragon Knights. There's no way I could lose...||I know, it's a dream! It must be a dream! It must be all that bad liquor.||Right now, I must be dreaming, in my own bed at home.||Any moment, the alarm clock will ring and wake me up...
+078.5.099 Aah, shut up! Hurry up and die!
+078.5.100 Drunk power! At 120 percent, gooo!
+078.5.101 Follow K-izumi! Here we go.
+078.5.102 Be careful, Matsu-2. The enemy's got pikemen.
+078.5.103 Ohh, is that so?
+078.5.105 Ugh, K-izumi!
+078.5.106 Don't push yourself! I'll do the rest!!||Even by myself, it's a piece of cake!
+078.5.107 Pikemen or not, we Blue Dragon Knights won't flinch.
+078.5.109 So you're Ishi-D.||If you don't wanna get hurt, you'd better come along with us, all the way to the Empire.
+078.5.111 Hiya! Sorry to drop in on you like this!||I'm K-izumi, and I lead the Rayguard Empire's Blue Dragon Knights.||For certain reasons, I've come to fetch you.
+078.5.112 Meee?
+078.5.113 His Majesty <9:21> awaits you! You'll come with us to the imperial capital...
+078.5.114 Oh, is that sooo?
+078.5.115 Of course. I mean to.||Carrying off a woman is dishonor enough. I will not add to it the shame of killing unresisting villagers.||However... anyone who turns a sword on us will be cut down, whoever they are.||Though it'd be fun if they did, since I could run wild.
+078.5.116 Is that sooo?
+078.5.118 I'm amazed you two can hold a conversation, K-izumi.
+078.5.122 Ohh! Is that sooo?
+078.5.124 All right! Escort her to headquarters.||But do it courteously. ^^^^^^
+078.5.125 But this girl kinda gets on my nerves...||Anyway, I'll be careful from now on.
+078.5.127 K-izumi. The village militia is here!
+078.5.130 Heh, I wonder about that...
+078.5.132 Is that sooo?
+078.5.135 ...This girl...
+078.5.137 No way... K-izumi!
+078.5.138 Aww, they got him. To think that <9:24> would be beaten...
+078.5.139 Matsu-2!
+078.5.140 Hmm?
+078.5.141 Let's go! We must take that girl to the imperial capital, whatever it takes!
+078.5.142 Is that so?
+078.5.143 Oh, dear, did we fail?
+078.5.145 That's not fair... It looks like those people beat the Blue Dragon Knights all by themselves!||And I wanted to have my moment, too!
+078.5.148 Now, it's our turn. Let's drive out the Empire's knights!
+078.5.150 Oh, enemy reinforcements! That's because you took too long.
+078.5.151 ...Let's run.
+078.5.152 Huh? Is that so?
+078.5.153 Enemy reinforcements!? The odds are against us. Let's retreat!
+078.5.154 Lady Ishi-D... I will come for you again.
+078.5.155 Ohh, is that sooo?
+078.5.156 It looks like it's over.
+078.5.157 Thank you for saving me, sir.||I'm Ishi-D, a priestess of the Temple of Light. Would you tell me your name?
+078.5.158 I'm Shind-O. I'm on a journey with nowhere to go.
+078.5.159 Shind-O. Thank you so very much, sir.||I really don't know how I can ever thank you...
+078.5.161 I'm fine. But what about you, sir...?
+078.5.162 I'm fine.||But could you stop calling me "sir"? Shind-O will do.
+078.5.163 Then please call me I-da, too.
+078.5.170 It pays to help people. ...What a haul.
+078.5.171 The world's a rough place these days. It's best to have a bit of money on you...
+078.5.172 I'm rich... Heh.
+078.5.173 Let's get going already.
+078.5.175 Zzzzzz...||Zzzzzz... Zzzzzz... Zzzzzz... Zzzzzz...||Zzzzzz... Zzzzzz... Zzzzzz... Zzzzzz...||Zzzzzz... Zzzzzz... Zzzzzz... Zzzzzz...
+078.5.177 What am I doing in a place like this?||I'm sure I was asleep in the room with everyone else...
+078.5.178 Can't you sleep, Shind-O?
+078.5.179 As if I could sleep in a place like this!
+078.5.180 I'm sorry, I didn't mean to...||But why are you sleeping outsiiide?
+078.5.181 I don't really know, either.
+078.5.182 Oh.
+078.5.183 I just remembered.||Come to think of it, T-ra and the others were saying that Shind-O snores too loud,||so they should put him outside.
+078.5.184 Th-those jerks!
+078.5.186 ... This is your first battle, isn't it?||I'm sorry that it had to be one like this, where we carry off a girl.||Listen to me, saying things I don't even mean.
+078.5.187 Please don't let it trouble you. It's an honor just to fight at your side, K-izumi, sir.
+078.5.188 Mmm, do your beeest!
+078.5.190 Calm down. If you lose your cool, you won't survive on the battlefield.||A soldier's basic tactic is to camp!
+078.5.191 A camping soldier!?||People will hate you.
+078.5.192 Don't push yourself. Bring your wounded men back to your side.||That way, their strength will recover little by little. Take good care of your soldiers, okay?
+078.5.193 Understood!
+078.5.196 K-K-izumi, sir, I'm sorry...
+078.5.197 Tch! To think I let him die...||Now I'm short a pawn!
+078.5.198 Heh... You're not bad.||But how long can you keep it up?! Come ooon!
+078.5.202 That's meeean!
+078.5.203 Shut up, girl! D'you have to get hurt, too, before you understand?!
+078.5.204 That's enough!! You fool!||For appearances' sake, I told you there would be no needless killing!||I will never allow you to do such a thing again! I have no need in my unit for anyone who breaks discipline!!||You're fired!

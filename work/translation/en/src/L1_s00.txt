@@ -1,0 +1,194 @@
+000.1.093 Shika Tribe
+000.5.060 We drove them off this time, but a second wave could come any moment.||I'll hurry to Lord <9:6> and gather reinforcements.
+000.5.000 King <9:10>!||The castle is surrounded!
+000.5.001 <2>.||Flee to Salrath. My friend <9:6> is there.||<9:1> will guide you part of the way. Hurry!
+000.5.002 Father!||What are you saying?!
+000.5.003 Don't worry. The castle won't fall to the likes of this.||It's only in case the worst should happen.
+000.5.004 The enemy is on the move!
+000.5.005 <9:9>.||Look after <2>!
+000.5.006 Sir!||On my life, I, <9:9>, will protect him!
+000.5.007 My prince! Get out of there and over here before the enemy comes!
+000.5.008 What are you doing? Hurry to <9:1>!||Go, I said!
+000.5.009 Any unit that takes losses, recover beside your <9:32>!
+000.5.010 Yes, sir!
+000.5.011 <9:32>s, if you're wounded, don't push yourselves. Heal!
+000.5.012 Understood.
+000.5.013 Listen, all of you: don't die!
+000.5.014 You got it!
+000.5.015 Now, <2>.||Go!
+000.5.016 Father...
+000.5.017 My prince, hurry!
+000.5.018 What are you doing, <2>?!||Would you let everyone's fight go to waste?!
+000.5.019 My prince, I beg you! It's too dangerous to keep fighting!||Please, come this way!
+000.5.020 Go, <2>! Now!
+000.5.021 Prince <2>, I'll guide you to safety.
+000.5.022 But I'm worried about my father.
+000.5.023 Once I've seen you off, I'll return to the castle and help the king.
+000.5.024 I'm counting on you, <9:1>.||I'll gather reinforcements in Salrath, and I will come back!
+000.5.025 So this is the end...||Father, everyone... I'm sorry...
+000.5.026 I've taken too many wounds.||My prince, I must fall back for now.
+000.5.027 <2>...||Get away safely!
+000.5.028 My name is <9:3>!||You won't take one step past me!
+000.5.029 Sir <9:3>!||You can't fight any more in that state!
+000.5.030 Aargh, let go of me!||I can still fight! Let go! I said let go!
+000.5.031 The way of the knight is found in death!
+000.5.032 I cannot let you go any farther.
+000.5.033 Ahh...!
+000.5.034 Someone take Lady <9:4> to the rear!
+000.5.035 My prince!
+000.5.036 This way, quickly!
+000.5.037 Hurry, my prince!||The enemy will surround us!
+000.5.038 Lady <9:1>!
+000.5.039 Urgh!||I can't fall... not until the prince gets here...
+000.5.040 <9:1>!
+000.5.041 <9:11>, you're not young anymore. Don't push yourself!
+000.5.042 I'll be fine.||I can still outdo these youngsters.
+000.5.043 You shouldn't pick on your elders like that.
+000.5.044 Father <9:11>!
+000.5.045 Ugh!||I suppose my age is catching up with me...
+000.5.046 It's dangerous here.||Please fall back!
+000.5.047 Ohh, much obliged...
+000.5.048 Let me show you my power!
+000.5.049 Hmph!||Enough of your little tricks!
+000.5.050 I'll withdraw for now.||But I won't forget this!
+000.5.051 You'd do well to give up this pointless resistance!
+000.5.052 Ha ha ha ha haaa!
+000.5.053 Damn you!|You'll pay for this!
+000.5.054 You'd stand against me with skill like that? You've got nerve!
+000.5.055 Lord <9:13>, forgive me...
+000.5.056 Hah! Fool!
+000.5.057 Glory to the Dalsis Empire!
+000.5.058 You fool!||To think you'd raise a blade against me!
+000.5.059 You did well to beat me. Out of respect for that, I'll withdraw for now.||All forces, fall back and prepare the second attack!||Until we meet again...||Ha ha ha ha ha!
+000.5.061 What's taking you so long?!||Crush them in one blow!
+000.5.062 The enemy's main force is moving?!
+000.5.063 Curse you, <9:13>!||You'll never lay your hands on Langrisser!
+001.5.009 I'm sorry.||You're going to such trouble to escort us...
+001.5.011 My prince.||I've been sensing something out there for a while now.
+001.5.001 My prince! There's someone ahead!
+001.5.002 An enemy? No, it looks like a priest.
+001.5.003 Ah!
+001.5.004 There's nothing to fear. We're just travelers.
+001.5.005 I'm sorry. You startled me...
+001.5.006 No wonder. This area is full of bandits. It's very dangerous.
+001.5.007 We're on a pilgrimage.||We were just on our way to Salrath...
+001.5.008 I see. If you like, we'll escort you there.
+001.5.010 It's no trouble, <9:2>.||We're on our way to Salrath, too.
+001.5.012 Bandits!
+001.5.013 <9:2>, the town is close!||Let's make a run for it!
+001.5.014 Yes!
+001.5.015 Hm?!||There are bandits coming up behind us, too!
+001.5.016 All right! Let's go!
+001.5.017 Kill 'em all! Shika!
+001.5.018 Don't let 'em get away!
+001.5.019 Shika!||Kill them aaaaall!||Hee hee hee hee!
+001.5.020 Lord <9:6>!||Some pilgrims are being attacked near the town!
+001.5.021 What?!||Hurry, we must help them!
+001.5.022 Yes, sir!||Everyone, follow me! Let's go!
+001.5.023 Yeah!
+001.5.024 The town's right there!||Don't stop, run!
+001.5.025 Y-yes!
+001.5.026 Take this!
+001.5.027 I can't even protect myself...
+001.5.028 Let's not stray too far from <9:2>.
+001.5.029 Right.
+001.5.030 You're ten years too early to cross swords with me!
+001.5.031 To lose to the likes of them... Maybe I am getting old...
+001.5.032 Eeek!||<2>!
+001.5.033 <9:2>!
+001.5.034 Eeek! <2>!
+001.5.035 This happened because I wasn't strong enough...
+001.5.036 Come on, <9:8>! We're going to save them!
+001.5.038 Wipe out the bandits!||Don't let them into the town!
+001.5.039 It's no use... Fall back for now.
+001.5.040 I'll turn the tables on you!
+001.5.041 Damn. The rest is up to you!
+001.5.042 Kill! Kill! Offer them up to our god!||Shikaaa!
+001.5.043 God, I offer you my body! Shikaaa!
+001.5.044 Shika! Shika! Kill!!
+001.5.047 Shh-shh-shh... Gack!
+001.5.052 <9:15> strong!||Me kill you!
+001.5.053 These ones little bit strong. But next time we meet, me kill you for sure!
+001.5.054 <9:2>, are you all right?
+001.5.055 Yes, I'm fine.
+001.5.056 Um... It's not much, but this is to thank you for saving me.||Please, take it.
+001.5.057 Obtained a Large Shield!
+001.5.058 Prince?||Aren't you Prince <2>?!
+001.5.060 Prince?
+001.5.061 Lord <9:6>!
+001.5.062 It has been a long time.||What on earth has happened?
+001.5.064 The truth is, Dalsis has attacked Baldea Castle!
+001.5.065 What?!||Then, King <9:10>...?
+001.5.067 I don't know...||That's why I must gather reinforcements quickly and go back to help him.
+001.5.068 I understand. I will gather the troops.||Until then, my prince, please get some rest.
+001.5.070 Lord <9:6>, I'm grateful.
+002.5.011 My prince, leave this to me. Please get the rest of the townspeople to safety.
+002.5.000 <2>, it's terrible!
+002.5.001 <9:2>, what's wrong, so late at night?
+002.5.002 The bandits from this afternoon are in the town!||The townspeople are fighting them right now!
+002.5.003 Damn! They got us!||<9:2>, take shelter in the church with the townspeople.
+002.5.005 Hm! It's the same ones from this afternoon!
+002.5.006 Shika!||No one will get in my way! I'll slaughter you all!
+002.5.007 Is that weird man the one leading them?||If we take him down, the rest should keep quiet for a while!
+002.5.008 Uwoooh!||You think you can beat me?!
+002.5.009 Hee hee hee!||Close in from both sides! And steal what's worth money!||Shikaaa!
+002.5.010 Damn!||There were more of them over there?!
+002.5.012 Thank you, Lord <9:6>.
+002.5.013 Found a Rune Stone!
+002.5.014 Don't let them do any more harm!||Drive every last one of them out of the town!
+002.5.015 If only I'd been stronger...
+002.5.016 Amateurs!||You won't survive a battlefield if you can't tell how outmatched you are!
+002.5.017 Ugh, my old illness...
+002.5.018 You lot don't know when to give up!
+002.5.019 Damn it!||They got me!
+002.5.020 Fall back!||I'll handle the rest!
+002.5.021 Sorry! It's all yours!
+002.5.022 Everyone!||Please hurry and take shelter in the church!
+002.5.023 Eeek!
+002.5.024 This is bad!||The bandits got in that far?!
+002.5.025 Eeek!
+002.5.026 <9:2>, it's dangerous here!||Get back!
+002.5.027 Eeek!||Help me!
+002.5.028 Hee hee hee, a woman! A woman!||Kill her! Kill her! A sacrifice!
+002.5.029 Eeek!||Somebody help me!
+002.5.031 Shika! Shika!||A sacrifiiice!
+002.5.032 Nooo! Help!||There's a weird man coming at me!
+002.5.038 I never thought they'd attack the town itself...||That was careless of me!
+002.5.039 You won't do as you please in my town!
+002.5.040 Ugh!
+002.5.041 Lord <9:6>!||Are you all right?
+002.5.042 I'm sorry. I leave the rest to you!
+002.5.043 Uwoooooh!
+002.5.044 Oh, G-God!||Sh-shikaaa!
+002.5.045 Offer every last one of them to our god!
+002.5.046 Shikaaa!
+002.5.047 Shika! Shika!
+002.5.059 This time me not lose!
+002.5.060 Beaten again!||Me done for! Bubah!
+002.5.061 We finally drove them off...
+002.5.062 Thank you so much for saving me.||Please use this necklace. I'm sure it will help you.
+002.5.063 Thank you.
+002.5.064 Obtained a Necklace!
+002.5.065 <2>.||There's someone here who wants to see you.
+002.5.066 My prince...
+002.5.067 <9:1>?!||It's you, <9:1>! What happened?
+002.5.068 The castle... The castle... has fallen...
+002.5.069 No!||What happened to my father?!
+002.5.070 At the very end he helped me escape, and went to face the enemy alone.
+002.5.071 Father...||Lord <9:6>, I'm leaving at once!
+002.5.072 Then I'll follow as soon as I've gathered the troops. Until then, please don't be reckless.
+002.5.074 I'm coming, too!
+002.5.075 What about your wounds?
+002.5.076 I can't just back down after this.
+002.5.077 All right. But don't push yourself.
+002.5.078 You're leaving, then, <2>...
+002.5.079 <9:2>...
+002.5.080 I'll pray for your victory...
+002.5.081 And, King <9:10> asked me to give you this sword...
+002.5.082 Obtained a Great Sword!
+002.5.083 Father...
+002.5.084 I'm so sorry...
+002.5.085 No, it's not your fault, <9:1>.||Don't blame yourself.
+002.5.086 Hear me, all of you!||We march for Baldea!
+002.5.087 Yeah!
+002.5.088 Then let's go by way of the Forest of the Dead, to slip past the imperial army.

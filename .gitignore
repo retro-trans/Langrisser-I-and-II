@@ -1,0 +1,17 @@
+# game data and anything holding the Japanese script
+/*.bin
+/*.cue
+work/source/
+work/output/
+work/verify/
+incoming/
+work/translation/**/L1.json
+work/translation/**/L2.json
+# captures
+work/ui/shots/
+work/ui/ref/
+__pycache__/
+*.pyc
+work/playtests/
+*.log
+*.xdelta

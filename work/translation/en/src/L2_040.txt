@@ -1,0 +1,161 @@
+040.5.029 It seems it is no use talking any further.
+040.5.030 That's fine by me. We'll turn the tables on them!
+040.5.031 If we do not win this battle, we will never be able to take Langrisser back.||Don't give up hope until the end. Let us all stand against them as one!
+040.5.033 <2> really is strong. But we can't lose.
+040.5.035 That is right.||We must never let the Empire have both Alhazard and Langrisser.
+040.5.036 The power of Langrisser must be used for the sake of trust.||I don't want to fight, but we can't let Langrisser be used as a tool to bring about conflict.
+040.5.037 Whatever the reason, fighting is wrong.||But if avoiding this fight will bring about an even greater one, then we have no choice but to fight now.
+040.5.040 From the surface of the water, a water spirit is gazing at you with great interest.||What will you do?
+040.5.017 What meaning is there in unification by power?||True peace is born from trust in one another.
+040.5.000 Phew, we managed to get here ahead of them.
+040.5.001 The soldiers are in position!
+040.5.003 To tell the truth, I am surprised that we could make ready so quickly.||You arranged it well, <9:3>.
+040.5.004 But because of that, I was late getting to Baldea.||Besides, it was <9:1> who actually made the arrangements.
+040.5.005 Oh, no!||If you hadn't thought of it, <9:3>, I couldn't have done anything.
+040.5.006 It seems that you've come to understand the art of war as well, Princess.||If only you'd been like this from much earlier, all my hard work would...
+040.5.007 Oh, stop it, <9:6>!
+040.5.008 !||...<2>...
+040.5.009 It seems the Empire is here.||Let us get ready!
+040.5.011 Now, just a little more and we'll be in Rayguard!
+040.5.012 Once we hand Langrisser to His Majesty the Emperor, our mission will be over for now.||All that remains is to subdue the nations that resist our Empire...
+040.5.013 And then the war will be gone from the whole continent, right?
+040.5.014 That's right. Even unification by force is better than this age of war.||We'll unify the continent, even one day sooner!
+040.5.015 We won't let you do that!
+040.5.016 Tch! You people don't give up.
+040.5.018 That may be true. But it would take far too long!||Rule by one powerful nation is the shortest way to peace!
+040.5.019 Our Empire will rule this continent.||Now Langrisser and Alhazard are both in our hands.||If we use their power, the continent will be unified. There will be no more war!||His Majesty <9:21> can do it!
+040.5.020 No. Alhazard is the sword of darkness. The power of darkness cannot bring peace.
+040.5.021 We won't know whether it can bring peace until we try.||It's far better than giving up without doing anything.
+040.5.022 So you won't understand after all.
+040.5.023 There is no other way. We will have to stop them with all our might.||If Langrisser passes to the emperor, who already has the demon sword Alhazard, things will become even graver.||We must not let them reach the imperial capital, whatever it takes!
+040.5.024 We won't let you get in our way! We're going to the imperial capital, even if we have to force our way through!
+040.5.025 ...<2>. Do we have to fight, no matter what?
+040.5.026 ...I just want to put an end to this age of war, even one day sooner.||If I didn't have to, I wouldn't want to fight you, <9:1>.
+040.5.027 Ahh... We wish for the same thing, so why must people fight each other?
+040.5.032 ...It seems there is nothing left behind us.
+040.5.034 The Empire is powerful. But we can't run away...
+040.5.038 Let us give it all our strength, and not lose hope until the end!
+040.5.039 But... <2>. To have to fight you...
+040.5.042 Smile at it
+040.5.043 Attack it
+040.5.165 This is <9:22>.||He is helping us to release Alhazard.
+040.5.044 The water spirit went off somewhere.
+040.5.045 The water spirit smiled back, and gave you a glittering robe.
+040.5.046 Obtained the Mirage Robe!
+040.5.047 The water spirit went away angry.
+040.5.048 There's a small mound, as if something is buried in the sand. Will you dig it up?
+040.5.049 Obtained the Arbalest!
+040.5.050 A pretty flower is blooming between the rocks. Will you pick it?
+040.5.051 The flower withered away.
+040.5.052 "I am a flower spirit. Thank you, kind-hearted one. I shall grant your wish."||"What do you wish for?"
+040.5.053 I want magic
+040.5.054 I want strength
+040.5.055 I don't need anything
+040.5.056 MP went up by 3 points!
+040.5.057 AT went up by 1 point! DF went up by 1 point!
+040.5.058 "...I see. I hope we can meet again somewhere..."||The flower spirit went away.
+040.5.059 <9:3>! If you get in my way, I'll cut you down!
+040.5.060 No! I won't take a single step back!||Not until I've beaten you and gotten Langrisser!
+040.5.061 Then we can only fight! Prepare yourself, <9:3>!
+040.5.062 Even if it's you, <9:1>, if you get in my way, I have to defeat you!
+040.5.063 Why!?||Why do I have to fight you...?
+040.5.064 If their beliefs are different, even family and lovers have to fight!||That's what war is!
+040.5.065 Don't get in my way any more!
+040.5.066 We cannot allow ourselves to fall back!
+040.5.067 Impossible! Everything I've done was...
+040.5.068 <9:4>. Can't we go back to how it used to be?
+040.5.069 I'm sorry, <9:1>...
+040.5.070 Whoa! They got me!
+040.5.071 Sorry, but I'm falling back!
+040.5.072 Kh! With the imperial capital so close...
+040.5.073 Don't push yourself, <9:12>! Leave this to us!
+040.5.074 Forgive me...
+040.5.075 Welcome... I'll send you on to the next world.
+040.5.076 How can this be?! To lose to the likes of them!
+040.5.077 Raaah! Secret art! Fire Dragon Meteor Strike!
+040.5.078 Ngh, how careless of me!
+040.5.079 If we let them pass, <2> and the others will reach the imperial capital.||Whatever happens, I will not let them through here!
+040.5.080 Ahh... As I am now, I can't...
+040.5.081 Somebody! Get Lady <9:19> to safety!
+040.5.082 There's no turning back now! Here I come, and I won't go easy on you!
+040.5.083 I won't let you take Langrisser away!
+040.5.084 Kh! It wasn't supposed to be like this...
+040.5.085 Princess! Please fall back!
+040.5.086 But...!
+040.5.087 Rather than end everything here, stake it on the next chance!||A great commander knows when to withdraw, too!
+040.5.088 All right... ...I'm sorry to worry you...
+040.5.089 How dare you! I'll remember this!
+040.5.090 ...Here I come!
+040.5.091 I won't let you return to the imperial capital!
+040.5.092 Kh, it seems I can't go on...
+040.5.093 ...||We hate war in just the same way, so why do we have to fight each other?||Like this, the fighting will never, ever go away.||But I can't overlook the danger that the power of darkness might cover the world!
+040.5.094 It's easy to blame everything on the war, but...||But there's nothing left for us now but to fight.
+040.5.096 !? <9:1>!
+040.5.097 Why did you change, <2>...?||I... I...
+040.5.098 I don't want to fight you either, <9:1>!||But even if our ideal is the same, our ways of reaching it are different. So we have to fight.||<9:1>. Please, don't come out onto the battlefield any more.||Won't you wait in some quiet village for the war to end...?
+040.5.099 ...Goodbye, <2>.||It hurts to fight you, but I don't want to run away.||Rather than have others get hurt, I'd sooner be hurt myself...||By the next time we meet, I'll have cast away my doubts...
+040.5.101 All forces, charge!
+040.5.102 Am I going to die...?||Ugh, gufh!
+040.5.103 I never knew they were this strong. Did I let my guard down...?
+040.5.104 Is this the power of those guided by Langrisser...?
+040.5.105 Uwoooogh!
+040.5.106 There is no one who can match me, you see!
+040.5.107 I've lost...
+040.5.108 Splendid... That's the Empire for you...
+040.5.109 Th-the sword...
+040.5.110 I know! Let's fight as if our lives depend on it! Here we go!
+040.5.111 Ungh...
+040.5.112 Kh! ...I won't flinch from a wound like this!||I can't fall, not after coming this far!
+040.5.113 Now do you see the power of the Kalxath fliers?!
+040.5.114 Did you think you could beat me with no more skill than that?
+040.5.115 I'm sorry, <9:1>...
+040.5.117 You're soft. Feelings like that will get you killed on a battlefield.
+040.5.118 That's right. But it's also only natural for a human being to feel that way.
+040.5.119 If we lose our hearts, we are no different from mere invaders.||There is no justice in war. It would be better if there were no such thing.||But if we can only unify the continent, we can put an end to this age of war. That is why we must fight.
+040.5.120 It's true, that's probably the quickest way to get rid of war.
+040.5.121 I was prepared for this.||So that there won't be any more people like us, someone has to see it through.
+040.5.122 You're right... Now, let us head for the imperial capital. His Majesty is waiting.
+040.5.123 Yeah... It's no use worrying forever. All right, everyone, let's head for the imperial capital!
+040.5.124 Now, there's no time. Let's head for the imperial capital...
+040.5.125 You have done well to return safely. I commend you for carrying out this mission.
+040.5.127 Such words are wasted on me...
+040.5.128 For your sake, Your Majesty, this much is no hardship at all.
+040.5.129 And you are the one they call <2>.||I have heard about you. They tell me you did much for this mission.||I shall have you go on working hard for my Empire.
+040.5.131 This is sudden, but you shall be setting out again right away.
+040.5.132 At last, both swords are in my Empire's hands.||Now we have nothing left to fear. And so, at last, we begin our invasion in earnest.||For the sake of a swift unification...
+040.5.133 After this mission, I, too, shall be taking part in our operations.
+040.5.134 Even you, <9:15>?
+040.5.135 Yes. Now that we have come this far, failure is not permitted.
+040.5.136 And what is our target?
+040.5.137 The target is Salrath! Set out with all speed, as soon as each of you is ready for the campaign.
+040.5.139 I'll be sure to bring back good news.
+040.5.140 <2>. I leave the command of this mission to you.
+040.5.141 To me?
+040.5.142 <9:15> and I have decided it. You should be able to do it.||I shall leave Langrisser in your keeping, too. It is a thing that I cannot use in any case.||If you have any more trouble, ask <9:15>. I am counting on you!
+040.5.143 Understood. I'll give it all my strength, to unify the continent.
+040.5.144 Hm. I expect much of you.
+040.5.146 I will make Your Majesty's dream come true, without fail!
+040.5.147 Go, and do all that you can. Show every nation the strength of our Empire!||If you do, there will be less useless resistance, and we need not start needless battles.
+040.5.148 Yes, Your Majesty! Then, if you'll excuse us!
+040.5.149 It seems my eyes did not deceive me.||I believe that Your Majesty can destroy the darkness and unify the continent, without fail.
+040.5.150 Leave the handling of the people of darkness to me for a while. I am counting on you!
+040.5.151 As you wish...
+040.5.152 <9:15> has joined you!
+040.5.153 Heh heh heh... It has been a long time since my last battle. I am itching to go.
+040.5.160 The two swords, holy and demonic, are in our Empire's hands.||I believe the time has finally come to begin the invasion...||For the sake of a swift unification...
+040.5.161 Hm.||But before that, there is something that must be done to make our victory certain.
+040.5.162 <9:22>.||You are here, are you not? Come out.
+040.5.163 Heh heh heh...
+040.5.164 Your Majesty, who is this?
+040.5.166 With his help, we shall first undo the seal that lies on Alhazard.||We have the catalysts we need to release it, too.||<9:15>.
+040.5.169 !!||<9:1>!
+040.5.170 As soon as the ritual of release is over, we shall begin the invasion.||Until then, recover from the fatigue of battle.
+040.5.172 I shall leave Langrisser in your keeping. It is a thing that I cannot use in any case.
+040.5.174 So I'm the only one left...||If I were who I used to be, I'm sure I'd have run away. ...But I'm different now. I'll fight to the end!
+040.5.175 So now it's just me...||But they must be worn out, too! I'll go as far as I can! I'm taking the holy sword back!
+040.5.176 We had so many soldiers, and now I am the only one left...||But I cannot give up hope here! Here I come, <2>!
+040.5.177 I had expected it, but not that they would be this strong...
+040.5.178 Even if I'm the only one left, I'll fight to the very end!
+040.5.179 Princess, you mustn't be reckless. A battle calls for a cool head, too.
+040.5.180 I know that!
+040.5.181 Ahh... Why does fighting have to happen?||I wonder why we can't understand each other, and live that way...

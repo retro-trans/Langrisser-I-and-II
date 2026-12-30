@@ -1,0 +1,68 @@
+056.5.007 This is the end for you, Emperor <9:21>!
+056.5.008 So you are the traitor <2>.||I shall give you credit for defeating the four great generals and making it this far. But this is as far as you go.
+056.5.009 You have done well to break through the castle gate with so few. But your luck, too, ends here.||Then again, it must be thanks to the power of Langrisser.
+056.5.010 But Langrisser is not a thing to be used for greed, as you do.||It is I who need it, for I aim to bring peace to this continent.||Leave Langrisser here and go. If you do so now, I shall spare your life.
+056.5.011 That can't be done...
+056.5.012 I can't let you Imperials have the holy sword.
+056.5.013 Oh...? What do you want, <9:22>?
+056.5.014 It is I who have something to ask of you.||I'll take the Alhazard you hold, and the Dark Rod, too, which is the key to reviving it.
+056.5.015 Heh heh heh... We cannot let you have either the Dark Rod or Alhazard.
+056.5.016 If you must have them, then you will have to defeat me and <9:15>!
+056.5.017 <2>. I'll lend you my strength.||Take the Dark Rod and Alhazard. If we do that, everything in this world will be just as we wish.
+056.5.018 You're right. Langrisser and Alhazard...||With both of them, there's nothing to be afraid of!
+056.5.019 So this is all that even the emperor's own guard amounts to... What a letdown.
+056.5.020 This is about what one would expect from Alhazard, with its seal unbroken.
+056.5.021 You would do well not to put too much faith in Langrisser's protection, as if it were your own strength.
+056.5.027 Now, hand over Alhazard!
+056.5.028 Don't make me laugh! It is you who shall hand over Langrisser!
+056.5.029 If you don't want to die, hand over the Dark Rod!
+056.5.030 Do you think you can beat me? What a foolish man.
+056.5.031 My fight... has only just... begun... and yet... ...
+056.5.032 They really are strong...
+056.5.033 That one hurt... ...I'm going to rest for a bit!
+056.5.034 Kh... In front of Lord <9:22>, too... ...How pathetic...
+056.5.035 I'm sorry... I'm a little tired...
+056.5.036 UWOOO... MY STRENGTH... IS DRAINING AWAY...
+056.5.037 NNNGH, YOU HUMANS... YOU WILL SEE... LATER...
+056.5.038 You have done well to break through the castle gate with so few. But your luck, too, ends here.||Did you think that the likes of you could defeat me?
+056.5.039 Ungh!||...How careless of me. I never imagined that you had this much strength.
+056.5.041 Heh! At last, Alhazard is mine!
+056.5.072 Well done. Now the demon sword has come back to me.
+056.5.042 I had hoped to get the holy sword, if I could... Is now not the time?||I shall wait for my next chance.
+056.5.043 Go and give them a bloodbath.
+056.5.044 Leave it to me! I'll give them the finest of deaths!
+056.5.045 If it's to protect His Majesty, I'm ready to throw this life away at any time!
+056.5.046 Long live His Majesty the Emperor!
+056.5.047 ...You'll be sorry!
+056.5.048 Y-Your Majesty...
+056.5.049 Come on, if you're coming!
+056.5.050 I can't fall here... Not... yet...
+056.5.051 You won't take a single step past these stairs!
+056.5.052 Your Majesty... Forgive me...
+056.5.053 As if we'd lose to mere monsters!||Finish them off while they're still downstairs!
+056.5.054 This is where your lives run out!
+056.5.055 N... no... It can't be...
+056.5.056 I never imagined that they had this much strength...
+056.5.057 Kh... Not bad... But with no more than that... against His Majesty...
+056.5.058 I wonder if you'll live as far as the throne...
+056.5.059 Uhh... Wh-what power...
+056.5.060 Guh... Gueh!
+056.5.067 Those Imperials, what a disgraceful way to run...||But right now, breaking the seal on Alhazard comes first.
+056.5.061 I don't need the power of Alhazard!||I'll unify this world with my own strength, and Langrisser's!
+056.5.068 Don't forget that there are monsters in this world, too.||Alhazard has the power to make monsters obey.||It's no use conquering only the humans.
+056.5.069 That is how it is.||If you truly want to unify this world, wouldn't it be better to have even the monsters obey you?
+056.5.062 Well, when you put it like that...
+056.5.063 ...So if you're going to break the seal, then hurry up and do it.
+056.5.070 Don't be in such a hurry. There is still something missing.||To break the seal, I need the priestess of light, a girl called <9:1>.
+056.5.064 <9:1>?
+056.5.065 All right. We just have to bring <9:1> here, don't we?
+056.5.071 The priestess of light is being sheltered in Kalxath Castle.||You'll have to pass through Salrath first, but that should be no problem for you as you are now.||Ask <9:11> about the rest of the plan.
+056.5.066 All right, let's go! First, we take Salrath!
+056.5.073 You monsters! I won't let you defile this castle any longer!
+056.5.000 ...Your Majesty. Forgive me.||It seems that we have let the traitor <2> into the castle.
+056.5.001 I see... If he has joined hands with <9:22>, that would be possible.||By the way, <9:15>. Your wounds seem deep. Are you all right?
+056.5.002 It is true that my magic has weakened.||But it is nothing to be concerned about.
+056.5.003 We have the demon sword Alhazard.||Its seal may not be broken, but we should not lose so easily.
+056.5.004 We are ready to meet them, so that Your Majesty need not be troubled.
+056.5.005 This many soldiers should be able to hold them up for quite a while.||Leave this to us, Your Majesty, and please escape, even if it is only you.
+056.5.006 What nonsense are you babbling?||I neither run nor hide. That is what it means to be the king of Rayguard!

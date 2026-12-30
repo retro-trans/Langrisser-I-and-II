@@ -1,0 +1,157 @@
+010.5.084 The board sank, dragging the flower down with it.
+010.5.085 The flower withered away in no time...
+010.5.086 A flower fairy appeared from inside the flower.||The fairy smiled brightly, bowed, and disappeared into the flower again.
+010.5.087 AT went up by 3 points!
+010.5.088 Kuh... Will it end here, without our getting Langrisser...?
+010.5.089 Ow, ow... I can't fight like this...
+010.5.090 Aww, come on! Having to retreat in a place like this...
+010.5.091 I can't... go on... I'm sorry, <2>...
+010.5.092 I'm very sorry I couldn't be of use...
+010.5.093 Damn it! I can't believe it!
+010.5.094 Hey! Be good to your elders!
+010.5.095 Ahh... I cannot... fight any longer...
+010.5.096 Langrisser. Answer my call!
+010.5.097 No way! Are you saying <9:12> can draw Langrisser?!||I thought only we Descendants of Light could draw Langrisser!
+010.5.098 I don't know the details myself.||But according to <9:15>, it seems that I'm one of the Descendants of Light, too.||He said that sorceress over there would know it if she saw my sword...
+010.5.099 The unusual sword you bear is a weapon called a katana, from the East.||In sharpness alone, it is likely a match even for Langrisser.
+010.5.100 Heh... <9:15>'s teacher, indeed. You know it well.
+010.5.101 And if my memory does not mistake me...||That sword was used by those who carry the blood of <9:71>, king of Elthlead.
+010.5.102 So you're saying <9:12> can draw Langrisser, too?
+010.5.103 Descendants of Light and all that mean nothing to me.||Right now, taking Langrisser and defeating you comes first!
+010.5.104 According to <9:15>, it seems that I'm one of the Descendants of Light, too.||All this time, I thought it was a silly fairy tale.||But since Alhazard and Langrisser turned out to be real, I suppose I have to believe it.
+010.5.105 ...I see. But I can't hand Langrisser over to you Imperials!
+010.5.106 The same goes for me. It's our Empire that needs the holy sword.||It's far too good for the likes of you!
+010.5.107 Anyone who can't keep up will be left behind!||We can't let Langrisser fall into their hands!
+010.5.108 Impossible! Without me, the sword... Someone must take the sword to His Majesty...
+010.5.109 Lord <9:12>! Please fall back!
+010.5.110 Forgive me, <9:18>...
+010.5.111 If that's how it is, I've no choice but to wipe you all out! I won't give up until the very end!
+010.5.112 <9:18>! Clear away the enemy!
+010.5.113 Yes, sir! Leave it to me!
+010.5.114 Kh, you're good...
+010.5.115 <9:18>! Fall back and regroup!
+010.5.116 Lord <9:12>... I'm very sorry.
+010.5.117 ...Gufh!
+010.5.118 I won't let you... go any...
+010.5.119 One last spell... Aah!
+010.5.120 Lord <9:12>... I'm sorry.
+010.5.121 I-it wasn't supposed to be like this...
+010.5.122 ...Ugh, in a place like this...
+010.5.123 ...P-please, take the holy sword... to His Majesty...!
+010.5.124 You drove back <9:18>. That's impressive...||But the battle isn't over yet! I won't let you have Langrisser!
+010.5.125 And I'm not about to lose to you!
+010.5.126 Kh...
+010.5.134 Tch! We were too late.
+010.5.135 Lord <9:12>, let's hurry and take him down. We can still make it!
+010.5.136 Leave it! It's dangerous to charge in blindly when we don't know what magic that sword holds.||We're retreating!
+010.5.138 We could still defeat him now and take the sword, but...||We don't know what magic that sword holds, and our losses are heavy. We have no choice but to retreat...||<2>. We'll finish this another time! When next we meet, I will defeat you!
+010.5.139 Now that Lord <9:12> is gone, too, there's no point in fighting...||We have no choice. Fall back!
+010.5.140 Obtained the Masaya Sword!
+010.5.141 Wh-what's this? It isn't Langrisser. What a weird sword...
+010.5.142 Obtained Langrisser!
+010.5.128 Langrisser cannot be used by anyone but the Descendants of Light.||Besides myself, only <9:3>, <9:1>, and <2> can use it.
+010.5.129 They say Langrisser can't be used by anyone but the Descendants of Light.||...It was written in the old documents.||The Descendants of Light... That means <2>, <9:3>, and me.
+010.5.130 They say no one but the Descendants of Light can draw Langrisser.||Of the people here, that's only me, <9:1>, and <9:3>.
+010.5.143 It looks like there's no one left to get in our way.||Now I can take Langrisser without worrying.
+010.5.144 So this sword is the only weapon that can stand against the sword of darkness?
+010.5.145 And only the Descendants of Light can master it.
+010.5.146 All riiight, now we're on a roll! Let's go on the attack, right now!
+010.5.147 From the way the enemy's panicking, it looks like Alhazard can't use its power yet.
+010.5.148 From the way the enemy's panicking, it looks like the power of Alhazard can't be used yet.
+010.5.149 If we're to attack, there's no time but now.
+010.5.150 If we're going to attack, it has to be now.
+010.5.151 This is it, huh? I'm gettin' excited.
+010.5.152 <2>... I...
+010.5.153 <9:1>... This is as far as you go... Wait for us in Kalxath.
+010.5.154 No...
+010.5.155 <2>! Take me with you! Please!
+010.5.131 No, it's too dangerous! Besides, you promised!||This isn't like before! We're going to the imperial capital, where <9:21> is... to Rayguard Castle!
+010.5.156 ...Mm, ugh... Ah! ...<2>, I...
+010.5.157 <9:1>, are you awake? We got Langrisser. You can rest easy.||We're heading for the imperial capital now. Wait for us in Kalxath, <9:1>.
+010.5.159 ...No... Take me with you! Please!
+010.5.160 ... ...I know...||I know that I'd only be in everyone's way...||But, please! Take me with you, <2>!||I won't be a burden! And if... if I ever am, you can leave me behind!
+010.5.161 I could never leave you behind, <9:1>!||...All right. But you must never push yourself.
+010.5.132 I'm sorry... for being so selfish...
+010.5.162 It's all right, just rest for now. You have to get well soon.
+010.5.163 ...I will.
+010.5.164 Now, everyone! Let's go to Rayguard Castle!
+010.5.165 Let's go! To Rayguard Castle!
+010.5.133 I will lead a separate force and attack Rayguard.||Whatever may happen, we cannot allow Alhazard to be revived. Now, until Rayguard Castle...
+010.5.000 ... Must I really tell her?
+010.5.001 ...It is not a pleasant feeling.
+010.5.002 I am <9:12> of the Blue Dragon Knights. Please tell Lady Eliza that I am here.
+010.5.004 Lady Eliza. Lord <9:12> is here to see you.
+010.5.005 Oh, <9:12>?||Please show him in...
+010.5.006 Please, come in.
+010.5.007 Ohh! What an adorable little girl!||She takes after you, Lady Eliza. I'm sure she'll grow up to be a beautiful young lady!
+010.5.008 Oh, <9:12>! Flattery will get you nowhere.
+010.5.009 No, no, it's not flattery!
+010.5.010 ...But my husband will be angry with me.||He wanted a son, you see. He said he'd make a fine soldier of him.
+010.5.011 That's certainly like <9:13>...
+010.5.012 ... How am I to bring it up...?
+010.5.013 <9:12>... <9:12>?
+010.5.014 What is the matter, <9:12>?
+010.5.015 Has something happened to my husband?!||Please, tell me plainly. I am a soldier's wife. I won't lose my composure!
+010.5.016 ...General <9:13>...||carried out his duty admirably in the battle at the fort. After a fight to the death with the enemy <9:32>, he... I regret to say... Kh...
+010.5.017 ...Lady Eliza...
+010.5.018 ...I'm all right. I was prepared for a day like this to come...||So, how did he meet his end...?
+010.5.019 It was a brave end, worthy of the name of a great general... He was the very model of a soldier...
+010.5.020 I see...
+010.5.021 ...For a while...||Please leave me alone for a while.
+010.5.022 ...Excuse me.
+010.5.023 ...My dear...
+010.5.024 Oh, there, there...
+010.5.025 You've gone without even choosing a name for this child...||You foolish man... Aah... my dear...
+010.5.026 Found it. So these are the ruins of Baldea Castle...||Hm?
+010.5.027 Is that Langrisser?!
+010.5.028 !?||Lord <9:18>! There're enemies over there!!
+010.5.029 What?!||Don't let them near Langrisser until Lord <9:12> returns!
+010.5.031 The imperial army?! Did they beat us to it?
+010.5.032 It doesn't look that way.||The imperial army doesn't seem to have Langrisser yet, either...
+010.5.033 Good. We'll get the holy sword before they do!
+010.5.034 But only a Descendant of Light can hold Langrisser, right?
+010.5.035 That's right.||According to the old documents, it seems only the Descendants of Light can use Langrisser.
+010.5.036 The only ones who can draw Langrisser are <9:1>, <9:3>, and <2>.||Lady <9:19>'s a Descendant of Light, too, but she's not here.
+010.5.037 ...I see.||Anyway, let's hurry on. We have to get Langrisser before the Empire does!
+010.5.038 Water units, destroy the enemy inside the ruins!
+010.5.040 Flying units, deal with any enemies that break through!
+010.5.041 Leave it to us!
+010.5.042 Ballista units, strike the enemy's rear units!||I will secure the path to that sword for Lord <9:12>.||They're tough. Stay sharp!
+010.5.044 But is it true that only Lord <9:12> can draw Langrisser?
+010.5.045 They say no one but a Descendant of Light can draw Langrisser...||Anyway, don't let them near the holy sword until Lord <9:12> arrives!
+010.5.047 But... when will Lord <9:12> get here?||It's been a long time already.
+010.5.048 Lord <9:12> has gone to tell Lady Eliza of General <9:13>'s death...||It's a very painful thing, to tell someone of a death.||All the more so when it's Lady Eliza, who's only just had a baby. You can understand how hard it must be to say.
+010.5.049 I see...
+010.5.050 But he should be here before long. Until then, let's all do our best!
+010.5.053 Forgive me for being late.||When I saw Lady Eliza smiling with her child in her arms, I could hardly bring myself to speak of General <9:13>...
+010.5.054 I see...||The general and Lady Eliza were known for their happy marriage, even in the army. How hard it must be...||And just when he was so happy that he'd have an heir at last...
+010.5.055 But this, too, is the fate of those who marry a man who lives on the battlefield...||War always brings unhappiness... That's why we must unify the continent, even one moment sooner, and build a world without war.
+010.5.056 And for that, we must first get Langrisser!||Everyone, cover me!
+010.5.057 I am sorry to be late. It seems you do not have Langrisser yet.
+010.5.058 <9:19>!||Did it go well with the allied army?
+010.5.059 Yes, though it did take a little time...
+010.5.060 That can wait!||If we don't hurry, they'll take Langrisser!
+010.5.061 We'll talk about that later! Right now, we have to get Langrisser...
+010.5.062 So this is Langrisser... Somehow, it feels familiar.
+010.5.063 This is Langrisser. It just looks like an ordinary sword. Is it really that amazing?||Huh? It won't come out!
+010.5.064 ...So this is Langrisser itself.
+010.5.065 Langrisser... So the time has come for me to take you in my hand once more...
+010.5.066 It looks like I've finally made it.||!? That's odd... It doesn't seem to come out for me...
+010.5.067 So this is the legendary sword...||Hm, it won't come out! What does this mean?!
+010.5.068 So this is the legendary sword. Let's grab it and scram!||Ngh?! Damn it, it won't come out! Why?
+010.5.069 This sword is... the legendary Langrisser...
+010.5.070 Heh... So this is Langrisser.
+010.5.072 The operation is over. There is no point in fighting any longer. All forces, fall back!
+010.5.073 Wait, <9:12>!
+010.5.074 Farewell!
+010.5.075 Kh, is this as far as I go...?
+010.5.076 This is bad! At this rate, they'll beat us to it!
+010.5.077 I won't let you get in my way! Langrisser will be mine!
+010.5.078 I won't let you!
+010.5.079 Heh... Then stop me by force!
+010.5.080 Among the waves, where a scrap of board is floating, blooms a single beautiful flower.||What will you do?
+010.5.081 Leave it as it is.
+010.5.082 Try to pick the flower.
+010.5.083 Try to move the board.
+010.5.127 All of us Blue Dragon Knights feel just as you do, Lord <9:12>.
+010.5.166 Everyone! It's time to attack Rayguard!||To crush the Empire's ambition, we fight under the protection of the holy sword Langrisser!

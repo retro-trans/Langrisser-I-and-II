@@ -1,0 +1,105 @@
+007.5.000 Not yet?! Aren't you done yet?!
+007.5.001 ...If... if we fail... Lady <9:14> will... I don't want to think about what she'll do to me...
+007.5.002 Just hurry! If we drop the rope bridge, we can pin down the Kalxath army!||We must drop that bridge before they get here, whatever it takes!
+007.5.003 Aah! Imperial soldiers!
+007.5.004 Kh! That was faster than I expected!||But I, <9:28> of the imperial Ice Dragon Navy, won't let you go any farther!
+007.5.005 To think the imperial army had come this far... They're pretty good.
+007.5.006 I had posted plenty of guards near the border... I'm very sorry.
+007.5.007 It can't be helped, <9:6>. I know we don't have enough troops, not after that last battle.||More importantly, we have to break through here, and fast. There's no time to go around...||And I'm worried about the fort up ahead, too.
+007.5.008 <2>! Let's break through in one go!
+007.5.009 You're right. The Empire might be looking for Langrisser, too.
+007.5.010 All right! Everyone, charge!
+007.5.011 We'd better watch out for the enemy's flying units.||They move fast, so they can easily get around behind us.
+007.5.012 Yeah. But with elves, we can beat them easily.||Flying units are really weak against bows.
+007.5.013 Th-that's right. You know a lot, <9:4>.
+007.5.014 Huh? Don't tell me you didn't know, <9:3>?
+007.5.015 I-I did know. That much, at least...
+007.5.016 Princess, a flying soldier who doesn't know that won't live long.||This is why I told you every single day to study the art of war.
+007.5.017 But the art of war is so boring.||Learning by real fighting is the best way, after all!
+007.5.018 Aw, so you didn't know after all.
+007.5.019 Oh, be quiet!
+007.5.020 All forces, draw the enemy in close before you attack!
+007.5.022 Can't you drop the bridge yet?
+007.5.023 No, sir. I'm very sorry.
+007.5.024 Just hurry! Don't let them take a single step forward!
+007.5.026 Argh, can't you drop that bridge yet?!
+007.5.027 Sir, it's sturdier than we thought.
+007.5.028 Hurry! Hurry, I say!
+007.5.030 Captain <9:28>, just a little more and we'll be ready.
+007.5.031 Quickly! The enemy is tougher than I thought.
+007.5.032 Just a little more! Just a little more and we can drop the bridge!
+007.5.033 Good, hurry!
+007.5.034 Hurry, everyone! This bridge can't take much more!
+007.5.035 Let's use the mobility of our flying units here to finish off the enemy leader.
+007.5.036 Let's hurry! There's only one rope left!
+007.5.037 Hurry, everyone! There's only one rope left!
+007.5.038 This will be our last charge! Everyone, give it all you've got!
+007.5.039 There's no next time! Everyone, go for the enemy <9:32> and take him down!
+007.5.040 Aren't you ready yet?!
+007.5.041 Yes, sir! We're ready! Dropping the bridge.
+007.5.042 Good, do it!
+007.5.044 Ha ha ha! Now the enemy can't make a move. Glory to the Empire!
+007.5.045 Still, a force made up of nothing but flying units! The imperial army does some amazing things.
+007.5.046 Even on an unusual battlefield, they can freely form their units to suit it...||That shows how extraordinary the Empire's military power is.
+007.5.047 Kh! They've gotten this far...||Sappers! Can't you drop the bridge yet?! If you don't hurry, they'll make it across!
+007.5.048 Hm? There's an entrance here, of all places.||It'll have to wait! I can check it out later.
+007.5.049 In the middle of four trees is a small sprout.||At its base, a cheeky-looking little spirit is watching you. Will you say something to it?
+007.5.050 Smile at it.
+007.5.051 Try to scare it.
+007.5.052 Say nothing.
+007.5.062 I-I can't... go on...
+007.5.053 You're a funny one. I'll give you some power!
+007.5.055 I hate you!||...The spirit went away.
+007.5.056 The spirit went away without a word.
+007.5.058 Kh... Is this as far as I go...?
+007.5.059 All riiight, here I go!
+007.5.060 Whoa, they got me...
+007.5.061 Don't get in my way!
+007.5.063 I'm sorry, everyone...
+007.5.064 I won't let the imperial army do as it pleases!
+007.5.065 Kuh... How pathetic...
+007.5.066 Come on, come on, here I come!
+007.5.067 ...Sorry! The rest is up to you...
+007.5.068 Good, now! All forces, begin the charge!
+007.5.070 Just a little more... If I buy just a little more time, we can defeat them.||Even by myself, I should be able to buy a bit of time!
+007.5.071 Just a little more... If I buy just a little more time, we can defeat them.||That's why I can't fall here! Everyone, cover me!
+007.5.072 Ungh! Has the operation failed...?||I must report to Lady <9:14>.
+007.5.073 Ungh! Has the operation failed...?||I must report to Lady <9:14>. All forces, retreat!
+007.5.074 Yes, sir!
+007.5.077 That sure took us a while.
+007.5.078 <2>! Let's hurry!||The Imperials wouldn't try to drop this bridge for no reason.
+007.5.114 Their purpose was clearly to stop our advance.||I'm worried about the fort up ahead, but they may also be trying to buy time to look for Baldea.
+007.5.079 We'd better hurry, all right. The Empire's after Langrisser, too.
+007.5.080 Anyway, let's hurry to the fort!
+007.5.081 Maybe the fort's being surrounded right about now...
+007.5.082 Heh heh... Could be.||But there's no need to worry. My sword teacher is at that fort.
+007.5.083 Oh, really?||If it's the person who trained a strong, brawny fighter like you, <9:3>, we can relax.
+007.5.084 <9:4>! Why, you!||Here you've got such a cute girl, and you call her strong and brawny? Isn't that a bit much?
+007.5.085 Right, <2>?
+007.5.086 Uh... yeah.
+007.5.087 No, it's not!||<9:3>'s cute, but she's a strong, brawny girl, too!
+007.5.088 ...||...Oh, forget it. Anyway, let's hurry.
+007.5.089 Come to think of it, I'm curious about that entrance in the cliff.||What should we do...?
+007.5.090 Look into the entrance in the cliff?
+007.5.091 I just can't get it off my mind, so let's look into that entrance.
+007.5.092 But we don't have much time to look around.
+007.5.093 I know.||But there might just be something there that gives us an advantage against the Empire.
+007.5.094 Well, if you say so, <2>, I don't mind.
+007.5.095 All right, everyone! We're going to look into that entrance!
+007.5.096 No, let's press on, after all!
+007.5.098 I'll show you what a soldier of the Empire can do!
+007.5.100 C-Captain <9:28>...
+007.5.101 Know the power of the Ice Dragon Navy!
+007.5.102 Gaah! I can't... go on...
+007.5.103 Kh, I messed up...!
+007.5.104 Uwoooh, die!
+007.5.105 Gwah! To think you were this strong...
+007.5.106 Glory to His Majesty the Emperor!
+007.5.107 Gwah! Th-this is as far as I go...
+007.5.108 Gwah! This is all I could do...
+007.5.109 Ugh, blood... there's blood...
+007.5.110 Impossible! That I...
+007.5.111 Kuhh... The unit Lady <9:14> entrusted to me...||But even if I'm the last one left, I can't let you through!
+007.5.112 Eek! But I can't afford to be scared...
+007.5.113 Y-you're good!
+007.5.115 I won't let you go any further!

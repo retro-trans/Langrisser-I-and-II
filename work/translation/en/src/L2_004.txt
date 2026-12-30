@@ -1,0 +1,190 @@
+004.5.000 Hey, <9:3>.||Are we at the great sorcerer's house yet?
+004.5.001 I hear it's just across this bridge.
+004.5.002 I wonder what kind of person they are. I can't wait...
+004.5.003 Everyone! Hurry, hurry!
+004.5.004 You seem to be having fun, <9:4>.
+004.5.005 Well, you hardly ever get the chance to meet a great sorcerer!||Maybe I'll go on ahead.
+004.5.006 Whoa, hold it right there!
+004.5.007 Huh?
+004.5.008 You're with the Empire, ain't ya?!||As long as I'm alive, nobody's crossin' this bridge!
+004.5.009 Hey, wait a minute!||We're not from the imperial army!||We've just come to meet the great sorcerer who lives up ahead!||Please let us through!
+004.5.010 You came to see Lady <9:19>?!||I can't let a bunch of nobodies from who-knows-where meet Lady <9:19>.||Now get on home!
+004.5.011 Wait a minute!
+004.5.012 I'm <9:3>, princess of Kalxath.||There's something we really need the great sorcerer to tell us, and we've come all this way to ask.||Won't you show us the way?
+004.5.013 The princess of Kalxath? Hah, that's a good one!||Why would a princess come all the way out here? Pull the other one!
+004.5.014 What did you say?!
+004.5.015 It's been a long time, <9:8>.
+004.5.016 You're... <9:6>!||If it ain't <9:6>! Then that means this girl's the real princess?!
+004.5.017 Indeed.
+004.5.018 Well, well, beggin' your pardon, ma'am.||<9:6> here's told me the rumors about ya.
+004.5.019 Rumors? What kind of rumors?
+004.5.020 Ah, well...
+004.5.021 Uh... n-nothin' worth talkin' about, ma'am.
+004.5.022 <9:6>... What in the world have you been...
+004.5.023 N-now, now, now, now! Calm down, Princess!||First let me take ya to Lady <9:19>!
+004.5.024 Boys! I'm leavin' the guard here to you!
+004.5.025 Aye aye!
+004.5.026 Lady <9:19>! I've brought some folks who say they wanna see you.
+004.5.027 Welcome, everyone. I am <9:19>.
+004.5.028 Huh? She's been alive for hundreds of years...? But she looks so young!
+004.5.029 It's an honor to meet you, Lady <9:19>. My name is <2>.||I've come here because there's something I want to ask you. In fact...
+004.5.030 It is about Alhazard, the sword of darkness... is it not?||And what you wish to know is where the Dark Rod lies...
+004.5.031 Wow! How did you know?!
+004.5.032 The evil waves that fill the world. And the movements of the imperial army, which has begun to invade many lands.||What is more, there is one thing that always has to do with the places it invades: the dark demon sword, Alhazard...
+004.5.033 That's amazing! You can tell all that...?
+004.5.034 From these waves, it seems that Alhazard is not yet complete.||The accursed power of Alhazard must not be awakened.
+004.5.035 That's why we want to get the Dark Rod before the Empire does!||So that the Empire can't use the power of Alhazard!
+004.5.036 The Dark Rod is in the holy land of Raytel.
+004.5.037 The holy land... of Raytel.
+004.5.038 Heh heh heh, I see. I never thought it would be in such a place.
+004.5.039 That voice! <9:15>!
+004.5.040 D-did you say <9:15>?! That's the legendary sorcerer who's been supporting the Rayguard Empire from the shadows!||There's nobody studying magic who doesn't know of <9:15>!
+004.5.041 I've heard of him, too.||They say that besides his mighty magic, he's a master of scheming, and that many countries fell under the Empire's rule without a fight...
+004.5.042 Oh...? You know a good deal.||But now that I know where the Dark Rod is, there is no need to keep you alive.
+004.5.043 You will die here.
+004.5.044 <9:15>! Stop this!
+004.5.045 Heh heh heh...
+004.5.046 Even you, my lady, I cannot leave alive if you lend them your aid.
+004.5.047 <9:15>! You've got some nerve, showin' your face in front of Lady <9:19>!||Well, now that you're here, I'll put an end to your evil deeds!
+004.5.048 Heh...||And who should it be but <9:8>... I have sent your men on to the next world ahead of you.||Now you won't be lonely when you get there, will you?
+004.5.049 What?!!||I'll never forgive ya! I'm gonna kill ya with my own two hands!||Prepare to die!
+004.5.050 Heh, fool! Did you think I was your only opponent?
+004.5.051 Lord <9:15>. All is ready!
+004.5.052 What's this? It stinks of oil...
+004.5.053 Be careful! They're up to something!
+004.5.054 Two companies of the Ice Dragon Navy, here by order of Lady <9:14>!||We'll support you now!
+004.5.055 Right on time. Get to the fighting at once.
+004.5.056 Yes, sir! Leave it to us!
+004.5.057 Please listen, General <9:13>!||I can't put you to such trouble on my account, General.||Besides, we have our pride as the Empire's mightiest corps of mages.||If I were to borrow your help, General, Lord <9:15> would lose face!
+004.5.058 What do we do, General?||We never had enough troops to begin with, and we're on an operation right now...
+004.5.059 Isn't it obvious? Can you turn your back on someone who's willing to fight at the cost of her life?
+004.5.060 ...All right. Then I, <9:25>, will fight with everything I've got!
+004.5.061 Then let me ask you. Can you turn your back on someone who's willing to fight at the cost of her life?||You couldn't do it, either.
+004.5.062 Found a Rune Stone!
+004.5.063 Kh! After we came all this way...
+004.5.064 That's mean... Look at all these cuts I've got!
+004.5.065 Ah?! I guess I let my guard down. Sorry, I'm falling back!
+004.5.066 Whoa, damn! I can't die here! I'm falling back!
+004.5.067 Kh! They caught me off guard...
+004.5.068 Damn it! I got careless...
+004.5.069 <9:15>...||So you do mean to break the seal on Alhazard, no matter what...
+004.5.070 Heh, need you ask?||But the spell of rebirth has weakened your magic. Just how do you intend to defeat me?
+004.5.071 It is true...||In exchange for casting off the caster's aged body to be born again, the spell of rebirth returns their magic to its beginnings as well.||But that is no reason to stand by and let Alhazard be revived!
+004.5.072 I see... In that case, I shall not hold back.||You, too, shall die here!
+004.5.073 Like hell! You won't lay a finger on Lady <9:19>!
+004.5.074 Full of spirit as ever, I see...
+004.5.075 It seems the Empire truly means to break the seal on Alhazard.
+004.5.076 Let's hurry! We can't let the Dark Rod fall into the Empire's hands!
+004.5.077 Lady <9:19>, I'll guard the rear!||Keep right behind <2>!
+004.5.078 Thank you, <9:8>. I will think only of following <2>.
+004.5.079 Ah, the sky is so blue...
+004.5.080 Oh no! We couldn't protect her!
+004.5.081 I insisted on coming along, so I have to fight properly!
+004.5.083 I'm sorry... I'm supposed to be supporting everyone...
+004.5.084 You don't have to force yourself to fight. Leave the rest to us and fall back.
+004.5.085 I'm so sorry...
+004.5.086 Too weak... They don't seem to be worth my trouble.||I shall go on ahead to the holy land of Raytel.
+004.5.087 Camilla, I leave the rest to you.
+004.5.088 Understood.
+004.5.089 To turn a sword on me... How shallow of you...
+004.5.090 To think there was anyone who could outdo me...||But now is not yet the time to settle this. I shall go on ahead to the holy land of Raytel.
+004.5.091 But before that, let me repay you for this wound.
+004.5.092 Camilla, I leave the rest to you. Do not let a single one escape.
+004.5.093 Leave it to me...
+004.5.094 Do not let them escape.
+004.5.095 Yes! Understood!
+004.5.096 You won't get away!
+004.5.097 Even with General <9:13> himself lending me a hand...||But... I've done my part... well enough...||By now, Lord <9:15>... has the Dark Rod... Kah!
+004.5.098 You'd better... hurry all you can. By now, Lord <9:15>... has the Dark Rod... Kah!
+004.5.099 Damn you, you're good. I've no choice. Retreat!
+004.5.100 But, General <9:13>, we can still fight!||And hasn't the enemy lost a good many soldiers?!
+004.5.101 Leave it. The flames are spreading fast. Any more of this would be dangerous.||The only time a soldier may lose his life is in battle with the enemy.||Don't do anything so foolish as to die in a fire.||Besides, we're on an operation. We can't stay here forever.
+004.5.102 Yes, sir. Got it!
+004.5.103 Farewell, youngsters! You'd better hurry all you can.
+004.5.104 I will avenge <9:25> myself!||But we're on an operation. We can't stay here forever...
+004.5.105 Don't you die, youngsters! I'll take your heads with my own two hands!||So I can lay them before <9:25>'s grave!||Farewell, youngsters! Enjoy your short lives while you can!
+004.5.106 You're good, boy! But the next time we meet will be the end of you!
+004.5.107 No! Lady Camilla, beaten...?
+004.5.108 They're strong! Retreat!
+004.5.109 Damn it! How pathetic. I'm retreating.
+004.5.110 Tch! No choice. Retreat!
+004.5.111 D-damn you, how dare you...
+004.5.112 They mustn't get away! Kill them, no matter what!
+004.5.113 Are you serious?! If you do that, you'll be caught in the flames, too!
+004.5.114 Don't underestimate us! Who cares if the flames burn us?!||We're ready to throw our lives away for the Empire at any time!||Now, let's go! Kill every one of them!
+004.5.115 Ugh, I'm dying...
+004.5.116 If we fail here, Lady <9:14> will be furious. I'm scared of what she'll...||...N-no, I mean, on the honor of the Ice Dragon Navy, we can't lose!
+004.5.117 I wonder who this <9:14> is? They sound really scared of her.
+004.5.118 She's the general who leads the Ice Dragon Navy, one of the Empire's two great armies. I hear she's a cruel woman.
+004.5.119 The Ice Dragon Navy, huh...? We'll have to fight them sooner or later.||But for now, breaking through here comes first!
+004.5.120 How could I lose?!
+004.5.121 Kuhh...
+004.5.122 If they get me... then what did I... come here... for...?
+004.5.123 Eeek! Mommy...
+004.5.124 Ha ha ha! This place is gonna be your grave!
+004.5.125 <9:25>! They're tough opponents! Don't let your guard down!
+004.5.126 What're you saying, General? There's no way I, <9:25>, could fall behind a bunch of kids like that.
+004.5.128 Not yet, not yet! You can't beat the great <9:25> with just that!
+004.5.129 Guh! ...Blood?||Th-they got me...? Me...? That bunch of... kids...?
+004.5.130 <9:25>! You fool! I told you not to let your guard down!
+004.5.131 Heh heh heh...||I'm sorry, General... I never thought those kids'd be this strong...||...Looks like this is as far as I get to ride beside you in battle, General.
+004.5.132 I won't allow it! I won't! I choose the place where you die!||You mustn't die yet!
+004.5.133 General... <9:13>... I, <9:25>... will lead the vanguard... in the next world...
+004.5.134 <9:25>...||...Captain <9:25>. You met a splendid end. I will never let your death be in vain!
+004.5.135 Here I come, boy! I'll repay you right here for Kalxath Castle!
+004.5.136 General <9:13>! Please, I beg you.||I have my pride as one of the Black Dragon Mages. If I were to borrow your strength as well, General...
+004.5.137 Listen, Camilla. I didn't come here to save you.||I just happened to run into the enemy in the middle of carrying out an operation.||But I won't stick my nose in. I'll do as I please over here.
+004.5.138 ...Thank you, General. I will never forget this kindness as long as I live.
+004.5.139 Y-you, boy!
+004.5.140 General, please fall back!
+004.5.157 It's nothing... Just a scratch... Guh...
+004.5.158 You can't, not with that wound! Leave this to us and retreat!
+004.5.159 Forgive me. The rest... is up to you...
+004.5.141 Understood, sir.
+004.5.142 General!
+004.5.144 General <9:13>!
+004.5.145 Because of the oil, the fire seems to be spreading quickly.||If the enemy holds us up, the flames will swallow us.
+004.5.146 Lady <9:19>, please follow behind me! I'll take down the enemies in front!
+004.5.147 I understand.
+004.5.148 <2>! We're countin' on ya!
+004.5.149 By the way, Lady <9:19>. Can I call you Teacher from now on?||The thing is, I'm training to be a sorcerer. So I'd like to be a famous sorcerer's apprentice.
+004.5.150 I've always thought so, but you really are happy-go-lucky, <9:4>. How about worrying about the flames a little?
+004.5.151 But I might never get another chance like this!||I don't think you'd understand, <9:3>, but for a sorcerer, finding a powerful teacher is a matter of life and death!
+004.5.152 ...I am sorry. I do not intend to ever take another sorcerer's apprentice.
+004.5.153 Whaaat?! N-no way... Haaah, what a letdown...
+004.5.154 Hey, cheer up. Don't get so down about it...
+004.5.155 Don't falter! You mustn't let them take one more step!
+004.5.156 Don't mess with me!
+004.5.162 Wait!
+004.5.163 It seems he has used Teleport.||Let us make our escape from here quickly as well.||At this rate, <9:15> will take the Dark Rod.
+004.5.164 They seem to have been driven into a tough spot.||Even if they're the Black Dragon Mages, we can't leave them be... <9:25>, we'll help them!
+004.5.166 General <9:13>?! There's no need for you to concern yourself with the likes of me.||I'm still a company commander of the Black Dragon Mages. Even if I'm the last one left, I won't let them past!
+004.5.167 You should accept a man's kindness gracefully. There's no use being stubborn.
+004.5.168 Kh, at a time like this!
+004.5.169 <2>, you must not talk so weakly.||For the sake of that feather ornament...
+004.5.170 ...? What about this tiara?
+004.5.171 We will speak of that later. For now, we must escape from here.
+004.5.172 Is everyone safe?!
+004.5.173 I-I'm alive, somehow.
+004.5.174 But now that he knows where the Dark Rod is, we cannot stop to rest.||We must get the Dark Rod before <9:15> does.||I, too, will lend you my strength.
+004.5.175 Thank you.
+004.5.176 So that means I get to go wild again for the first time in ages!
+004.5.177 I messed up this time, but I'll fight a little better next time...
+004.5.178 <9:8> has joined you!
+004.5.179 Ah, yes, we were speaking of your tiara.
+004.5.180 This tiara is a keepsake from my father. It's supposed to have been passed down in my family for generations...||What about it?
+004.5.181 Since we have the chance, let me tell you now.||Long ago, I served a certain royal family...||The prince of that time wore the same tiara as you. And so did his son...
+004.5.182 Doren, who taught me the sword, had told me about it, but I never thought it was really true...||So I'm a descendant of the royal family of Baldea.
+004.5.183 That is so. You are the one guided by the Light.||Those guided by the Light... are the ones chosen to win the war over the dark demon sword, Alhazard.||For the Descendants of Light, the battle over Alhazard is their mission, one might say.
+004.5.184 I see...||But it isn't for some mission that I'm trying to stop Alhazard from being revived.||If the Empire gets hold of the power of Alhazard, there'll be war all over the continent...||So we have to stop the Empire's ambition, no matter what!
+004.5.185 By the way, what are we going to do about <9:1>?||I think it'd be dangerous to take her with us...
+004.5.186 <9:1>.||...You promised. Go back to Kalxath now.
+004.5.160 Sir <2>, that's not possible.||As long as the imperial army is after Lady <9:1>, it's far too dangerous to send her back to Kalxath alone.||And we don't have the time or the forces to see her there.
+004.5.189 He is right.||We must not let <9:15>... let the Empire take the Dark Rod.||We must hurry to Raytel, as quickly as we can...
+004.5.161 Please, <2>! I'll fight, too!||I know I might get in everyone's way. But I can't stand it any more! Being left alone...
+004.5.190 <9:1>... All right.||But don't push yourself.
+004.5.193 Now, let us head for the holy land of Raytel!
+004.5.194 Heh heh heh... Now, farewell, you fools...||Burn in the flames and rot!
+004.5.195 I knew it! That's what the oil was for!
+004.5.196 We're downwind here! At this rate, the flames will surround us!
+004.5.197 The flames will not follow us across the river. Let us hurry to the far bank.

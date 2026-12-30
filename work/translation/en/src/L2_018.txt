@@ -1,0 +1,134 @@
+018.5.019 I never imagined they would push this far into our territory.
+018.5.020 Hm.||To think that a single man has that much power...||I suppose that's Langrisser for you.
+018.5.021 Then again, when I think of how His Majesty founded a nation, it may be possible after all.
+018.5.022 They should be here soon, shouldn't they?
+018.5.023 Yes. All right, prepare to meet them!||If we lose, the enemy will get inside the castle.
+018.5.024 We're ready to meet them.||This is it, sir.
+018.5.025 Everyone, listen well!||Now is the time to show what we Blue Dragon Knights can do. Give it everything you have!
+018.5.026 Yeaaah!
+018.5.027 ...<9:12>.
+018.5.028 ...So you've come, <2>.
+018.5.029 <9:12>! Do you really think the power of darkness will bring peace?!||Please, surrender! There's no need to fight any more.
+018.5.030 ...Heh. Such words, at this late hour?!||We Blue Dragon Knights neither run nor hide! We will fight with pride to the very end!
+018.5.031 ...I can't stop him. His feelings are flowing into me, so strongly that it hurts...||I... I can't stop him...||...||But...
+018.5.032 So you have finally made it this far.
+018.5.034 Let me show you all something interesting.
+018.5.035 <9:19>!
+018.5.036 A foolish sorceress who tried to bring down this castle.||It seems she took the power of Alhazard far too lightly.
+018.5.037 Wait, <9:15>.
+018.5.038 I have no intention of carrying out a plan as low as taking a hostage.
+018.5.039 This battle is between <2> and me!||Not even you may lay a hand on it, <9:15>. Stay out of this!
+018.5.040 Heh heh heh... You are soft, <9:12>.||But that is also what is good about you...||Then, for the sake of your chivalry, I shall let this woman go. Do not regret it.
+018.5.041 Then I, for my part, shall go and prepare a welcome for them. I hope it will prove unnecessary.
+018.5.042 <9:15>...
+018.5.043 <2>! Now we can both fight with all our might!
+018.5.044 <9:12>! Why do you go so far to fight?!||Because <9:21> released the power of Alhazard, something terrible is about to happen to the world!
+018.5.045 Please, <9:12>! No more of this useless fighting!
+018.5.046 To unify this war-torn world and build peace, we need power!||...Even if it is the power of darkness!
+018.5.047 Lord <9:12>! We're ready to charge! We can fight at any time!
+018.5.048 <2>! The time has finally come to settle this! I won't go easy on you!
+018.5.049 This is madness... But is there no other way...?||Let's go, everyone!
+018.5.050 If we lose here, there's nothing left behind us. Fight as if your lives depend on it!||You are the elite, the very best of the Blue Dragon Knights. Show me a battle worthy of that name!
+018.5.053 ...No, I'll say no more...
+018.5.054 ...<9:12>...
+018.5.055 Glory to the Rayguard Empire, and to the Blue Dragon Knights!!
+018.5.056 Stop, <9:12>!||Why? Why do we have to fight?||If we could all join hands, the war would be over.
+018.5.057 ...||If it were only the war between us and you, then yes, we could end it...||But in every age, people have gone on fighting.||Even when this war is over, they will repeat the same mistakes...||That's why, to end this war-torn world, we must build an ideal, unified nation by means of power.||And together with His Majesty, I swore to the dream of conquering the continent! With him, it can be done.||And that is the shortest way to a world without conflict!||For the sake of that ideal, <2> is in the way.
+018.5.058 Why...? Why do you have to go this far to fight?
+018.5.059 I don't want to go on washing away blood with blood.||The Empire or <2>. Whichever has the power will be able to lead this continent to peace...
+018.5.061 Now, here I come, <2>!||Don't hold back. Come at me with all your might!
+018.5.062 A red medicine bottle hangs from the wall ornament. Will you drink it?
+018.5.063 AT went up by 1 point!||Somewhere, you heard another bottle break.
+018.5.064 A blue medicine bottle hangs from the wall ornament. Will you drink it?
+018.5.065 MP went up by 2 points!||Somewhere, you heard another bottle break.
+018.5.066 <9:12>... Is there no way to stop you any more?
+018.5.067 ... You must know how I feel.||I could never betray the Empire... no, His Majesty <9:21>.||I want to be fighting at His Majesty's side to the very end.
+018.5.068 <9:12>!||You must hate war more than anyone, so why do you keep on fighting?
+018.5.069 It's true that war brings nothing but sorrow.||But as things are, conflict will never die out.||Someone has to unify this continent and build an ideal nation.||For that, the least amount of fighting can't be helped.
+018.5.070 Can't you see that what you're doing is wrong?!
+018.5.071 I was born in this glorious Empire, and raised in the Empire...||And I became the leader of the proud Blue Dragon Knights!||I could never run from the path that I chose for myself!
+018.5.072 Kh!
+018.5.073 So I've won... It was a hard battle.
+018.5.074 Is this as far as I go...?
+018.5.075 Heh... You've gotten better, <2>. But you shall not pass!
+018.5.076 Whoaaa! This is too tough for me...
+018.5.077 That's the Blue Dragon Knights for you! You've got to win, <2>!
+018.5.078 Kh! Did I let my guard down...?
+018.5.079 Tch! They got me...
+018.5.080 Eeek! I'm sorry, <2>.
+018.5.081 Not yet. Until I stop <9:12>... Until I stop him...
+018.5.082 Don't push yourself! Leave the rest to me and fall back, <9:2>!
+018.5.083 <9:12>...
+018.5.084 ...Forgive me, <9:2>...
+018.5.085 ...I'm sorry. I'm not strong enough...
+018.5.086 I, too... will support you...
+018.5.087 <9:19>! Don't push yourself! Please leave this to us.
+018.5.088 That's right! Please rest, Lady <9:19>!
+018.5.089 ...I understand.||Everyone, I am counting on you. Please seal Alhazard away, whatever it takes...
+018.5.090 Ahh... Not until we take back Alhazard...
+018.5.091 Ungh... I'll never do, like this...
+018.5.092 Even if it costs me this life, I will defeat you! Here I come, <2>!
+018.5.093 That's just what I want!
+018.5.094 <2>! Fight me!
+018.5.095 I can't... let you... pass...||Kh.
+018.5.096 Kh! You're good...
+018.5.097 Lord <9:12>! Please fall back!
+018.5.145 I can't fall back over a wound like this!
+018.5.146 You mustn't, sir!||If you were to fall here, Lord <9:12>, who would protect the Empire tomorrow?!
+018.5.143 He's right! We'll take charge here!
+018.5.099 Y-you men...
+018.5.100 We'll buy you time, no matter what.||In the meantime, please regroup!
+018.5.101 ...||All right. I'm counting on you...
+018.5.102 Farewell, sir... Please take care of the Empire.
+018.5.103 Don't die...
+018.5.106 Uwoooh!
+018.5.107 Is this as far as I go...?
+018.5.108 Lord <9:12>...
+018.5.109 Charge!!
+018.5.110 Ungh! You won't reach... His Majesty...
+018.5.111 Ugh...||Lord <9:12>, I'm... so sorry...
+018.5.112 Charge!
+018.5.113 Prepare to die!
+018.5.114 Lord <9:12>... It seems this is as far as I go...
+018.5.115 <9:18>! I won't allow you to die!||Have you risked your life in battle all this time just to die in a place like this? Don't die, <9:18>!
+018.5.116 ...I'm... so sorry...||Please... with His Majesty... make the dream... of a unified continent... come true...
+018.5.117 I won't allow you to go to hell before me!||Open your eyes, <9:18>! Please, open your eyes!
+018.5.118 ...I've lost yet another comrade...||Let's put an end to this age, and soon. We or <2>, one or the other can surely do it.||That must be the best way to honor all the soldiers who've thrown away their lives for the Empire...
+018.5.119 <9:12>...
+018.5.120 Lord <9:12>... It seems this is as far as I go...||Please... with His Majesty... make the dream... of a unified continent... come true...
+018.5.121 Impressive!||But in this battle, we can't take a single step back! Even if it costs us our lives!
+018.5.122 As if we, the elite, would lose to the likes of this!
+018.5.123 N-not yet... Ugh!
+018.5.124 Lord <9:12>!
+018.5.125 I can't... let them... beat me...||Gaah!
+018.5.126 So of all the glorious Blue Dragon Knights, I am the only one left...
+018.5.127 Give up, <9:12>. The battle is already decided!
+018.5.128 Heh! To think that my knights would be beaten by a man like you.
+018.5.130 But I'm the man who has led the Blue Dragon Knights. I can't fall back here!
+018.5.131 Please, <9:12>! No more!!||I don't want to fight you any longer!
+018.5.132 <9:2>... I... for you, I...||No, I have no right to say such a thing...||I will fight to the end! For the sake of the soldiers who died, too.
+018.5.134 This is the last time! Here I come, <2>!
+018.5.135 An oath... huh?
+018.5.136 ...What an idiot...
+018.5.137 He just didn't know any other way to live, <9:12>...
+018.5.138 Even when <9:22>'s spell was controlling me as the <9:20>...||he alone treated me like an ordinary woman.
+018.5.139 He had a warmer heart than anyone, and he wished for peace from the bottom of it...
+018.5.140 ...!!
+018.5.142 <2>... I can feel the waves of darkness, quite close by.
+018.5.144 Alhazard is beneath this castle. Most likely, in the underground temple.
+018.5.141 All right, let's go on. We'll end this, as soon as we can.
+018.5.000 The army of the Descendants of Light has landed, and seems to be heading this way.
+018.5.001 Good work. Keep a close watch.
+018.5.004 Forgive me, Your Majesty.||I never thought that the Descendants of Light could do this much...
+018.5.005 What is past cannot be helped.||If they defeat me, it only means that I was never more than that.
+018.5.006 Your Majesty...
+018.5.007 It is <9:12>. I'm coming in.
+018.5.008 <9:12>.||The defense of the castle... No, that is not what I should say to you now...
+018.5.010 Your Majesty!||I, <9:12>, have come with my first and last request.||Once more, just once more, please give me the chance to fight the Descendants of Light fair and square!
+018.5.011 No!||The Blue Dragon Knights are the key to defending the castle. To divide those forces...
+018.5.013 Very well...
+018.5.014 But, Your Majesty!
+018.5.015 <9:12>, leader of the Blue Dragon Knights! Defeat the Descendants of Light, right before my eyes!
+018.5.016 Yes, Your Majesty! Even if it costs me my life!
+018.5.017 Are you certain of this, Your Majesty?
+018.5.018 Forgive me, <9:15>...||When I look at him, I remember the days when I was nothing but a mere mercenary...||He is like me...||As I was then, when I could do nothing but cross swords on the battlefield, yet every day felt full...

@@ -1,0 +1,100 @@
+038.5.000 Is Baldea near?
+038.5.024 Old swordsman <9:7>, what you say is nothing but an ideal.||On my travels, I've seen the harm that war brings until I was sick of it.||I don't want to see a world like that any more!||We have to end this cruel age as soon as we can!
+038.5.025 ...A heart that hates war, is it?||To throw away your ideals because of it... That's a sad thing.
+038.5.026 I don't think that what I'm doing is the best way.||But the way things are, I can't believe that war will ever go away.||So I want to bet on whatever chance there is, even a small one.
+038.5.027 ...I see. So you have your own doubts, too.||Then I'll teach you! I'll teach you the road to true peace! Now, come!
+038.5.028 Do your best, everyone! This is where it's decided!
+038.5.029 After all that taunting, it looks like they mean to stay on the defensive.
+038.5.030 Hmph. Cowards...
+038.5.031 They may be plotting something. Let's be careful as we advance.
+038.5.032 They're not attacking. It looks like they're plotting something.
+038.5.033 You're right. We should move carefully.
+038.5.034 Let's go, all of you! Strike the enemy down, all at once!
+038.5.035 Whoa! Serpent Knights!
+038.5.036 He had them hiding underwater!
+038.5.037 Playing clever little tricks...!
+038.5.038 What?! It was an ambush?!
+038.5.039 You fell for it! Catch the enemy between us!
+038.5.041 This is bad. At this rate, we'll take heavy losses.
+038.5.042 Hm. We should avoid charging in blindly.||Why don't we fall back for now, and re-form our lines?
+038.5.043 It's true, there's no need to force a charge.
+038.5.044 In the clearing lies a metal plate, badly rusted.
+038.5.045 Will you pick it up?
+038.5.046 The metal plate suddenly gave off light, and turned into a beautiful shield!
+038.5.048 The metal plate quietly crumbled away.
+038.5.049 The water flows differently here, and only here. Will you take a closer look?
+038.5.050 When you put your hand in the water, something leapt into it!
+038.5.052 ...I don't have any doubts now!
+038.5.053 To fall here, after coming this far...
+038.5.054 Whoa! I messed up, sorry!
+038.5.055 Heh, turning your sword on me? Some people sure are reckless!
+038.5.056 Damn it! I blew it!
+038.5.057 How could this be...?!
+038.5.058 Y-you scratched my beautiful face! I'll remember this!
+038.5.059 Lord <9:12>! Please give me your instructions!
+038.5.060 What shall we do, <2>? That one still has little experience, and can't stand up to the enemy.
+038.5.061 You're right. Maybe we should have that soldier stand by...
+038.5.062 Will you have the soldier stand by?
+038.5.063 Leave this to us, and stand by where you are.
+038.5.064 I'll leave it to your judgment. But don't push yourself too hard!
+038.5.066 Ungh! Lord <9:12>...
+038.5.067 Don't push yourself! Leave this to us and fall back!
+038.5.068 But...
+038.5.069 Just fall back. We need you to guide us to Baldea.
+038.5.070 Ungh!
+038.5.071 Don't push yourself too hard. We need you to guide us to Baldea.
+038.5.072 The imperial army's not bad!||But old as I may be, my sword hasn't clouded over. Now, let's have a fair fight!
+038.5.073 I can't let you Imperials have Langrisser!
+038.5.074 Nngh, I can't go on. Is there nothing for it but to fall back...?
+038.5.075 You told me that it's only natural for those with power to become rulers.||But have you never thought that it's that way of thinking that brings about conflict in this world?
+038.5.076 You have doubts about what you're doing.||That may be far better than being so full of doubt that you can't do anything.||But you no longer have the time for doubting at your leisure.||It'll be too late for regrets once you can't turn back any more. Remember that, at least.
+038.5.077 What you're doing now isn't building an ideal peace.||You've noticed it yourself, and yet you live with your face turned away. It's a sad thing.||I'd say that even now, it's not too late...
+038.5.079 We'll meet again, I'd wager.||I hope that you'll have thought it over by then...
+038.5.081 Charge! Scatter the imperial army!
+038.5.082 Ungh! How careless of me...
+038.5.083 How long can you hold out against our waves of attacks?!
+038.5.084 I-I can't go on... Gahh!
+038.5.085 Impossible?!
+038.5.086 Uwoooh!
+038.5.087 I'm not going to die... I'm not...
+038.5.088 I may have underestimated the power of the imperial army...
+038.5.089 I won't let you... through...
+038.5.090 You're pretty good...
+038.5.091 Charge the enemy together with the sailors!
+038.5.093 I won't lose to the likes of the Empire!
+038.5.094 Aah! I can't...
+038.5.095 You flying units, use your mobility and strike the enemy where they're weak!
+038.5.097 I-I'm falling!
+038.5.098 I've lost...
+038.5.099 I never thought you'd make it this far...||That's the imperial army for you. You're not like the outlaws I've fought until now.
+038.5.100 Of course not! We are not invaders drunk on power!
+038.5.101 I told you, didn't I? I didn't join the Empire because I longed for power!||I'm helping the Empire because it has the power to unify the continent!
+038.5.102 Wh... what?! They beat the Serpent Knights...!?||Hmm... I mustn't take them lightly!
+038.5.104 It looks like it's over.
+038.5.105 They put up quite a fight.
+038.5.106 They're all the same once I get my hands on them.
+038.5.107 Anyway, that means there's nothing left between us and Baldea...
+038.5.108 All right, let's head straight on to Baldea Castle!
+038.5.001 Yes, sir! It's just beyond this village!
+038.5.002 I see. Let's hurry on as fast as...
+038.5.003 Hold it! Are you the Imperial soldiers who've been troubling the people around here?
+038.5.004 Huh? What nonsense are you talking?
+038.5.005 Answer my question!
+038.5.006 We are indeed men of the proud Rayguard Empire. Do you have business with us?
+038.5.007 Hrmm, I knew it!||You scoundrels, bringing war to this peaceful land! I, <9:7>, will teach you a lesson!
+038.5.008 Wait!||We only want to get Langrisser! I want to avoid any unnecessary fighting. Please, let us through!
+038.5.009 That's exactly why I call you scoundrels!||If you won't come to me, then I'll come to you!
+038.5.010 Whoa! That old man's serious!
+038.5.011 Either way, we've got no time for a detour.
+038.5.012 There's no other way. Let's fight them, without killing them.||If they lose the will to fight, they may quiet down. Let's go, everyone!
+038.5.013 You there, the red-haired youngster! What's your name?
+038.5.014 I'm <2>.
+038.5.015 You don't look like an Imperial to me. You've got strange eyes.||Why are you helping the Empire?
+038.5.016 If the Empire unifies the continent, there should be no more war.||Even if it's unified by power, it should be much better than it is now!
+038.5.017 Unification by power is only a passing peace.||Someone with even greater power will come along and disturb it. Is a peace like that good enough for you?
+038.5.018 Well...
+038.5.019 It's only natural
+038.5.020 That's not what I mean
+038.5.021 I don't really know
+038.5.022 Of course it is. The ones with more power have the right to rule the continent.||Trying to stop the war by understanding each other would take far too long.||There's no knowing how many people would lose their lives before then.||So the only way to have fewer victims is to unify it quickly, by power.
+038.5.023 ...I see.||If you joined the Empire of your own will, I'll say nothing more.||Then let's fight, each of us for the ideal we believe in!

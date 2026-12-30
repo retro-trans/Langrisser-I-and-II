@@ -1,0 +1,118 @@
+051.5.093 So this is the end of the Descendants of Light. An age has ended...
+051.5.094 A true warrior carves the deaths of those he has beaten into his heart, and grows stronger.
+051.5.095 It could be me tomorrow...
+051.5.096 Ah, how gloomy! I can't stand this sort of thing!
+051.5.097 But it's a shock for me.||I was going to ask her to teach me magic once the war was over...||I know! I'll have <9:15> teach me!
+051.5.098 ...I shall consider it.
+051.5.100 Are you <9:18>'s messenger? What is it? Speak.
+051.5.101 <2>! This is terrible!
+051.5.102 What's the matter? Why are you in such a panic?
+051.5.103 Please return to the imperial capital at once!||Monsters are attacking Rayguard Castle!
+051.5.105 They took us by surprise while the soldiers were away, and we're losing badly!||His Majesty and Lord <9:18> are holding them off right now! Please return at once!
+051.5.106 Before he is a king, His Majesty is a valiant warrior.||He won't be beaten by mere monsters.||But just in case, we had better hurry.
+051.5.107 But the enemy has a powerful sorcerer, too.||They're no ordinary monsters!
+051.5.108 I understand.||Your horse looks worn out. Leave the rest to us, and take a rest for a while.||Let's go, everyone! We have to get to Rayguard Castle as soon as we can!
+051.5.109 So you've made it this far! But I'll take you down, even if you're the only one!
+051.5.110 It's... nothing... Ugh... gueh...
+051.5.111 Rot away before my magic!
+051.5.112 I can't... go on...
+051.5.113 I thank you... It was the last battle of my life, and the best.
+051.5.114 I won't let you into this fort!
+051.5.115 Lady <9:19>... I leave the rest to you...
+051.5.116 P-Princess...
+051.5.117 I'll scatter you Imperials myself!
+051.5.118 If it weren't for you people, it would have been peaceful around here! I'll never forgive you!
+051.5.119 <2>... Take my sword!
+051.5.124 I really wanted... to fight at your side...||If I weren't the princess of Kalxath...||If only I'd been freer... I could have followed you, <2>, without a second thought...
+051.5.126 ...I'm sorry. I'm only troubling you, saying this...||But... please... Hold me... like this... Tight... ...||Ahh... It's so warm... <2>... I... love...
+051.5.130 I was prepared for this to happen. There's no use grieving now.||...But until we've destroyed the forces of darkness, we can't afford to lose!||If we do, then <9:3> and the others can never rest in peace.
+051.5.131 I'll avenge the fliers of Kalxath!
+051.5.132 I-I'm sorry! I couldn't avenge you!
+051.5.133 Don't get full of yourself!
+051.5.135 Off to intercept the enemy now!
+051.5.136 I'm counting on you!
+051.5.137 Raaah! Charge, boys!
+051.5.138 Try again another day!
+051.5.139 D-damn it...
+051.5.140 Damn you, Imperials! You won't get home alive!
+051.5.141 This is for Lord <9:37> and Lord <9:5>! Take this!
+051.5.142 Forgive me, people of Salrath... I couldn't avenge... his lordship...
+051.5.143 I won't lose! Until we've defeated you, there's no hope for us!
+051.5.144 Lord <9:37>, Lord <9:5>... Now I'm coming... to your side...
+051.5.001 Ah, that was fun!
+051.5.002 Princess! You've sneaked out of the castle again!||If you have the time to play, why don't you study a little of the art of war?! You are this country's...
+051.5.003 ...And the weather was so nice, too...
+051.5.005 Hey there! At it again, you two?!
+051.5.006 <9:8>!
+051.5.007 <9:8>, you know what? <9:6>'s being...
+051.5.008 Huh?
+051.5.009 Where did you go, <9:6>?
+051.5.010 Hey, <9:8>! <9:6>'s...
+051.5.011 <9:8>!?||Hey, where did you go? You two! Hey!||Where did you gooo?!
+051.5.013 ...<9:3>?
+051.5.015 Huh!? Y-yes!?
+051.5.016 What is the matter?
+051.5.017 ...I must be tired. I think I was dreaming for a moment.
+051.5.018 ...Are you all right?||The final battle is about to begin. If you do not want to fight, you should leave here while you can...
+051.5.019 I-I'm all right!||Really, I'm just a little tired.
+051.5.020 Pardon me for interrupting! It seems the imperial army is here!
+051.5.021 Wh-what's this fort...?
+051.5.022 There wasn't supposed to be any fort around here.||When in the world did they get it ready?
+051.5.023 It looks surprisingly well built, too.
+051.5.024 So we have let them come as far as this.
+051.5.025 Then... <9:8> really is...
+051.5.026 He passed away, after I made him a promise.||After I promised him that whatever happens, I'll destroy the darkness, no matter what...
+051.5.027 To the very end, he was worrying about you, Lady <9:19>.||He asked us not to fight you, if we could help it...
+051.5.028 I am sorry, <9:8>. For letting this happen to you...
+051.5.029 ...Lady <9:19>. No, let me call you Teacher, as I once did.||If you will put away your sword quietly, Teacher, then let us stop this battle. Its outcome is already clear.
+051.5.030 As if we could ever surrender!||How many people do you think have lost their lives for us?!
+051.5.031 Even if I am the only one left, I will fight to the end. That is our answer.
+051.5.032 I see. Then we have no choice but to fight!
+051.5.033 Did we make it in time!?
+051.5.034 Who are you? Why are you here?
+051.5.035 We're from Salrath!||We've come to set the regrets of Lord <9:37> and Lord <9:5> to rest!
+051.5.036 Please, let us avenge them!
+051.5.037 So even <9:37> has... We have lost a good man.
+051.5.038 The wishes of the people of Salrath rest on our shoulders!
+051.5.039 Until we've avenged his lordship, we can't go back to Salrath!
+051.5.040 They are the very best of the Imperials. ...Please be careful.
+051.5.041 It's about time. Everyone, let's strike back!
+051.5.042 Heh! Let's teach 'em a lesson!
+051.5.043 Please, do not push yourselves too hard!
+051.5.044 Fliers and sailors, don't move carelessly! Work with the units in the fort to defeat the enemy!||Don't miss your chance!
+051.5.046 Understood! Just you watch us!
+051.5.047 Well, Teacher? You can no longer hope to win. Do you not mean to surrender?
+051.5.048 As a Descendant of Light, I cannot abandon Langrisser.
+051.5.050 From out of nowhere, a voice rings out.||"It has been long since a human came to this island... If you have business with me, call out my name..."||What will you call out?
+051.5.051 <9:69>!
+051.5.052 <9:68>!
+051.5.053 Odin!
+051.5.054 "It seems you have no business with me..."
+051.5.056 "My name is Odin. I shall lend you my strength..."
+051.5.057 Obtained Odin's Shield!
+051.5.058 At the bottom of a scorched hole, you can see a pointed piece of metal. Will you pick it up?
+051.5.059 Obtained the Flame Lance!
+051.5.060 <9:3>, surrender! I don't want to cut you down!
+051.5.061 What are you saying, at this late hour?!||Besides, if I surrendered here, what did <9:6>, Teacher <9:7>, and the soldiers of Kalxath die for?!||For their sake, too, I can't lose! At the very least, I can't run away!
+051.5.062 I'm sorry, <9:8>. I couldn't keep my promise...
+051.5.065 So it's true that people with their backs to the wall are stronger than they really are...
+051.5.066 Guh! My sword's no good against them? Damn it! I'm retreating!
+051.5.069 Did I let my guard down...?
+051.5.070 You're a foolish girl, too.||You're really in love with <2>, aren't you? You should just be honest with yourself.
+051.5.072 This isn't like me! To have trouble with something like this... I must be tired.
+051.5.073 Hrmm! They're pretty good!
+051.5.074 With my magic, I shall set you free from your curse, Teacher.||From the curse that goes by the name of Descendant of Light!
+051.5.075 ...Teacher. I have dreamed of fighting you before I die.||You, who have been reborn over and over, and are called the legendary great sorceress...
+051.5.076 Of all those I have taught, you had the greatest magic of all...||...But you cannot have studied it so that humans could fight each other!
+051.5.079 I cannot die here. Not until the day I defeat the darkness...
+051.5.080 ...It may be that the mission of the Descendants of Light, too, is about to end.||If people can strike down the darkness with their own hands, without relying on us, then perhaps that is for the best.||If you have the strength to destroy the darkness, then there is no longer any reason for us to fight.||But I want to see for myself. I want to see whether this world can be left to you!
+051.5.082 You must have noticed, Teacher.||Because I tried so many forbidden spells, almost all of my body has already been eaten away by magic.||There was no knowing how many years it would take for you all to grow up, and then to destroy the darkness.||I did not think that I would last until then. And so I staked what life I had left, and founded the Empire together with His Majesty.||His Majesty <9:21> had the strength to do it, and people looked up to him. I staked it all on that!||Heh, it seems I have talked too much. Let us end this now!
+051.5.083 Lady <9:19>!
+051.5.084 Lady <9:69> gave me the role of guiding the Descendants of Light, and it seems this is as far as I go...||...<9:3>. I am sorry to have dragged you into this...||From now on, you may live as you like... No... Live for your own sake. And for mine, too...
+051.5.085 ...Yes, Lady <9:19>...
+051.5.086 <9:15>...||You know what I want to say, don't you...?||You must put the darkness... <9:22> and <9:68>... in their graves, and rid this world of them, no matter what.
+051.5.087 ...I leave it to you, <9:15>...||Now I can... go... in peace...
+051.5.088 ...||Never... never again... must this...
+051.5.089 Goodbye, <9:19>. And <9:3>...
+051.5.090 Aaah! Now it seems it is over for me, too.||...<9:15>. Now that you have defeated me, you know what you must do, don't you...?||You must put the darkness, <9:22> and <9:68>, in their graves, and rid this world of them, no matter what.
+051.5.145 Leave it to me, Teacher.||I, <9:15>, shall sever the curse of your fate.||I shall put the people of darkness in their graves, without fail.||Please rest in peace, Teacher...

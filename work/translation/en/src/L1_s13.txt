@@ -1,0 +1,192 @@
+013.5.000 My prince, terrible news!||A great pack of werewolves is attacking the town!
+013.5.002 What?!||We're going to help, right now!
+013.5.003 Fuhya hya hya hya...||I'm afraid not, Prince of Baldea...
+013.5.004 Who are you?!
+013.5.005 Oh, how rude of me.||I am called <9:37>. Do remember me...
+013.5.006 I don't care who you are. Get out of our way!
+013.5.007 That I cannot do.||Those people are to be sacrifices to our holy god.
+013.5.008 Fuhya hya hya hya...||Slaughter every one of the good townsfolk!
+013.5.009 WAOOOON!
+013.5.011 Damn it!||There are more over there!
+013.5.012 Hurry, everyone!||The safety of the townspeople comes first!
+013.5.014 I won't let you do any more harm!
+013.5.015 It's no good...||At this rate, the townspeople will...
+013.5.017 Lady <9:1>!||Are you all right?!
+013.5.018 I'll fall back and have my wounds treated.||Hold on until then!
+013.5.019 This'll finish you!
+013.5.020 Damn!||They got my knee! I leave the rest to you!
+013.5.021 We have to hurry and save everyone!
+013.5.023 Don't screw with me!
+013.5.024 Kh, that was careless!
+013.5.026 I can fight no more...
+013.5.027 I won't let you have your way!
+013.5.028 Damn!
+013.5.029 You monster!
+013.5.030 No!||Is this the end...?
+013.5.031 Is this what Langrisser... no, what my country has brought about...?||Then I must seal that evil away again, whatever it takes.
+013.5.032 I won't let you leave here alive!
+013.5.033 Tch!||I've lost my edge...
+013.5.034 Kuh!
+013.5.035 Is this... the end...?||People of Baldea...||...the rest... is up to you...
+013.5.036 Eeek! Help!
+013.5.037 Townspeople, take shelter in the middle of town!||Don't let the monsters in!
+013.5.039 How many of them are there?!||Is there no end to these things?!
+013.5.040 So my luck ends here...
+013.5.041 Wh-what?!||All the townspeople are dead...?||If only I'd been stronger...
+013.5.042 GUWAAAAA!
+013.5.048 Allow me to teach you how wonderful our god is.
+013.5.049 Sadly, it seems that is all for today.||But now that Lord <9:79>, the Prince of Darkness, has revived, you have no hope of winning.||Well then, until we meet again, Descendants of Light.
+013.5.052 Everyone, help rescue the survivors!
+013.5.053 You saved us all.
+013.5.054 Thank you so very much.||Thanks to you, everyone was saved.
+013.5.055 Please, it was nothing.
+013.5.056 Prince <2>, allow me to give you the secret treasure of our town.
+013.5.057 Obtained a Crown!
+013.5.058 Thank you. I'll take good care of it.
+013.5.059 I wanted to thank you somehow, but there is nothing in this town.
+013.5.060 Please. Your kind thoughts are more than enough.
+013.5.061 But, <2>...||Who is this <9:79>?
+013.5.062 But, Prince <2>...||Who is this <9:79>?
+013.5.063 I don't know.||Do you, <9:4>?
+013.5.064 I believe <9:79> was also the name of a man who, long ago, tried to revive the power of chaos...||As he is called the Prince of Darkness, he is most likely the same person.
+013.5.065 It seems certain that the evil has awakened.||The battles to come will be fierce...
+014.5.000 My prince, terrible news!||A gigantic dragon is heading this way!
+014.5.001 We'll meet it outside the town! Get the townspeople to shelter! Hurry!
+014.5.002 But it's extremely dangerous to take on that dragon by ourselves.
+014.5.004 What is it, Father?
+014.5.005 They say that in the mountain north of this town there sleeps a fire spirit of mighty power.||With that power, you might be able to fight the dragon on equal terms...
+014.5.006 I see. We'll give it a try...
+014.5.007 The dragon has broken past the shoreline!
+014.5.008 Damn! Is there no way for us to stop it?!
+014.5.009 Don't let the dragon reach the town, whatever it takes!||Hold it back!
+014.5.010 I won't lose!
+014.5.012 Take that!||You monster!
+014.5.013 It really is||a tough opponent...
+014.5.014 Uryah!
+014.5.015 Damn!||I leave the rest to you!
+014.5.016 I have to do my best, too!
+014.5.018 I'll put you out of your misery!
+014.5.019 I can't go on...||Sorry, I'm falling back for now!
+014.5.020 I will not let you have||your way any longer.
+014.5.021 Ahh...
+014.5.026 Don't expect to get out of here alive!
+014.5.027 To think that I would||lose so shamefully...
+014.5.028 I won't let you touch the town!
+014.5.029 Damn! We're surrounded!
+014.5.030 C-curses...
+014.5.031 You'll be punished for this!
+014.5.032 It seems they've come||to take me, too...
+014.5.033 Eeek!||Monsters!!
+014.5.034 Eeek!||Mommy!
+014.5.035 Ah! The giant of flame is moving!
+014.5.039 Now come.||I shall be your opponent.
+014.5.040 Turn to ash!
+014.5.041 My power ends here.||I must return to the spirit world...
+014.5.042 GUWAAAA!
+014.5.046 Fuhya hya hya hya...||Burn the town and slaughter them all.
+014.5.048 To shame me not once, but twice...||I shall remember this!
+014.5.049 Spirit! Spirit of fire!||I beg you, lend us your power!
+014.5.050 Who is it that calls me?
+014.5.051 I am <2>, Prince of Baldea.||The town is under attack by a dragon.||Please, your power!
+014.5.052 Baldea...?||I see. A descendant of Elthlead...||Very well, I shall try.
+014.5.053 The dragon is running away!
+014.5.055 We go after it now, while it's weak!||Let's finish it off in one go!
+014.5.056 Yes, sir!
+014.5.058 My prince, please take this with you.
+014.5.059 Obtained a Rune Stone!
+014.5.060 But I didn't expect <9:37> to show up...||Could he have been controlling the monsters we've met until now?
+014.5.061 Most likely.||Normally, monsters would never attack people in groups.
+014.5.063 So this, too, is because of the evil power.||By the way, <9:4>, do you know of Elthlead?
+014.5.064 Long ago, that was the name of the Kingdom of Baldea.
+014.5.065 I see...
+014.5.066 Is there no way for us to stop it?!
+014.5.067 The town...||The town is burning...
+014.5.068 GARUUU!
+014.5.069 WOOOON!
+015.5.000 That dragon! So this is where it ran to...
+015.5.001 That dragon! So this is where it ran to...
+015.5.002 What a creepy cave...
+015.5.003 It's probably the thing's nest or something.
+015.5.005 Right. Let's go!
+015.5.006 Don't flinch!||We have to defeat the dragon, whatever it takes!
+015.5.007 How awful... Did the dragon do this...?||Hm?!||This is the Dragon Slayer!||Great hero...||I will carry on your will.||And I will defeat the dragon. I swear it.
+015.5.008 How terrible... The dragon did this to you...||Huh?!||This is the Dragon Slayer! Great hero...||I will carry on your will.||And I will defeat that dragon. I swear it.
+015.5.009 Obtained the Dragon Slayer!
+015.5.013 We're breaking through!
+015.5.014 Is it really impossible for us to defeat the dragon by ourselves?!
+015.5.015 Here I come!
+015.5.016 To be beaten at a time like this...
+015.5.017 Bring it on!
+015.5.018 Damn! My weapon's had it! I leave the rest to you!
+015.5.020 <2>!
+015.5.021 <9:2>!||You can't go on, get back!
+015.5.022 Drop dead!
+015.5.023 Kh, I messed up.
+015.5.024 Prepare yourself!
+015.5.026 I won't let you escape!
+015.5.027 It seems I let my guard down...
+015.5.028 Have a taste of my sword.
+015.5.029 I'm sorry, my prince.||I'm afraid I cannot go on.
+015.5.030 If you charge in blindly, you'll be surrounded. It's dangerous.
+015.5.031 Heh... What a fool.
+015.5.032 Are you saying that I lost?!
+015.5.033 GISYAAAA!
+015.5.035 We finally beat it...
+015.5.036 The sword...||The Dragon Slayer is fading away...
+015.5.037 My prince, what does this mean...?
+015.5.039 Maybe that sword was the hero's will, given form.
+015.5.040 And now that the dragon is dead, it no longer has a reason to exist, and it vanished...
+015.5.042 How sad.
+015.5.043 By the way, a little while ago I found a stone tablet written in ancient letters...
+015.5.044 By the way, a little while ago I found a stone tablet written in ancient letters...
+015.5.045 This is...?!||These are the ancient letters handed down in Baldea!||"The sorcerer <9:79> unleashes the power of darkness, and darkness covers the world.||"Then Sieghart, king of Elthlead, leads the armies of light to meet him.||"And with Langrisser, he seals the darkness in Velzeria."
+015.5.046 Velzeria...||So the evil's in that place they call the forbidden land?
+015.5.048 Then, my prince!
+015.5.050 We will defeat the revived <9:79> and seal the darkness away again!||This is the mission of our Baldea!||We now march on Velzeria with all our forces!
+015.5.051 GYSHAAA!
+015.5.052 GYAAA!
+015.5.053 PUZUU!
+015.5.054 BWOOON!
+015.5.056 Damn you, how dare you...
+016.5.000 Welcome, descendant of Elthlead.
+016.5.001 Who are you?!
+016.5.002 My name is <9:79>.||I am the ruler of Velzeria... no, of the entire world.
+016.5.003 What?!||As if we'd let you do as you please with this world!
+016.5.004 Heh, such spirit.||<9:65>, <9:37>, keep them company!
+016.5.005 As you command.||Then let me treat them to my art.||O dead who lurk in the darkness of the void and rule over falsehood, obey our pact and show your power.||Suesi, Nuel, <9:68>. Muvi, Rikoni!
+016.5.006 Aah! My head...
+016.5.010 ?! What's wrong?!
+016.5.011 Heh heh heh... I cast an illusion on them.||Now enjoy killing one another.
+016.5.012 I won't let you have your way!
+016.5.013 I can't lose in a place like this...
+016.5.014 Prepare yourself!
+016.5.015 It wasn't supposed to be this way...
+016.5.017 Damn!||They got me! I leave the rest to you!
+016.5.018 Yaah!
+016.5.020 Don't mess with me!
+016.5.021 Damn it!
+016.5.022 My prince.||If we can defeat <9:65>, it should break the spell.
+016.5.023 Got it.||Let's take down <9:65>, fast!
+016.5.025 Is my magic not strong enough to win...?
+016.5.026 We've come this far. I won't take one step back!
+016.5.027 Take care of the rest!
+016.5.029 I'm sorry, my prince.||I'm falling back for now.
+016.5.030 Leave <9:65> to me!||We have to put a stop to that spell, fast!
+016.5.031 Don't expect to get out of here alive!
+016.5.032 Tch!||Is this the end?!
+016.5.034 GIEEEEE!
+016.5.043 It's about time I got serious.
+016.5.044 It is useless to try and hinder my art!||The likes of you could never beat me!
+016.5.045 No, my spell...||Damn! I won't forget this!
+016.5.046 ? What happened to me?
+016.5.047 It's all right!||You were just being controlled by <9:65>'s spell.
+016.5.048 Huh?!||What have I been doing all this time?
+016.5.050 Uhya hya hya hya...||I shall slaughter you all.
+016.5.051 Do you still not understand the power of our god...?||Then I shall have to punish you.
+016.5.052 Ugyaaah!||N-next time, I shall defeat you.||You just wait a while!
+016.5.053 What a foolish thing, to raise a sword against me...
+016.5.054 You do well, for humans.||It is almost time. We shall meet again.
+016.5.055 I meant to take your lives here, but it is almost time.||I shall leave them with you until the next chance.||Now I go on ahead. I'll be waiting in the underground temple!
+016.5.056 We're going straight into Velzeria Castle!||Let's go!
+016.5.057 Yeah!
+016.5.059 <9:79>!||I'll seal you away with this Langrisser, so that you never revive again!

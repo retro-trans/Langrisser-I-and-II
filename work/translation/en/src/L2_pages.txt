@@ -1,0 +1,570 @@
+H0 Prologue
+H1 Setting Out
+H2 The Great Temple of Light
+H3 Battle for Kalxath Castle
+H4 In the Flames
+H5 The Holy Land of Raytel
+H6 The Demon Girl
+H7 Bridge in the Sky
+H8 The Old Swordsman's Fort
+H9 <9:13> the Fierce
+H10 The Holy Sword Langrisser
+H11 Knights Like an Iron Wall
+H12 Emperor <9:21>
+H13 Battle for the Port
+H14 Marionette
+H15 The Demon Sword Revived
+H16 Key to the Seal
+H17 Revenger
+H18 The Continent's Best Knight
+H19 Holy Sword, Demon Sword
+H20 Beyond the Legend...
+H21 Lunatic
+H22 At the Legend's End
+H23 Intercept: <9:14>
+H24 Freezing Flames
+H25 Dead End
+H26 Go Ahead
+H27 WANTED
+H28 The Old Swordsman Rises
+H29 The Secret Sword
+H30 Pursuers in Sorrow
+H31 Genocider
+H32 The Iron-Wall Defense
+H33 The Fall of Kalxath
+H34 Triangle
+H35 Dear Sister <9:11>
+H36 Dark Breaker
+H37 Stars Lost at Sea
+H38 Castle of Twin Towers
+H39 The Decisive Battle
+H40 The River of Sorrow
+H41 The Light Falls...
+H42 Dark Power
+H43 Velzeria, Castle of Evil
+H44 Sad Attack
+H45 The Path of Conquest
+H46 Genocide
+H47 Kalxath Castle Falls
+H48 The True Alhazard
+H49 Messenger of Darkness
+H50 Lost to the Waves
+H51 Twin Castle
+H52 The Empire's Last Day
+H53 Into a Dark Legend
+H54 The Conqueror's Path
+H55 Flames of the Blue Dragon
+H56 Emperor <9:21>
+H57 Ruins of the Gods
+H58 Neo Gloria
+H59 The Temple of Muscle
+H60 Go for the Quiz!
+H61 I've Seen You Somewhere
+H62 Far Off, into Legend
+H63 The Girl with a Hobby
+H64 Merry Companions
+H65 The Old Swordsman I-zuka
+H66 The Mystic Holy Sake
+H67 The Battle's Done, Day Ends
+C0 Victory Conditions
+C1 Defeat <9:24>
+C2 Defeat Conditions
+C3 <2> dies
+C4 <9:24> escapes to the|bottom of the map
+C5 <9:1> reaches the top of the map
+C6 Defeat all enemies
+C7 <9:1> dies
+C8 All of the clergy are killed
+C9 All NPCs are killed
+C10 Defeat <9:73>
+C11 <9:19> dies
+C12 Take the Dark Rod
+C13 All villagers are killed
+C14 Within 18 turns,
+C15 defeat <9:28>
+C16 Time runs out
+C17 Defeat <9:14>
+C18 Defeat <9:13>
+C19 Obtain Langrisser
+C20 <9:12> reaches
+C21 Langrisser
+C22 Defeat <9:12>
+C23 Defeat <9:21>
+C24 or <9:22>
+C25 Within 23 turns,
+C26 defeat <9:14>
+C27 defeat all enemies
+C28 The enemy with the rod
+C29 escapes off the bottom
+C30 Defeat <9:11>
+C31 Defeat <9:21>
+C32 Defeat <9:16>, <9:17>,
+C33 and <9:48>
+C34 Defeat all enemies|within 16 turns
+C35 The enemy with the rod
+C36 Within 19 turns,
+C37 defeat <9:8>
+C38 Defeat <9:3>
+C39 Langrisser is taken
+C40 The enemy escapes off|the top of the map
+C41 Defeat <9:7>
+C42 Defeat all but <9:1>
+C43 <9:15> stands beside <9:1>
+C44 <9:1> dies or escapes
+C45 Defeat <9:22>
+C46 Defeat <9:11>, or win|her over
+C47 Defeat <9:8>
+C48 Defeat <9:19>
+C49 <9:21> dies
+C50 Defeat <9:21>
+C51 and <9:15>
+C52 Defeat <9:5>
+C53 and <9:37>
+C54 <9:5> or <9:37>
+C55 escapes off the top
+C56 <9:11> stands beside <9:1>
+C57 <9:1> dies or escapes
+C58 Within 20 turns,
+C59 defeat <9:13>
+C60 Within 25 turns,
+C61 defeat <9:14>
+C62 defeat <9:13> and
+C63 Restart the ruins
+C64 Defeat <9:69>
+C65 Defeat <9:75>
+C66 Defeat the <9:59>
+C67 Shind-O dies
+C68 defeat Hi-D
+C69 S-to dies
+C70 Defeat O-ba
+S0 It is an age of endless strife. All over the continent, small wars break out, die down, and break out again.|<2>, a young traveler, has been journeying at his ease with <9:4>, an apprentice mage he met along the way.
+S1 In time, they enter the domain of Salrath and come to a small village, where <9:4> suggests they take rooms at the inn and rest from their travels.
+S2 In this village, where <9:4> was born and raised, the people are kind, and life is so quiet and peaceful that one could forget the war spreading over the continent.
+S3 <2> is just growing fond of the village when, one day, <9:4> bursts into the inn, his face pale.
+S4 Troops of the Rayguard Empire have attacked the edge of the village! The imperial knights seem to be after <9:1>, a girl who lives there.
+S5 Why attack a peaceful village like this?|There is no time to wonder. <2> leaves the inn to save <9:1>.
+S6 <2> and the others have saved <9:1> from the Rayguard imperial army. The lord of Salrath, who rushed to the village's aid, has invited them to his manor.
+S7 But <9:37> is only a lord on the frontier. He cannot go on protecting <9:1> while the Empire is after her.
+S8 They talk it over, and agree that the best way to protect <9:1>, a priestess of the Temple of Light, is to take her to the Great Temple of Light in Estoll.
+S9 <2> and the others spend the night at <9:37>'s manor, and prepare to set out for Estoll as <9:1>'s escorts.
+S10 Shaking off the Blue Dragon Knights, <2>'s party made for the Great Temple of Light in Estoll.|The Great Temple, the head of all the Temples of Light, is famed for its many cleric warriors.
+S11 The party stayed the night. The next day, they would ask the priest to protect <9:1>, and it would all be over.|But <9:25>, vice-captain of the Flame Dragon Army, and <9:26> of the Black Dragon Mages were about to attack the temple...
+S12 The Great Temple of Light is damaged even worse than it looks. If the enemy attacks again, it will be in no state to protect <9:1>.
+S13 At the urging of <9:3>, the girl from Kalxath who has joined them, the party will ask Kalxath Castle to protect <9:1>.|Kalxath leads the alliance of nearby countries that has raised its banner against the Empire.
+S14 But the moment they come out of the forest on their way to Kalxath Castle, they see it holding out against the fierce attack of the Flame Dragon Army.
+S15 Kalxath Castle is well defended, but it cannot hold out for long against the best of the Flame Dragon Army, led by the fierce general <9:13>.
+S16 Now, a fierce battle is about to unfold over Kalxath Castle.
+S17 <2> and the others have left Kalxath to visit <9:19>, the great sorcerer who knows where the Dark Rod is.
+S18 The sorcerer is said to have lived for hundreds of years, and to be studying magic in a remote forest across the Lahr River.
+S19 But when <2>'s party comes to the Lahr River, a band of pirates appears, as if to bar their way.
+S20 Meanwhile, the sorcerer <9:15>, leading the Empire's Black Dragon Mages, is secretly laying a trap to get the Dark Rod.
+S21 The temple in the holy land of Raytel was cleverly hidden from human eyes, deep in a forest ringed by high mountains.|This is where the Dark Rod is kept.
+S22 There is no sign that anyone has been near the entrance. <9:15>, who should have gone on ahead, is nowhere to be seen.
+S23 But inside the temple, the ancient guardians placed there to protect the Dark Rod lie in wait for intruders.
+S24 The Dark Rod was almost theirs, but <9:15> took it. The party has parted from <9:19>, who means to build an alliance against the Empire, and gone on alone.
+S25 Now that it has the Dark Rod, the Empire will begin its invasion in earnest. Before then, the party has to find the legendary holy sword.
+S26 On their journey, they come to a village under attack by a pack of monsters.|The villagers are in danger!|To save them, <2> and the others set out to destroy the monsters.
+S27 Their alliance with <9:12> of the Empire's Blue Dragon Knights was brief. <2> has decided to fight the Empire to the end.
+S28 The party hurries on to get Langrisser as soon as possible. But at a suspension bridge over a deep valley, they run into an imperial ambush.
+S29 On the orders of <9:14>, the woman general of the Empire's Ice Dragon Navy, <9:28> is about to destroy the bridge to stop them.
+S30 If they can't cross this bridge, they will lose a great deal of time.|<2> and the others try to force their way across.
+S31 The party drove off <9:28> and crossed the bridge. But ahead, a fort was under attack by General <9:14> of the Ice Dragon Navy.|It seems <9:14> planned to use this fort to get in <2>'s way.
+S32 For now, the fort still stands, thanks to <9:7>, the old swordsman defending it. But the villagers are still in danger.|<2> and the others challenge the Ice Dragon Navy to save <9:7> and the villagers.
+S33 At last, Baldea Castle, where Langrisser sleeps, is drawing near.
+S34 But as they come closer to the castle, a fort appears before them, as if to bar their way. When could it have been built?
+S35 This surprise shocks the party, but to go around would be a long detour.|<2> and the others make up their minds to attack the fort, guarded by <9:13> of the Flame Dragon Army.
+S36 In the middle of a lake, deep in the forest, an old castle lies sunken, only just in sight. Even after hundreds of years, its white stone walls still shine.
+S37 The country of Baldea was at the center of the war for the holy sword, now told of as legend. This castle is said to have been home to the family that guarded the sword.
+S38 On an altar in the deepest part of this castle, the holy sword Langrisser quietly sleeps.
+S39 Just as they reach Baldea Castle, another force has found it, too.|It is <9:18>, second-in-command of the Blue Dragon Knights. But his captain, <9:12>, is nowhere to be seen yet.
+S40 Here in Baldea, where the war for the holy sword began, another battle over Langrisser is about to unfold...
+S41 They have the holy sword Langrisser at last! Their spirits soaring, <2> and the others march straight on the imperial capital, to attack Rayguard Castle.
+S42 Rayguard Castle is under attack by the anti-Empire alliance <9:19> formed, and its forces are divided. They can't let this chance slip away.
+S43 Once they break through this gate, the way to the throne should be easy.|But the ones defending the gate are <9:12> and the Blue Dragon Knights...
+S44 <2>'s party has beaten <9:12> and the Blue Dragon Knights and made it inside Rayguard Castle. They head straight for the throne.
+S45 At last, they see the man on the throne. He has the bearing of a king, the hard-trained body of a warrior, and sharp eyes that seek their prey.
+S46 With a strange man in black at his side, he overwhelms all who see him, and yet draws them to him.|This is <9:21>, renowned as Emperor of Rayguard, who built his country in a single generation.
+S47 The curtain is about to rise on the battle with Emperor <9:21>.
+S48 <9:22>, the Prince of Darkness, has been defeated. <2> and the others head for the continent of Velzeria, after <9:21>, who escaped from the castle.
+S49 The way to Velzeria is faster by water than by land, so they stop at a port.
+S50 But at the port is <9:14>, the woman general of the Ice Dragon Navy. She is hurrying to set sail, perhaps for Velzeria as well.
+S51 It looks as if it will be some time before she sails. The party attacks, to defeat <9:14> and take her ship.
+S52 The forbidden land of Velzeria... Ringed by mountains, it is the place where the Descendants of Light are said to have defeated <9:22>, hundreds of years ago.
+S53 This cursed land, where they say the god of chaos was sealed away, comes into sight, far off on the horizon.
+S54 They find a cove, and are about to land when a girl, leading a great horde of monsters, bars <2>'s way.
+S55 Torches light a space that spreads beneath Velzeria. Deep inside it stands an altar.|In the strange air, a sorcerer prays with all his heart, and his low, loud chant in an ancient tongue echoes all around.
+S56 As the sorcerer chants on, waves of darkness pour ever stronger from the black sword before him, and the air trembles.|The seal on the demon sword Alhazard is about to be broken.
+S57 At last, <9:15> of the Empire's Black Dragon Mages has broken the seal on Alhazard, and it has regained its dark power.
+S58 And now, Alhazard is in the hands of Emperor <9:21>.|Is there no way left to stop the Empire's ambitions?
+S59 It is then that <9:1>, and <9:2>, who has been freed from the magic, tell them that Langrisser's power is not yet complete.
+S60 They can only stand up to the unsealed Alhazard by releasing Langrisser's power.|To do so, <2> and the others hurry to the ruins of Elrad, where the Holy Rod is said to be.
+S61 The party had the Holy Rod, the key to awakening the true power that sleeps in Langrisser, and prepared for the ritual at once.|Now <2> and the others, too, have the power to stand up to the released demon sword.
+S62 But as they head for Velzeria, a girl appears before them.|It is <9:11>. With the Prince of Darkness defeated, Alhazard taken by the Emperor, and even her brother lost, she burns for revenge.
+S63 She has gathered an army of monsters, and has been waiting for her chance to take revenge...
+S64 Velzeria Castle... the cursed castle, the root of all evil.|In its deepest part, Emperor <9:21> waits for them with Alhazard in his hand.
+S65 But before the castle stand <9:12> the Blue Dragon Knight and <9:15> the sorcerer. And at <9:15>'s side is <9:19>, his captive.|A fierce battle, where neither side can give an inch, is about to begin.
+S66 After a hard fight, the party has beaten <9:12> and made it inside Velzeria Castle. They follow its eerie passages to the king's hall.
+S67 In this ominous castle, waves of darkness cling to every corner, as if the castle itself were a living creature.
+S68 <9:22>, its true master, is not there. Instead, <9:21> waits for them with an army of monsters, the demon sword Alhazard in his hand.
+S69 The demon sword Alhazard, which commands the darkness, and the holy sword Langrisser, which rules the light, are about to clash again across the ages.
+S70 Their great enemy <9:21> has met a heroic end, as if to answer for the war he started himself.|Everything seemed to be over. But the waves of darkness around Velzeria Castle show no sign of fading.
+S71 In the underground temple of Velzeria, a small figure is praying at the altar, trying to call forth a terrible being...
+S72 <9:11>, the half-demon who hates humans, has decided to make up for the strength she lacks by calling forth <9:68>, the god of chaos.
+S73 If <9:68> appears now, the order of the world will collapse, and stopping the Empire will be the least of their worries.|They must stop <9:11>, whatever it takes. The party goes after her, rather than the Empire.
+S74 And now, in the underground temple of the forbidden land, Velzeria, they have <9:11> cornered.
+S75 But before the castle stand <9:12> the Blue Dragon Knight and <9:15> the sorcerer. And at <9:15>'s side is <9:19>, his captive.
+S76 It has come to a point where neither side can take a single step back.|And now, a fierce battle is about to begin.
+S77 <9:21>, Emperor of Rayguard, has been defeated.|But <9:22>, the Prince of Darkness, who was pulling his strings from the shadows, got away.
+S78 For hundreds of years, <9:22> has tried again and again to call forth <9:68>, the god of chaos, and shut this world away in darkness.
+S79 <2> and the others make for the port, to hurry after <9:22>, who fled to Velzeria.|But monsters have taken over the ship there. If they steal it, the party must be ready for a long delay.
+S80 They drove off the monsters, took the ship, and set sail for Velzeria.|By this route, they should be there before long.|But another ship draws alongside theirs.
+S81 It is the Ice Dragon Navy, commanded by the Empire's woman general, <9:14>. They have sailed out to stop <2> and the others.
+S82 The forbidden land of Velzeria... Ringed by sea and mountains, it is the place where the Descendants of Light are said to have defeated <9:22>, hundreds of years ago.
+S83 This cursed land, where they say the god of chaos was sealed away, comes into sight, far off on the horizon.
+S84 They find a cove, and are about to land when the <9:20>, controlled by <9:22>, bars their way.
+S85 The party failed to take the ship, and makes for Velzeria by land, along the river. With luck, they might get a ship on the way.
+S86 If they don't hurry, the ritual to break the seal on Alhazard will begin.|As time slips by, a shadow of unease passes over them.|Then, as if to fan their despair, flames suddenly rise from the village just ahead.
+S87 The party was lent a small boat and hurries to Velzeria, but at sea, an enemy force comes after them.|Yet if the enemy is trying to stop them, it means the seal has not been broken yet.
+S88 They can still make it in time.|So as not to be held up any longer, <2> and the others decide to fight the enemy force.
+S89 <2> and the others have come to the Temple of Darkness, to stop the release of the demon sword Alhazard.|In the gloom stands the ominous statue of an evil god. A single sword has been offered up on the altar before it.
+S90 On either side of the altar stand <9:1> and <9:2>.|And before it, wrapped in a cloak, <9:22> is chanting a spell.
+S91 All this shows that the seal on Alhazard is about to be broken.
+S92 The seal on Alhazard has been broken at last.|But then <9:21>, whom everyone thought dead, appeared, and took Alhazard from <9:22>.
+S93 With the unsealed Alhazard in its hands, the Empire will set out to conquer the continent.|Alhazard has regained its dark power. Is there no longer any way to stand up to it?
+S94 As it is now, Langrisser isn't strong enough to stand up to Alhazard and its dark power.|But <9:2>, now free of <9:22>'s spell, and <9:1> tell them that Langrisser's power is not complete.
+S95 And so they head for the ruins of Elrad to get the Holy Rod, the key to releasing Langrisser.
+S96 The party had the Holy Rod, the key to awakening the true power that sleeps in Langrisser, and prepared for the ritual at once.|Now <2> and the others, too, have the power to stand up to the released demon sword.
+S97 At the invitation of <9:12> of the Blue Dragon Knights, <2>, <9:4>, and <9:10> have joined the Empire.
+S98 Its goal is to unify the continent under one powerful country. They joined because they believed it was the quickest way to put an end to war.
+S99 <2> works with the Empire to stay true to his ideals.|But that also meant making enemies of those who had been his friends.
+S100 They search for the kingdom of Baldea to get the holy sword Langrisser. But at a bridge over a deep valley, they face their old friend <9:8>.
+S101 The legendary holy sword Langrisser, said to give boundless power to its bearer.|Now, its name is only sung of in legend.|But if the Empire could get it, its military might would be unshakable.
+S102 But the Descendants of Light, whose mission is to protect Langrisser, stand in their way.|In a village ahead, <9:3>, the princess of Kalxath Castle, waits to stop the Empire's plans.
+S103 A messenger comes from <9:18>, who commands the search for Baldea, to report that Baldea Castle has been found.
+S104 But a great river lies across their path, as if to bar the way.|They look for a bridge, and are about to cross to the far bank when an old swordsman appears before them, leading soldiers.
+S105 Hundreds of years ago, the Descendants of Light ruled Baldea. Now its ancient castle, turned to legend, quietly sleeps at the bottom of a lake.|The legendary secret sword Langrisser is kept on an altar deep inside.
+S106 But the Descendants of Light are there, too, determined to fight the Empire to the end.|The curtain is about to rise once more on a battle for the holy sword Langrisser.
+S107 The Descendants of Light, guardians of the holy sword, were beaten, and the battle for Langrisser ended in victory for the Empire.|The party makes for Rayguard Castle to bring the holy sword to Emperor <9:21>.
+S108 But <9:19> feared that the Empire would hold both the demon sword Alhazard and Langrisser, the one thing that could stand up to it, and came after them.|All-out war had begun between the imperial army and the Descendants of Light.
+S109 Back at Rayguard Castle, the party received an imperial order to take Salrath. The unification of the continent was about to begin.
+S110 Their first target is Salrath. This country is close to Kalxath, and has only a few troops.|It will be a forced march, but they have to attack before the enemy is ready, or reinforcements will come from Kalxath.
+S111 <2> and the others have succeeded in taking Salrath. Now they should no longer have to fear an attack from behind while they are taking Kalxath.
+S112 But someone sent reinforcements to Salrath, and to ignore that person might put their own army in danger.|And so <2> and the others began to search the nearby villages.
+S113 In one of the forts they passed, the old swordsman <9:7> had set up his defenses, and was waiting to keep the Empire from getting through.
+S114 <2> and the imperial army reach Kalxath Castle at last, and launch an all-out attack on Kalxath.
+S115 The forces of light have shut themselves up in the castle, and stay on the defensive. A decisive blow here would bring them to the brink of ruin.|But this siege has another, hidden goal: to get the key to releasing the demon sword.
+S116 The forbidden land of Velzeria.|They say that in ancient times, the demons who tried to shut this world away in darkness were sealed there.
+S117 In the Temple of Darkness beneath it, ringed by ominous stone statues, a huge altar looms eerily in the torchlight.
+S118 On the altar lies a single great sword. To its left and right stand two girls, who both look just like <9:1>.
+S119 And the chant from the lips of the man in black before the altar tells them that the demon sword is about to be revived.
+S120 <9:22>, the Prince of Darkness, had only used the Empire to break the seal on the demon sword. But <9:15> had already seen through him.|<9:22>, the Empire, and the Descendants of Light fought a three-way battle, and the Empire won.
+S121 But in the battle, <9:22> made off with Alhazard. To stand up to it, the Empire broke the seal on Langrisser, and hurried to Velzeria, where <9:22> is.
+S122 As they closed in on Velzeria Castle, where <9:22> lives, a girl stood in their way before the gate: <9:11>, <9:10>'s sister.
+S123 The girl's frozen, closed heart was healed by her brother's love. This may become a new bridge between demons and humans.
+S124 But if humans and demons are to live together, they must defeat <9:22>, who uses every life for his own ends.
+S125 At last, the gate of Velzeria Castle has opened.|With <9:11> now at their side, the party goes on into the castle, to finish <9:22> off.
+S126 <9:22>, the Prince of Darkness, has fallen, and darkness will no longer threaten the world.|But the Descendants of Light are still resisting.|At this rate, they will hold up the unification of the continent.
+S127 To settle things with the Descendants of Light, the Empire returned from the continent of Velzeria to Rayguard.|But at the port they had finally reached, a force led by <9:8> was ready and waiting for them.
+S128 Twin Castle... the present base of the Descendants of Light.|It is easy to defend and hard to attack, truly a castle for an age of war.
+S129 Twin Castle, with its two towers, was ruled long ago by an ancient king possessed by his ambition to get Langrisser.
+S130 The forces of light have made up their minds to fight. <9:3> has placed her soldiers here, and waits to keep intruders from getting inside.
+S131 <2> and the others beat <9:3>'s soldiers, and have made it inside Twin Castle at last.|But there are two entrances, built so that no one can tell which one leads to <9:19>.
+S132 After much thought, they split into two groups, and made for the top floor, where <9:19> was waiting.|But this was the castle's last trap, meant to divide their strength.
+S133 On this battlefield, duty, belief, and human feelings cross one another. Now, the last battle, with a new age at stake, is about to begin...
+S134 <9:22>, the Prince of Darkness, had only used the Empire to break the seal on the demon sword. But <9:15> had already seen through him.|<9:22>, the Empire, and the Descendants of Light fought a three-way battle, and the Empire won.
+S135 <9:22> is badly wounded, and one more push will destroy the forces of light.|The Empire has set out to finish off the forces of light first.
+S136 On the way to the fort where the forces of light have their base, they come to a river.|There, <9:8> is waiting for them with a fleet.
+S137 The Rayguard imperial army has cornered the forces of light at last.|They have a fort ready. When could they have built it?|It stands on the sea, and though it's small, it looks very strong.
+S138 On the shore where friend and foe have gathered, a battle in which each side fights for its beliefs is about to be decided.
+S139 <2> and the others have beaten the forces of light so badly that they will never recover.|Now the only enemy left is <9:22> and his forces of darkness.
+S140 But while they were fighting the forces of light, <9:11>'s army of monsters attacked Rayguard Castle, with its four great generals away.
+S141 Emperor <9:21> himself led the defense of the gate, but the monsters far outnumbered them, and even he could not hide his fatigue.|Learning of the danger, the party hurries to the castle, with no time to rest...
+S142 The continent of Velzeria, stronghold of darkness. The Flame and Ice Dragon forces went ahead and wiped out most of the monsters, so nothing barred their way.|In time, a fortress looms against the gray sky in the center of the cursed land, as if giving off darkness.
+S143 Before it, <9:11>, the demon girl who goes on hating humans, is waiting for the imperial army to come.
+S144 <9:11>, a girl born of a demon and a human, is lost in this sad battle of brother and sister, her closed heart never healed.|Before the gate of Velzeria Castle, the royal castle of darkness, as it slowly opens, no one says much.
+S145 Feeling the silent grief of his friend <9:10> in his own heart, <2> swears, deep down, to defeat <9:22>.
+S146 <2> has the holy sword Langrisser, said to bring boundless power, and has set his heart on conquest: to unify the continent with his own strength.
+S147 Still an enemy of the Descendants of Light, he has broken with the Empire as well. He and the others attack Rayguard Castle head-on.|But the imperial army has called out all four of its great generals to defend the castle.
+S148 <2> and the others beat the four great generals, made it inside Rayguard Castle, and headed straight for the throne.|The man who sits there has the bearing of a king, the hard-trained body of a warrior, and sharp eyes that hunt their prey.
+S149 He has a majesty and charisma that draw in all who see him.|This is Emperor <9:21>, who built his empire in a single generation.|The curtain is about to rise on the battle with Emperor <9:21>.
+S150 From <9:22>, the party has learned that Alhazard seems to have the power to make monsters obey, and that they need <9:1> to break its seal.
+S151 <9:1> is being sheltered in Kalxath Castle with the forces of light. On their way there, <2> and the others come to the domain of Salrath.
+S152 If Kalxath learns that they are coming, it will have time to prepare. They can't let Salrath send out a messenger.|The party decides to destroy Salrath.
+S153 They broke through Salrath, and got close to the castle without Kalxath knowing. They should be able to take it by surprise.|In this castle is <9:1>, the only girl who can break the seal on Alhazard.
+S154 Now begins the operation to deal a blow to the forces of light, and carry off <9:1>.
+S155 The Dark Rod, the catalyst for the power of darkness. And <9:1>, the priestess of light, who can break the seal. Everything needed to unseal Alhazard is here.
+S156 Now, in the underground temple of Velzeria, a low chant echoes from the altar, ringed by ominous statues of evil gods.
+S157 It shows that the demon sword is about to be revived.|But uninvited guests are drawing near.
+S158 The seal on the demon sword is broken, and its dark power over monsters has been released.|The imperial army burst in on the ritual, but <2> and the others fought back, and it was forced to retreat without the sword.
+S159 <2> and the others have decided to go on and destroy the imperial army. They leave Velzeria, and go after it as it flees.
+S160 <2> beats the fierce general <9:13>, who stood in the way to let Emperor <9:21> escape, and goes on with the pursuit.
+S161 At long last, they catch up with the imperial army, which is still fleeing by ship.|Now, a gangplank has been laid between the two ships, and a battle on the water is about to begin.
+S162 Of the Empire's four great generals, <9:13> of the Flame Dragon Army and <9:14> of the Ice Dragon Navy have fallen.|Saved by <9:15>'s magic, the Emperor flees to Twin Castle and tries to rebuild his forces.
+S163 In the days of the legendary war for the holy sword, Twin Castle was ruled by a king possessed by Langrisser's magic.|Now, before its gate, <9:12> of the Blue Dragon Knights is about to fight <2> and the others.
+S164 Twin Castle was built as two towers joined at the top floor.|The passage between them is narrow, hard to attack, and easy to defend.
+S165 Emperor <9:21> has set up his defenses on the top floor, and waits for them with <9:15> of the Black Dragon Mages.|The last battle with the Empire is about to begin.
+S166 When could it possibly have been built?|The fort stood lonely in the sea.|Inside, the Descendants of Light were hiding, like frightened chicks waiting for a storm to pass.
+S167 They were watching the moves of the darkness, unsure whether they should use their last resort.|But before they could decide, <2>, who had become their enemy, found them.
+S168 The time of the last battle between light and darkness was near.
+S169 <2> has chosen a way of life that belongs neither to the light, nor to the Empire, nor to darkness.|This is the conqueror's path.|To wipe out all who oppose him, he first goes after the fleeing imperial army.
+S170 As the Empire marches, shielding Emperor <9:21>, who was wounded in the last battle, <2> finds them.|The first step on the conqueror's path is about to be taken here.
+S171 The imperial army has fled into Velzeria Castle, the home of <9:22>, the late Prince of Darkness.
+S172 <2> and the others beat General <9:13> of the Flame Dragon Army and General <9:14> of the Ice Dragon Navy, and have reached Velzeria Castle.|But <9:12> of the Blue Dragon Knights stands before them, guarding its gate.
+S173 <2> has beaten <9:12>, who was guarding the gate, and made it inside Velzeria Castle at last. He heads straight for the king's hall on the top floor.
+S174 On the throne, as calm as if this were his own castle, Emperor <9:21> waits, with the future of the Empire at stake.|His face shows not a trace of regret for the war he started himself.
+S175 With the death of Emperor <9:21>, the mighty Rayguard Empire has collapsed.|One enemy is gone. The next goal of <2>, the young conqueror, is to bury the forces of light.
+S176 They found the forces of light at a place hidden in the mountains, called the Ruins of the Gods.|To protect <9:19>, who had gone to the heavens to meet <9:69>, <9:3> and the others stayed behind and were trying to shut down the ruins.
+S177 <5>• Time runs out
+S178 The heavens, where <9:69>, the goddess of light, dwells.|It was a noble, yet alien place.|<9:19> had come to <9:69> to have the power of light within Langrisser sealed away.
+S179 <2> caught up with her before Langrisser could lose its power, and came face to face with <9:69>, the goddess of light.|The struggle for Langrisser has spread from the human world to the realm of the gods.
+S180 <2> has found a hidden passage in the ruined temple where the Dark Rod was kept, and decides to explore inside.
+S181 Among suspicious statues, men with Vaseline smeared all over their bodies, as if to show off their muscles, are waiting for them.
+S182 The Descendants of Light are on their way to find Langrisser. By the suspension bridge, they discover a hidden entrance, and decide to explore inside.|There, the staff is waiting for them with soldiers and quizzes.
+S183 The imperial army is on its way to find Langrisser. By the suspension bridge, they discover a hidden entrance, and decide to explore inside.|There, a witch they've seen somewhere is waiting for them, guarded by a hot-blooded crowd.
+S184 The castle stands in silence. But the evil waves it gives off fill all who see it with disgust.|The inside of Velzeria Castle seems to be alive. Not a ray of light comes in from outside, and darkness gathers in every corner.
+S185 And in the king's hall on the top floor, <9:22>, the Prince of Darkness, is waiting for them, holding his last trump card.|The last battle between humans and demons is about to begin...
+S186 It is an age of endless strife. All over the continent, small wars break out, die down, and break out again.|Shind-O, a young traveler, has been journeying at his ease with T-ra, an apprentice mage he met along the way.
+S187 ...But there's no point in writing a serious prologue, so let's skip the rest.|At the risk of repeating myself, Super Der Langrisser (Super Der, for short) was made in a hurry, so we can't guarantee that it works.
+S188 If it stops partway through, we disavow all knowledge. Please bear that in mind.
+S189 One last word. I dedicate this game to the parents who gave me life and raised me. To the friends who supported me. To all the staff, who fought on even as they collapsed from working night after night. And above all, to you, the players.
+S190 Well, I always wanted to do one of those cool dedications.|And now, please enjoy Super Der.|~Surrounded by dead write-once CDs and empty energy drink bottles~|By Kanio
+S191 The Great Temple of Light is damaged even worse than it looks. If the enemy attacks again, it will be in no state to protect Ishi-D.|At the urging of T-zaki, the girl from Kalxath who has joined them, Shind-O and the others head for Kalxath Castle.
+S192 The Dark Rod was almost theirs, but T-matsu, in the role of <9:15>, took it. The heroes have parted from F-no, in the role of <9:19>, who left with just the words "I'm gonna build an anti-Empire alliance."
+S193 Now that it has the Dark Rod, the Empire will begin its invasion in earnest. Before then, the party has to find the legendary holy sword.|On their journey, they come to a village under attack by a pack of monsters.
+S194 The villagers are in danger!|To save them, Shind-O and the others set out to destroy the monsters.
+S195 At the invitation of K-izumi of the Blue Dragon Knights, Shind-O, T-ra, and T-mura have joined the Empire.|Their goal is to get the holy sake Langrisser, a drink of dreams, and hold the ideal party.
+S196 Lured by the words "free drinks," Shind-O makes for the pub, the Baldea, together with K-izumi.|But that also meant making enemies of those who had been his friends.
+S197 They search for the pub, the Baldea, to get the holy sake Langrisser. But at a bridge over a deep valley, they face their old friend Hi-D.
+S198 A messenger comes from Matsu-2, who commands the search for the Baldea, to report that the pub has been found.|But a great river lies across their path, as if to bar the way.
+S199 They look for a bridge, and are about to cross to the far bank when an old swordsman appears before them, leading soldiers.
+S200 Hundreds of years ago, the Descendants of Drunks ran a pub called the Baldea. Now the ancient pub, turned to legend, quietly sleeps at the bottom of a lake.|The legendary holy sake Langrisser is kept on an altar deep inside.
+S201 But the Descendants of Drunks are there, too, determined to keep the holy sake for themselves.|The curtain is about to rise once more on a party for the holy sake Langrisser.
+S202 Comment
+S203 The Dark Rod, the catalyst for the power of darkness. And I-da, the priestess of light, who can break the seal. Everything needed to unseal Alhazard is here.
+S204 S-to has beaten KOI, who was guarding the gate, and made it inside Velzeria Castle at last. He heads straight for the king's hall on the top floor.
+S205 With the death of Emperor T-yama, the mighty Rayguard Empire has collapsed.|One enemy is gone. The next goal of S-to, the young conqueror, is to bury the forces of light.
+S206 They found the forces of light at a place hidden in the mountains, called the Ruins of the Gods.|To protect F-no, who had gone to the heavens to meet <9:69>, <9:3> and the others stayed behind and were trying to shut down the ruins.
+S207 The heavens, where <9:69>, the goddess of light, dwells.|It was a noble, yet alien place.|F-no had come to <9:69> to have the power of light within Langrisser sealed away.
+S208 The young mage <9:4> joined forces with the Descendants of Light, and drove back the Rayguard imperial army and the forces of darkness.
+S209 The young mage <9:4> joined the Rayguard Empire, and drove back the Descendants of Light and the forces of darkness.
+S210 The young mage <9:4> joined <9:22> and the forces of darkness, and destroyed the Descendants of Light and the Rayguard Empire.
+S211 Together with <2>, the young mage <9:4> drove back the Descendants of Light, the imperial army, and the forces of darkness.
+S212 His deeds were remarkable. Thanks to his superb magic, <2> and the others came through even the hardest battles.
+S213 He did nothing that stood out, but his magic was a support that <2> and the others could count on.
+S214 He never took a step back, however fierce the battle. No one who knew him at the start of the journey could have pictured him so brave.
+S215 One day, some years later, he built his own laboratory, and began to study all kinds of magic there.
+S216 Many of the spells he invented needed so much magic that only a gifted few could use them, but they greatly advanced the art.
+S217 In time, many mages gathered around him, and a mages' guild was born that spanned the continent.
+S218 And so <9:4> left his name to later ages as the greatest sorcerer in history.
+S219 At his laboratory, he wrote a book of safe and handy beginner's spells to enrich people's lives, and used the income to fund new research.
+S220 Thanks to his research, life on the continent grew richer, and many people were grateful to him.
+S221 Perhaps he put too much faith in his own strength. He was often wounded in battle, and more than once came close to losing his life.
+S222 In time, he mastered the secret art of rebirth that <9:19> had used, and at last, he put it into practice.
+S223 But no one has yet heard that he was reborn.
+S224 And, too sure of his own ability, he tried his hand at forbidden summoning magic.
+S225 He couldn't control the Greater Demon he had called. It carried him off to the demon world, and he never came back...
+S226 The lone mercenary <9:10>, with <2> and the imperial army, drove back the Descendants of Light and the forces of darkness.
+S227 The lone mercenary <9:10> sided with <2> and the forces of darkness, and drove back the Descendants of Light and the imperial army.
+S228 The lone mercenary <9:10> worked with <2>, and drove back the Descendants of Light, the imperial army, and the forces of darkness.
+S229 <9:10>'s sword beat back every enemy that swarmed around him, and led <2> and the others to victory.
+S230 <9:10>'s sword did not bring down many enemies, but there is no doubt that they could not have done without him.
+S231 And he came through these fierce battles without falling even once. He can truly be called the strongest of mercenaries.
+S232 But his swordsmanship was rough and unfinished. He was often badly wounded, and at times he held the others back.
+S233 When the fighting was over, <9:10> looked back on what he had set out to do. It was to live with his sister <9:11> again.
+S234 But <9:11> was no longer in this world. <9:10> parted from <2>, and set out for parts unknown. No one ever saw him again.
+S235 He had found <9:11>, whom he had been searching for. Her hardened heart shocked him, but he was content that he had reached his goal.
+S236 And now, under <9:22>, he spends his days in battle with <2> and the others...
+S237 In the midst of fierce battles, he tried again and again to reach his sister, who had lost her faith in people. At last, he opened her heart.
+S238 After that, <9:10> and <9:11> lent <2> and the others their strength, and gave their whole lives to building a peaceful world...
+S239 <9:1>, a girl born as the priestess of light, defeated the Rayguard Empire and the forces of darkness with <2>, and brought back peace.
+S240 Even in the midst of fierce battles, she never once lost heart, and she fought on to the end.
+S241 But she may not have been suited to fierce battles. Again and again, she nearly fell to the enemy's attacks, and her losses were heavy.
+S242 She supported the others not only with her healing magic, but with her great skill in battle, and was an enormous help to them.
+S243 She did not achieve much in battle herself, but it is a fact that, thanks to her healing magic, they could fight without fear.
+S244 The fighting ended, and an age of peace returned. But the scars of war ran deep, and it had left many orphans behind.
+S245 Kind-hearted <9:1> founded a poor little orphanage. It was a hard life, but she was the support of the children's hearts.
+S246 Some years later, those hardships came to an end, when <2> paid her a visit.
+S247 On his travels, he had ended a conflict between countries all by himself. He gave the reward he received to the orphanage.
+S248 No longer worried about the orphanage, <9:1> set out on a journey at <2>'s invitation, a journey to rid the continent of strife.
+S249 A wealthy man, moved by her plight, asked her to marry him.
+S250 Even after she married him, she never abandoned the orphans, and in later years, people praised her as a holy mother.
+S251 Through <9:22>'s spell, <9:1>, once the priestess of light, began to walk a new path as one of the darkness.
+S252 And with <2>, she defeated the imperial army and her old friends, and did all she could to lead the forces of darkness to victory.
+S253 But she had never been good at fighting, and she did not achieve much that stood out.
+S254 By the time the fighting was over, and darkness had unified the continent, her name was known and feared everywhere.
+S255 Later, by pure chance, <9:22>'s spell on <9:1> was broken. Grieving for her sins, she threw herself into the lake of Baldea...
+S256 <9:3>, born a princess of Kalxath, drove back the imperial army and the forces of darkness as a Descendant of Light, and protected the holy sword.
+S257 In battle, she was called an angel racing over the field. She roused the courage of her friends, and struck fear into the enemy.
+S258 She was spirited, tougher than any man, and very gifted with a sword, but in these battles, she did not do much that stood out.
+S259 She was called the best of the old swordsman <9:7>'s pupils, and she proved it. In all the fighting, she was never once badly wounded.
+S260 When the fighting ended and peace came, dull days awaited her. <9:3> couldn't bear it, and at last, she slipped out of the castle.
+S261 In time, there was a rumor of a swordswoman who had slain a demon dragon all alone. <9:6> hurriedly sent out a search party, but she was gone.
+S262 Knowing her, she'll soon grow tired of traveling, and wander back to the castle as she always does.
+S263 Lately, there are rumors of a young and skillful woman warrior. It seems that girl is <9:3>.
+S264 She was badly wounded more than once, but she fought on to the end. To the people of Kalxath, she must have looked very brave.
+S265 After that, she managed to slay a demon dragon all alone, but she was wounded nearly to death, and was brought back to the castle.
+S266 By a miracle, she survived. But she hasn't learned her lesson, and seems to be watching for a chance to slip out again.
+S267 Later, there was a rumor of a woman warrior who had recklessly challenged a demon dragon all alone, and met a cruel death.
+S268 But whether or not it was <9:3> has never been confirmed...
+S269 <9:5> achieved much in battle, grew into a fine knight, and returned safely to his home, Salrath.
+S270 After that, many countries invited him to lead their knights, but he decided to stay in Salrath and govern well for the people, with his father.
+S271 <9:5>, who had gained nothing at all from these battles, went back to his home, Salrath.
+S272 His parents had looked forward to seeing how their son had grown. He fell far short of their hopes, and they couldn't hide their dismay.
+S273 And three years later...
+S274 A pack of surviving monsters attacked the town, but the troops he quickly formed and commanded drove them off without great losses.
+S275 With this, his fame spread even further, as the hero who saved Salrath.
+S276 A pack of surviving monsters attacked the town. He fought with all his strength, but it was all he could do to protect himself.
+S277 Seeing the village destroyed before his eyes, he learned how far he still had to go. Without a word, he set out on a journey...
+S278 <9:6> achieved much in battle, and his name spread through the world as the greatest commander in Kalxath.
+S279 Back at the castle, he guarded it while its queen was so often away, and worked day and night with the soldiers to rebuild the towns.
+S280 He was called a fine captain of the fliers, and much was expected of him, but in these battles he did so little that some called him a coward.
+S281 Back at the castle, he put all his strength into rebuilding the towns damaged in the war, and Kalxath is finally starting to recover.
+S282 After that, he commanded a campaign to wipe out the monsters, to make the world peaceful and safe as soon as he could.
+S283 One day, he saved a beautiful woman who was being attacked by a monster. They came to love each other, and at last, they were married.
+S284 And some years later... Thanks to <9:6>'s tireless campaign, almost all of the monsters in Kalxath were gone.
+S285 But his campaign only ever backfired, and did nothing but add to the losses.
+S286 One day, he tried to save a beautiful woman who was being chased by a monster, but it cost him his own life...
+S287 <9:8> felt that he had repaid what he owed to <9:19>, and looked for another way to live.
+S288 Perhaps he was satisfied with what he had done in battle. He laid down his sword, and chose to start an honest life.
+S289 And some years went by, until he had begun to forget the war...
+S290 He had not achieved much in these battles. Perhaps that was why <9:8> lost faith in his own skill, and meekly went back to <9:19>.
+S291 After he had seen <9:19> grow up, he dreamed of a perfectly ordinary life, and disappeared into the town, alone.
+S292 But he had lost all his nerve, and the storms of the world were harsh and hard on him. Then, when he was worn out by that life...
+S293 <9:8> heard a rumor of a huge monster that was ravaging a nearby port, and felt his blood run hot once more.
+S294 And he challenged the monster alone, and after a tremendous battle, he slew it.
+S295 The delighted people of the port gave him an enormous reward. He bought a ship with it, and set out to sea in search of adventure.
+S296 <9:8> heard a rumor of pirates who were ravaging the area. To get rid of them, he stormed into their hideout alone.
+S297 But this was far too reckless, and it must have cost him his life.
+S298 He never came back from the hideout, and no one knows what became of him.
+S299 He had always loved children. He opened a school to teach swordsmanship, and raised children who were sound in body and mind.
+S300 Later, perhaps thanks to <9:3>, kings and nobles began to ask him to teach their sons, and it came to be known as the best school on the continent.
+S301 He had lived through cruel battlefields, and the children loved his stories. Needless to say, he was soon a favorite with every child in town.
+S302 Perhaps because of that, many challengers came to his school. But no one could match his swordsmanship, which never seemed to age.
+S303 And so, it seems, he lived out the rest of his life happily, surrounded by children...
+S304 But the wounds he had suffered in battle confined him to his bed. He quietly breathed his last as a few of his pupils looked on.
+S305 But they say that he was truly glad to die not on the battlefield, but surrounded by children.
+S306 <9:2> overcame the pain of the sins she had committed under <9:22>'s control. She entered the Great Temple of Light in Estoll, and began to work for people's happiness.
+S307 For these deeds, and for her deep faith, great knowledge, and kind heart, she was named high priestess of the Great Temple.
+S308 From then on, she gave her whole life to building a world without strife, and after her death, she was made a saint.
+S309 But in the end, she succeeded in making the medicine. When she had seen it done, she quietly breathed her last.
+S310 But they say that there was a happy smile on her face.
+S311 After that, too, she decided to give her whole life to building a world without strife, and set out on a journey, alone.
+S312 No one knows what became of her, but her kindness must have moved many people deeply...
+S313 In the end, the cure was never finished. With sorrow on her face, she quietly breathed her last.
+S314 After that, a plague threatened the whole continent, but thanks to her desperate research, a cure was made.
+S315 After that, a plague threatened the whole continent. She went on desperately with her research, but she overworked, and in the end, she caught it herself.
+S316 <9:2>, <9:1>'s older sister, was carried off by <9:22> as a small child, and brought up as the <9:20> under his spell of control.
+S317 Her tremendous magic beat back many enemies, and led the forces of darkness to victory in this war.
+S318 Her magic was tremendous, but not enough to be relied on in battle. She was only needed to break the seal on Alhazard.
+S319 When the fighting ended and an age of darkness came, she became <9:22>'s wife, and reigned over the world as the queen of darkness.
+S320 But, perhaps from the shock of the wounds she suffered in battle, the spell on her weakened, and her mind gave way.
+S321 And before anyone knew it, she had disappeared from among her companions.
+S322 <9:15>, the great sorcerer who led the Black Dragon Mages and supported the Empire from the shadows.
+S323 His strengths are his tremendous magic, called the greatest on the continent, and a keen insight that extends even to politics.
+S324 That he could make full use of his talents as the Emperor's advisor must have been thanks to his great knowledge and quick wits.
+S325 He had more than enough talent to be the Emperor's advisor, but in actual battle, most of the work was done by others.
+S326 And he did it. He made his long-held dream of wiping darkness from this world come true...
+S327 But he had tried many forbidden spells to wipe out the darkness. Evil had eaten away at his body, and it might burn out at any moment.
+S328 But once the continent was unified, he used little magic. Perhaps that is why he seems to have lived longer than expected.
+S329 He used his great knowledge for peace, and for his deeds and ability, he was praised in later ages as the greatest sage on the continent.
+S330 What's more, the wounds he had suffered in battle must have shortened what little life he had left.
+S331 One day, with the continent all but unified, he was found cold in the chair in his room. In his arms was the draft of a peace treaty...
+S332 <9:12>, the knight whose meeting with <9:21> made him dream of peace through unification, and who gave all he had to the Emperor.
+S333 Though he was young, his rare cunning brought him many victories, but it was not enough to make him a legend of invincibility.
+S334 In battle, perhaps because he was young, he made many mistakes in planning and command, and sadly, he did not achieve much.
+S335 For his many deeds in battle, <9:21> gave him the domain of Kalxath to rule.
+S336 The people of Kalxath had mixed feelings about having an old enemy as their lord, but <9:12> governed well, and won their trust.
+S337 And so Kalxath became one of the greatest cities on the continent, and prospered as never before.
+S338 For his loyalty, <9:21> gave him the domain of Kalxath to rule.
+S339 He governed well for Kalxath. But one night, a rebel stole into his room and assassinated him.
+S340 Though he was young, he led the Blue Dragon Knights with rare swordsmanship and cunning, and the legend of his invincibility rang across the continent.
+S341 The tactics of <9:13>, the fierce general of the Flame Dragon Army, were forged in real battle, and were a great threat to the enemy.
+S342 <9:13> had been through many real battles, but in this war, he could not live up to what was expected of him.
+S343 He fought bravely to build a world where his wife <9:77>, and Emilia, the daughter born to them in the midst of war, could live in peace.
+S344 His wish came true. Lately, with no one left to fight, he is said to smile wryly and say that something seems to be missing...
+S345 In a battle to put down rebels, he fell into an enemy trap. A great many huge rocks were dropped from a cliff onto his troops.
+S346 He shielded his men with his own body, and thanks to that, not one of them lost his life. Not one, except for him...
+S347 Unlike her beautiful, brilliant looks, the woman general <9:14>'s cold and cruel nature made the imperial army even more feared.
+S348 The woman general <9:14> was feared for her rumored cold and cruel nature, but in the end, she was only a woman with a sharp tongue.
+S349 After the Empire had unified the continent, Emperor <9:21> gave her a domain by the sea.
+S350 She named it the Duchy of <9:14>, and reigned over it as its first queen. There, she spent her days doing just as she liked...
+S351 She also used what she had learned in the war to start trading by sea.
+S352 And in no time, she had made an enormous fortune, and spent her days in greater luxury than ever...
+S353 She at once began to look for a husband who could meet her high ideals.
+S354 But word of it spread, fewer and fewer ships called there, and they say that the port fell into decline.
+S355 But though she was good at tactics, ruling a country seems to have been hard for her, and it did not go as she wished.
+S356 Because of that, the people were forced to live in hardship, but they say that they feared her too much to say a word.
+S357 But her outrageous behavior filled the people with discontent.
+S358 One day, she drank down some liquor she had been given, suddenly collapsed on the spot, and died.
+S359 <9:11> listened to her brother <9:10>, was welcomed into the Rayguard Empire, and found companions she could trust.
+S360 <9:11> was persecuted by humans, and saved by <9:22>, the Prince of Darkness. She chose to fight for him and the demons.
+S361 Won over by her brother <9:10> and <2>, <9:11> chose to fight beside them for a world where humans and monsters could live together.
+S362 As a key part of their strength, <2> and the others expected much of her, and she never let them down.
+S363 Much was expected of her as a new companion, but unfortunately, she never did anything of note.
+S364 When the forces of darkness came to rule the continent, even the humans who had persecuted her so cruelly began to fawn on her.
+S365 Seeing them like that, <9:11> knew that her revenge was over.
+S366 Her brother <9:10> and <2> had taught her how precious it is to believe. She let go of her hatred, and did all she could for peace.
+S367 The people of the town welcomed her warmly, and they say that <9:11> lived happily with her brother.
+S368 Because of the wounds she suffered in this war, <9:11> came to fear fighting, and in the end, she gave it up.
+S369 What awaited her was the coldness of humans. For <9:11>, who has demon blood, the day of rest is still far off...
+S370 <9:16>, strange even among monsters, made full use of the powers of a parasite, and fought beside <9:11> for the clan of darkness.
+S371 When <9:22> died, <9:16>'s own will returned, and <9:16> fought to build a world where humans and monsters could live together.
+S372 <9:16> was good at unusual ways of fighting. That power was used to the full in fierce battles, and led the others to victory.
+S373 After that, <9:16>'s power was recognized, and <9:16> was given command of a navy of monsters.
+S374 But as the spell <9:22> used to create <9:16> grows weaker, <9:16>'s special power, too, has begun to fade.
+S375 In time, when <9:22>'s spell is completely gone, death will come to <9:16>.
+S376 <9:17>, a parasite, and strange even among monsters, fought many enemies for the clan of darkness.
+S377 When the spell of <9:22> that bound him was gone, <9:17> followed <9:11>, and fought for a world where humans and monsters could live together.
+S378 <9:17>'s special power as a parasite helped the others form better units, and led them to victory.
+S379 After that, <9:17>'s power was recognized, and he was given command of an army of monsters.
+S380 But one of the wounds he suffered in battle had grazed <9:17>'s true body. Because of that, he lost his power as a parasite.
+S381 When the host he is using now dies, <9:17> will die as well...
+S382 The clash of light and darkness that had gone on since the distant past came to an end here at last, through the deeds of <2>.
+S383 And in these battles, he found something precious: companions he could trust, not only in word, but because they had risked their lives together.
+S384 But he was never one to stay in one place, and before anyone knew it, he was gone. He must have set out in search of new adventures.
+S385 Some years later, a fierce war split the next continent in two. They say that a young traveler appeared there, and ended it in a few days.
+S386 The man never even gave his name, but they say he wore a silver hair ornament in the shape of a feather. And everything becomes legend...
+S387 But he had won this battle with the help of his companions, and <2> felt keenly how far he still had to go.
+S388 Early one morning, when people came to call on him, his bed was empty.
+S389 Yes, he had set out on a new adventure, in search of lands he had never seen. And everything becomes legend...
+S390 But in these battles, it was his companions who helped him. He faced danger again and again, and only barely won.
+S391 Feeling keenly how far he still had to go, <2> set out on a journey, as if running away, before anyone noticed.
+S392 And no one knows what became of him after that...
+S393 The clash of light and darkness that had gone on since the distant past came to an end at last, with the victory of <9:22> and the forces of darkness.
+S394 The holy power of Langrisser, which <2> had won, was gone, and the darkness began to rule the world.
+S395 When all the fighting was over, and the age of darkness came, <2> became the king who ruled the human world.
+S396 Some years later, a man appeared who brought people together to stand against the darkness. A common enemy had made their bonds strong.
+S397 Their leader marched with a great army on Rayguard Castle, where <2> lived.
+S398 But even without Langrisser, <2> was powerful, and he soon wiped out the rebels.
+S399 And so the rule of darkness would go on forever.
+S400 But even without Langrisser, <2> was strong, and he managed to wipe out the rebels.
+S401 But some years later, he died of a wound he had suffered then. Still, the rule of darkness under <9:22> goes on to this day.
+S402 But without Langrisser, <2> was far too weak, and he couldn't stop the rebels for even a moment.
+S403 <2> was captured, and cruelly executed before the people. The day when peace returns to human hands is near.
+S404 The Empire, which had used the power of Alhazard to try to unify the continent quickly, reached its goal with the help of <2> and the others.
+S405 With both the holy sword and the demon sword, the Rayguard Empire had no equal. In just a few months, the continent was unified.
+S406 For his deeds in this war, <2> was made a general of the imperial army, in command of the Light Dragon Imperial Guard.
+S407 But there were no countries left that plotted against the Empire, and nothing ever happened that called for his great skill.
+S408 But that is the very world that <2> had wished for. As long as the Empire stays strong, there will be no more strife.
+S409 Now, the dawn of a new age was about to break...
+S410 Many countries are still discontented with the Empire, and plot against it. It seems it will be a while before <2> can rest.
+S411 But <2> hopes that strife will someday disappear from the continent, and he fights on today as well.
+S412 In time, the first signs of an age of peace will surely appear...
+S413 Many countries still plot against the Empire, and there is fighting every day. But he isn't very strong, and no one calls on him.
+S414 Rumored to be a waste of the Empire's money, he spends his days waiting in his room in the castle.
+S415 But in time, the first signs of an age of peace will surely appear...
+S416 Langrisser in hand, <2> followed his path of conquest. He beat the Empire, the darkness, and the Descendants of Light, and took the continent.
+S417 He left fighting to <9:10>, magic to <9:4>, and the watch over the monsters to <9:11>, and set out to build a world without war.
+S418 In time, his rule bore fruit, and there are signs that the flames of war will die out on this continent.
+S419 But his rule was slow to bear fruit, and it will take a little longer before the flames of war die out on this continent.
+S420 Whenever he is alone, <2>, now the conqueror, thinks of someone...
+S421 It is <9:1>, the girl who died in that battle.
+S422 <2> had promised her a world at peace, and he took all the hardship upon himself, for the sake of people's peace.
+S423 It is <9:1>, the girl he has not been able to meet since that battle.
+S424 When he learned that she had founded an orphanage, <2> sent money to other places like it, and did all he could to help rebuild after the war.
+S425 The seal on the demon sword Alhazard is still broken, and there is no end to the rebels who are after it.
+S426 Was unity by force only a fleeting peace after all? <2> fights on today as well, to protect Alhazard.
+S427 Some years later, there was no end to the countries that were after the Empire's demon sword, and the flames of war burned fiercer than ever.
+S428 And at last, though <2> fought bravely, the gate of Rayguard Castle was broken down.
+S429 A dark age had come again...
+S430 The story of <2> the conqueror will go on being told for ages to come.

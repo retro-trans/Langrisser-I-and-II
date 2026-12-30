@@ -1,0 +1,159 @@
+001.5.000 I'm sorry I cannot be of more help.||I would like to protect Lady <9:1>, but against that Empire, it is most likely beyond me, a mere provincial lord...
+001.5.001 I think the Empire has some special purpose in going after <9:1>.||The Empire's been invading one place after another lately, so it's probably for some military reason...
+001.5.002 I agree.||But at the Great Temple of Light in Estoll, not even the Empire could easily lay a hand on her.
+001.5.003 That's right! There are loads of strong cleric warriors there.
+001.5.004 I'm sorry. All this trouble because of me...
+001.5.005 Don't hold back on our account!||Estoll's a long way off, and it'd be dangerous for you to go alone, <9:1>.
+001.5.006 And the Empire is still after you, <9:1>.||Besides... I was only traveling with nowhere to go. Don't let it bother you.
+001.5.007 Thank you, everyone!
+001.5.008 Well then, Father, I'm off.
+001.5.009 This is a rare chance. See something of the world, and train hard.
+001.5.010 Then I leave Lady <9:1> in your care, Sir <2>. And you take care of yourself, too, <9:5>...
+001.5.011 Yes, Father.
+001.5.012 All right! Let's get going, then!
+001.5.013 Hm?! You there! Who goes there?!
+001.5.014 That's far enough! You go no farther!
+001.5.015 Kh! The Blue Dragon Knights!
+001.5.016 We, the Blue Dragon Knights, will take Lady <9:1> into our charge.||Get in our way, and you may count your lives forfeit!
+001.5.017 ...
+001.5.018 <9:1>! You don't have to listen to anything they say!
+001.5.019 <9:4> is right!||There's no need to do as the imperial army says!
+001.5.020 That's how it is. Besides, this is a domain that I govern.||I won't let the imperial army do as it pleases! Leave at once!
+001.5.021 Oh? You mean to defy us? Then we'll just take her by force!
+001.5.022 I'll hold them off here.||You all go north... Make for Estoll!||Don't worry about me! Now, there's no time! Hurry!
+001.5.023 I have to protect <9:1>...
+001.5.024 I'll take on the lord. The rest of you, capture the girl!
+001.5.028 <9:1>! Everyone, let's break through in one go!
+001.5.029 All right!
+001.5.030 Change where <9:1> is heading?
+001.5.031 Choose where <9:1> should head.
+001.5.032 What are you dawdling for?! They'll get away at this rate!
+001.5.033 That reminds me, <9:4>, can you use Attack?||The Attack spell raises your mercenaries' attack power for a while.
+001.5.034 Huh, so that's what it does. You can't sneer at support magic, I guess.
+001.5.035 ...I made it, somehow.
+001.5.036 Good. We'll head straight on to Estoll!
+001.5.038 We have no choice. Retreat...
+001.5.039 The imperial army... is retreating...
+001.5.040 Good, just a bit more! Keep going and run right through!
+001.5.043 Good, just a bit more! We'll go straight through!
+001.5.045 All over the clearing in the forest, you can see small footprints.||Among them, you find one spot where a hole seems to have been filled in.
+001.5.046 Will you dig there?
+001.5.047 Found Speed Boots!
+001.5.048 On top of the hill grows a single large tree.||Beneath it lies a sweet-smelling nut.
+001.5.049 Will you eat it?
+001.5.050 You feel power welling up all through your body! AT went up by 1!
+001.5.051 Here I come!
+001.5.052 You're not going any farther! I'll protect <9:1>, no matter what!
+001.5.053 If you'd simply run away, you could have kept your life!
+001.5.054 To think I'd be beaten before I could protect <9:1>...
+001.5.055 Sorry, they got me first...
+001.5.056 Good, the operation is over. Retreat!
+001.5.057 No, let me go!
+001.5.058 <9:1>!
+001.5.059 How could this happen... If only I'd been stronger...
+001.5.060 I'm afraid we aren't strong enough to fight the Blue Dragon Knights now.||Let's leave this to my father and hurry to Estoll.
+001.5.061 I won't let you get in our way!
+001.5.062 Damn it! Am I still not good enough?!
+001.5.063 Let's turn the tables on them!
+001.5.064 Now then... I suppose I'll watch how the young ones fight.||If they can't beat an enemy of that level, they'll never reach the Temple of Light alive.||Besides, I should let my son <9:5> get at least a little real battle experience.
+001.5.065 Now then... I suppose I'll watch how the young ones fight.||If they can't beat an enemy of that level, they'll never reach the Temple of Light alive.
+001.5.066 I will not forgive anyone who ravages my domain!
+001.5.067 I can't fall here...
+001.5.068 Father! You can't go on. Please fall back.
+001.5.069 I'm sorry. I leave the rest to you...
+001.5.070 Good! After the girl!
+001.5.071 Now, who do I go after first?
+001.5.072 ...Over there, I'd say.
+001.5.073 Idiot! You think you can beat me?!
+001.5.074 My sword... didn't work on 'em...!
+001.5.076 Terrible news, Lord <9:12>!||A pack of monsters is rampaging in a village near the border, and villagers have been hurt!
+001.5.077 What?! We can't just let that go. But I can't spare any troops from here...
+001.5.078 Very well, <9:18>! I leave you in command here. I'm going to the village.
+001.5.079 Yes, sir! But, Lord <9:12>, will you go all alone?
+001.5.080 They're only monsters. I'm enough by myself. I leave the rest to you!
+001.5.082 Good, let's go!
+001.5.084 Impossible... That I should be defeated...
+001.5.085 Anyone who gets in our way will be cut down!
+001.5.086 My lord. Do you mean to stand in our way, no matter what?!
+001.5.087 I don't know what you're plotting, but I won't let you have your way!
+001.5.088 Absurd. You'd take up arms against us? It'll cost you your life!
+001.5.089 I, too, once mastered the way of the sword.||Even against Blue Dragon Knights, I won't lose so easily.
+001.5.090 Interesting! Then you can die!
+001.5.091 N-not yet...
+001.5.174 Lord <9:18>!||If anything were to happen to you, Lord <9:12> would grieve. Please, retreat!
+001.5.092 Forgive me, it's up to you...
+001.5.097 Kh... To fail yet again...||How can I ever apologize to Lord <9:12>...?||...We have no choice. Retreat!
+001.5.098 Out of my way! Small fry should hurry up and die!
+001.5.099 Th-that I... should lose to the likes of you... Gufh!
+001.5.100 Guh! So strong...
+001.5.101 I-impossible...
+001.5.102 To think there's anyone this skilled outside our Empire...!
+001.5.103 Lord <9:12>...!
+001.5.104 No... Where did I go wrong...?
+001.5.105 Th-this can't be... I could never lose...
+001.5.106 Kh... To fail yet again! Retreat...
+001.5.107 Whoa!
+001.5.108 Eeek!
+001.5.109 <9:1>! Are you all right?
+001.5.110 Y-yes... I think so...
+001.5.111 Everyone! Protect <9:1>!
+001.5.113 Send her to the top of the map?
+001.5.114 <9:1>. Head north!
+001.5.115 A-all right!
+001.5.116 <9:1>. You should follow me.
+001.5.117 Have her stay close to <2>?
+001.5.118 Really?! Thank you, <2>.
+001.5.119 I'll protect you, whatever happens.||Don't stray from my side!
+001.5.121 Then come along with me.
+001.5.122 Have her stay close to <9:4>?
+001.5.123 Please, <9:4>. Everyone else is fighting on the front line, so I'd be in the way there.
+001.5.124 Then we're counting on you, <9:4>!
+001.5.125 Of course! I'll keep her good and safe!
+001.5.126 Then won't you come with me?
+001.5.127 Have her stay close to <9:5>?
+001.5.128 Yes, please.
+001.5.129 We're counting on you!
+001.5.130 Right! I'll do my best!
+001.5.131 You're not getting away!
+001.5.132 Oh no! An ambush!
+001.5.133 We can't stop here!||We'll break through in one go while protecting <9:1>!
+001.5.134 Not bad! But I won't let you go any further!
+001.5.135 Damn! And we were so close...
+001.5.136 Damn! When we were so close...
+001.5.137 Hm?! Who goes there?!
+001.5.138 What's this, what's this?!||The Blue Dragon Knights of the imperial army, no less, all ganging up to bully the weak?
+001.5.139 You! Do you mean to take up arms against us?!
+001.5.140 ...Well, it's true I had business with you Imperials.||This suits me fine. I'll lay you all out first and get my answers after.||Hey, you with the red hair! I'm gonna run wild here, whether you like it or not!
+001.5.141 ...Who is he? He doesn't seem to be from the imperial army...
+001.5.142 He looks like a mercenary. But why...?
+001.5.143 Hey, wait, you! I'm not done with you yet!||...Tch, they sure are quick to run.
+001.5.144 I messed up! If I kill them all, I can't get any answers out of them...
+001.5.145 Thank you, you saved us. My name's <2>. And you?
+001.5.146 <9:10>. What the hell did you do to get the Empire after you?
+001.5.147 We don't know why they're after us, either.||Only that the Empire is trying to carry off <9:1>... this girl, for some purpose of theirs...
+001.5.148 Hmm...||Well, it's none of my business anyway. You don't need to give me the details.||More to the point, shouldn't you hurry? It'll be a pain if they come after you again.
+001.5.149 You're right. Let's hurry.
+001.5.150 Right. Let's press on, quickly!
+001.5.151 Where are you headed?||If it's toward Estoll, I'm going that way myself, so I'll come along.||The way you lot fight is so shaky, I can't bear to watch.
+001.5.152 I see... Then let's go together. We're glad to have you.
+001.5.153 Phew, is it over...?
+001.5.154 Sheesh, those Imperials just don't give up.
+001.5.155 Um... are you all right?
+001.5.156 Ugh... What about the Imperials...?
+001.5.157 It's all right. They've retreated.
+001.5.158 Damn it! I finally tracked them down, and look at me...
+001.5.159 But thanks to you, we made it. My name's <2>.
+001.5.160 <9:10>. I'm chasing the Imperials... I've got my reasons...||I have to go after them... Guh!
+001.5.161 Ah, please don't move. You mustn't push yourself...
+001.5.162 Why don't you come with us until that wound has healed?
+001.5.163 ...Sorry about this.||In this shape, I can't put up a decent fight.||And I can't go dying in a place like this.||I'm not one for relying on people, but I'll take you up on that!
+001.5.164 By the way, <9:1>, do you have any idea why the Empire is after you?
+001.5.165 ...No, I don't.
+001.5.112 Anyway, let's hurry! The imperial army might attack us again.
+001.5.166 By the way, <9:1>, do you have any idea why the Empire is after you?
+001.5.168 Wait. Take this sword with you. It's the one I used to wield.
+001.5.169 Obtained a Great Sword!
+001.5.170 Thank you! I'll take good care of it.
+001.5.171 Good. Take care on your way.
+001.5.172 Take care on the road.
+001.5.173 I will.

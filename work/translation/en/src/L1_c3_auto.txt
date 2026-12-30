@@ -1,0 +1,246 @@
+000.3.222 Fighter T
+000.3.223 Fighter G
+000.3.224 Fighter N
+000.3.225 Gladiator T
+000.3.226 Vampire
+000.3.227 Knight T
+000.3.228 Knight N
+000.3.229 Pirate G
+000.3.230 Hawk Knight T
+000.3.231 Hawk Knight G
+000.3.232 Sister G
+000.3.233 Shaman N
+000.3.234 Warlock T
+000.3.235 Warlock N
+000.3.236 Werewolf C
+000.3.237 Gelgather C
+000.3.238 Ghost C
+000.3.239 Scylla C
+000.3.240 Roc C
+000.3.241 Lord T
+000.3.242 Lord G
+000.3.243 Lord N
+000.3.244 Pirate T
+000.3.245 Assassin G
+000.3.246 Silver Knight T
+000.3.247 Silver Knight G
+000.3.248 Silver Knight N
+000.3.249 Captain T
+000.3.250 Captain G
+000.3.251 Hawk Lord T
+000.3.252 Hawk Lord G
+000.3.253 Cleric G
+000.3.254 Necromancer C
+000.3.255 Sorcerer T
+000.3.256 Sorcerer G
+000.3.257 Sorcerer N
+000.3.258 Paladin G
+000.3.259 Paladin N
+000.3.260 Cerberus C
+000.3.261 Dullahan C
+000.3.262 Lich C
+000.3.263 Serpent C
+000.3.264 Wyvern C
+000.3.265 High Lord T
+000.3.266 High Lord G
+000.3.267 High Lord N
+000.3.268 Swordsman T
+000.3.269 Swordsman N
+000.3.270 Highlander T
+000.3.271 Highlander G
+000.3.272 Highlander N
+000.3.273 Serpent Knight T
+000.3.274 Gladiator N
+000.3.275 Dragon Knight T
+000.3.276 Dragon Knight G
+000.3.277 Priest G
+000.3.278 Summoner C
+000.3.279 Mage T
+000.3.280 Mage G
+000.3.281 Mage N
+000.3.282 Saint G
+000.3.283 Saint N
+000.3.284 Unicorn Knight G
+000.3.285 Minotaur C
+000.3.286 Living Armor C
+000.3.287 Succubus C
+000.3.288 Kraken C
+000.3.289 Phoenix C
+000.3.290 General T
+000.3.291 General G
+000.3.292 General ST
+000.3.293 Swordmaster T
+000.3.294 Swordmaster N
+000.3.295 Knight Master T
+000.3.296 Knight Master G
+000.3.297 Knight Master N
+000.3.298 Serpent Lord T
+000.3.299 Pirate N
+000.3.300 Dragon Lord T
+000.3.301 Dragon Lord G
+000.3.302 High Priest G
+000.3.303 Zarvera C
+000.3.304 Zarvera T
+000.3.305 Archmage T
+000.3.306 Archmage G
+000.3.307 Archmage N
+000.3.308 Sage G
+000.3.309 Sage N
+000.3.310 Ranger G
+000.3.311 Ranger N
+000.3.312 Master Dino C
+000.3.313 Iron Golem C
+000.3.314 Vampire Lord C
+000.3.315 Jormungandr C
+000.3.316 Great Dragon C
+000.3.317 King N
+000.3.318 Emperor T
+000.3.319 Hero T
+000.3.320 Hero G
+000.3.321 Hero N
+000.3.322 Queen T
+000.3.323 Royal Guard C
+000.3.324 Royal Guard T
+000.3.325 Royal Guard G
+000.3.326 Royal Guard N
+000.3.327 Serpent Master G
+000.3.328 Dragon Master G
+000.3.329 Agent G
+000.3.330 Dark Master C
+000.3.331 Dark Master T
+000.3.332 Wizard C
+000.3.333 Wizard T
+000.3.334 Wizard G
+000.3.335 Wizard N
+000.3.336 Princess G
+000.3.337 Sorcerer MT
+000.3.338 High Master G
+000.3.339 High Master N
+000.3.340 Monk N
+000.3.341 Barbarian N
+000.3.342 Soldier T
+000.3.343 Soldier G
+000.3.344 Soldier N
+000.3.345 Berserker C
+000.3.346 Grenadier T
+000.3.347 Grenadier G
+000.3.348 Grenadier N
+000.3.349 Dark Guard C
+000.3.350 Lancer T
+000.3.351 Trooper G
+000.3.352 Trooper N
+000.3.353 Hellhound C
+000.3.354 Royal Lancer T
+000.3.355 Dragoon G
+000.3.356 Dragoon N
+000.3.357 Bone Dino C
+000.3.358 Pike T
+000.3.359 Pike G
+000.3.360 Pike N
+000.3.361 Phalanx T
+000.3.362 Phalanx G
+000.3.363 Phalanx N
+000.3.364 Golem C
+000.3.365 Elf T
+000.3.366 Elf G
+000.3.367 Elf N
+000.3.368 Dark Elf C
+000.3.369 High Elf T
+000.3.370 High Elf G
+000.3.371 Crawler C
+000.3.372 Witch C
+000.3.373 Ballista C
+000.3.374 Ballista T
+000.3.375 Ballista G
+000.3.376 G. Ant C
+000.3.377 Wraith C
+000.3.378 Specter C
+000.3.379 Demon C
+000.3.380 Archdemon C
+000.3.381 Merman G
+000.3.382 Merman N
+000.3.383 Lizardman C
+000.3.384 Lizardman T
+000.3.385 Nixie G
+000.3.386 Nixie N
+000.3.387 Leviathan C
+000.3.388 Leviathan T
+000.3.389 Harpy T
+000.3.390 Harpy N
+000.3.391 Fairy G
+000.3.392 Bat C
+000.3.393 Griffin T
+000.3.394 Griffin N
+000.3.395 Angel G
+000.3.396 Gargoyle C
+000.3.397 Monk G
+000.3.398 Barbarian C
+000.3.399 Crusader G
+000.3.400 Queen Ant C
+000.3.401 Barbarian T
+000.3.402 Barbarian G
+000.3.403 Bandit T
+000.3.404 Bandit N
+000.3.405 Zombie C
+000.3.406 Skeleton C
+000.3.407 Wolfman C
+000.3.408 Ogre C
+000.3.409 Gel C
+000.3.410 Elemental C
+000.3.411 Civilian G
+000.3.412 Valkyrie
+000.3.420 Aniki
+000.3.421 Builder
+000.3.422 King IG
+000.3.423 Emperor N
+000.3.424 Emperor DT
+000.3.425 Assassin N
+000.3.426 Shaman DN
+000.3.427 Shaman KN
+000.3.428 Silver Knight RT
+000.3.429 Knight Master LT
+000.3.430 Silver Knight ET
+000.3.431 Lord ST
+000.3.432 Zarvera NC
+000.3.433 Dragon Lord LT
+000.3.434 Archmage NC
+000.3.435 Paladin T
+000.3.436 Monk T
+000.3.437 Knight C
+000.3.438 Trooper T
+000.3.439 Grand Knight T
+000.3.440 Assassin C
+000.3.441 Berserker N
+000.3.442 Crusader T
+000.3.443 Leviathan G
+000.3.444 Wizard SOC
+000.3.445 High Priest RIG
+000.3.446 Chaos C
+000.3.447 Bishop N
+000.3.448 Lushiris G
+000.3.449 Sorcerer C
+000.3.450 Silver Knight C
+000.3.451 Necromancer T
+000.3.452 Saint C
+000.3.453 Mage C
+000.3.454 Swordsman C
+000.3.455 Basilisk C
+000.3.456 Saint T
+000.3.457 Summoner T
+000.3.458 Swordsman G
+000.3.459 Serpent Knight G
+000.3.460 Priest N
+000.3.461 Hawk Knight N
+000.3.462 Dragon Lord C
+000.3.463 Sage C
+000.3.464 Sage T
+000.3.465 Archmage C
+000.3.466 General C
+000.3.467 Swordmaster C
+000.3.468 Serpent Lord G
+000.3.469 Swordmaster G
+000.3.470 High Priest N
+000.3.472 General ZT
+000.3.473 Grand Knight N
+000.3.474 Grand Knight G
+000.3.475 Knight G

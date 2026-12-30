@@ -1,0 +1,99 @@
+009.5.000 But will the enemy really show up?||General <9:14> should be leading the Ice Dragon Navy on an invasion right in their path, shouldn't she?
+009.5.001 I'm of the same mind.||However strong the enemy may be, I don't think they can beat General <9:14>.||I don't think there's any need to go so far as to build a fort in a place like this and wait for them...
+009.5.002 No, they'll come for sure. General <9:14> is taking them too lightly.||Even that lady general can't beat 'em if she doesn't fight in earnest.||After all, the enemy commander's a man that even General <9:13> respects.
+009.5.003 No, the enemy will come. General <9:14> is taking them too lightly.||Even that lady general can't beat them if she doesn't fight in earnest.||After all, the enemy commander is a man that even General <9:13> respects.
+009.5.004 They're here! The rebel army's here!
+009.5.087 So they've come!||Listen up, you lot! Don't let 'em go any farther!||We hold this place to the death, no matter what!
+009.5.006 Hey, <9:1>. Aren't we at Baldea Castle yet? I'm worn out already.
+009.5.007 We'll see it once we cross this pass.
+009.5.008 Honestly, <9:4>! For a boy, you sure are hopeless!
+009.5.009 !!||Hey, hold on! There's an enemy fort over there!
+009.5.010 Gwa ha ha ha ha... You did well to make it this far!||But this is where it ends! This place is gonna be your grave!
+009.5.011 Who was he again? I forget.
+009.5.012 Oh, it's old man <9:25>.||He said he was the right-hand man of General <9:13> of the Flame Dragon Army. That's what he calls himself, anyway.
+009.5.013 You lot! Are you making fun of me?!||But I'll fix you so you can't run those smart mouths of yours! This time, I won't go easy on you!
+009.5.014 Pff... "Go easy," he says...
+009.5.015 Lord <9:13> isn't here, but we have to stop them, no matter what it takes.||We must hold this place with our strength alone!
+009.5.016 Ohh!
+009.5.017 Still, when in the world did they build a fort here?||There wasn't supposed to be anything around here...
+009.5.018 I suppose they built a fort here just to stop us.
+009.5.019 That's how serious they are about crushing us.
+009.5.020 It looks like we'll have our work cut out for us here.
+009.5.021 But we have to go forward! Everyone, let's go!
+009.5.088 General <9:13> is with Lady Eliza right now!||Let's crush them here with our own strength, and drink to both the general's newborn child and our victory!
+009.5.022 I can't die before I've seen whether the general's kid is bald or not.
+009.5.023 Ha ha ha, that's right!||All right, let's show those kids what we of the Flame Dragon Army can do!
+009.5.024 That's right.||We can't die before we've seen whether the general's child is bald or not.
+009.5.025 All right, let's show those kids what we of the Flame Dragon Army can do!
+009.5.026 It looks like the enemy has ballistae.
+009.5.027 Let me explain this one.||I've been studying tactics since <9:5> left.||First of all, ballistae use great big machines to throw stones and spears, so their range is really long.||So flying units had better watch out. I bet they'd be killed in one shot...
+009.5.028 What are you talking about?!||Ballistae can't take aim at fast-moving fliers.||So flying units are perfectly all right. Really, <9:4>, you mustn't tell people things that aren't true!
+009.5.029 Yikes... Is that how it is?!
+009.5.030 That's correct. Even among shooting units, ballistae are a special case.||But, Princess... When did you study tactics?
+009.5.031 Heh heh heh... That's a se-cret.
+009.5.032 However, Princess.||With no more knowledge than that, I'm afraid I must say you still have a long way to go.||Fliers have weak defense. Even against a ballista's attack, they can go down in one blow if they're careless.
+009.5.033 Hah! So they really had better watch out, see?!
+009.5.034 Aaah! What a meeean thing to say! Ooh, you make me so mad!
+009.5.035 Now, Princess. From now on, please study tactics seriously.
+009.5.036 On the crumbled ground lies a garment of strange cloth. Will you pick it up?
+009.5.037 Obtained a Mirage Robe!
+009.5.038 That's an imperial fort for you... If only I'd planned better...
+009.5.039 Ow... I guess it was no good after all...
+009.5.040 Owww! Just you wait! I'll get you later!
+009.5.041 Ahh... <2>. I'm sorry...
+009.5.042 Princess... I'm sorry...
+009.5.043 Tch! They got me...
+009.5.044 Ow, ow... My back's gone out...
+009.5.045 <9:25>! We finish this in one go!||Concentrate your attacks on the red-haired boy! He's their leader!
+009.5.047 Red-haired boy! I will have my revenge for <9:25>!
+009.5.048 Red-haired boy! I will have my revenge for <9:25>!||All forces, all-out attack on the red-haired boy!
+009.5.049 So they got me... This is the end for me, too...
+009.5.051 Hold on! I'm coming to help you!
+009.5.052 No, it's too late. <9:12>, I have one last favor to ask of you...||I think it's about time for my child to be born. So I want you to go to Eliza and tell her...||that I fought bravely alongside my men... to the very end...
+009.5.053 ...I understand. ...I will tell her, I promise.
+009.5.054 Forgive me for asking such a painful thing of you. ...I'm counting on you...
+009.5.055 Lord <9:12>...
+009.5.056 <9:18>. Lead our knights and find that castle! As soon as I've told Lady Eliza of this, I will join you.
+009.5.057 Yes, sir! Understood!
+009.5.058 <2>! On the name of the Blue Dragon Knights, I will be the one to defeat you!||Remember that well! Farewell!
+009.5.059 Is this what war is...?
+009.5.060 It's too sad...
+009.5.061 I hate fighting. One side or the other always has to die.||So why won't war go away?||Are they saying there's something more precious than people's lives?
+009.5.062 Let's go, <2>! To put an end to this war...
+009.5.063 ...You're right. If we can just end the war, I'm sure...
+009.5.064 Let's go, everyone. To put an end to this war...
+009.5.089 Lord <9:13>! Leave this to us, and please go back to Lady Eliza!||We'll never let 'em through, even if it costs us our lives!
+009.5.065 <9:25>... Anyone can see that our army is at a disadvantage.||Do you think I could know that, and still abandon you all to go back to safety by myself?!
+009.5.090 None of us have anybody waiting for us to come home! But you, General...
+009.5.066 ...So that's how it is.||Then I, <9:25>, am with you to the end, General!
+009.5.067 Damn, I'm pathetic... General <9:13>, please... avenge meee!!
+009.5.068 <9:25>!
+009.5.069 Damn you! I won't forgive this!
+009.5.070 Ahh...! I wanted to be of use to Lord <9:13> a little longer...
+009.5.071 L-Lord <9:13>...
+009.5.072 C-curses!
+009.5.073 Anyone can see that our army is at a disadvantage.||Do you think I could know that, and still abandon you all to go back to safety by myself?!
+009.5.074 ...So that's how it is.||Then I, too, will be with you to the end, General!
+009.5.075 S-strong... At this rate... Ugh!
+009.5.076 Right wing, charge!
+009.5.077 Right wing, charge!
+009.5.078 Right wing, charging!
+009.5.079 I-I can... still... fight...
+009.5.080 Charge!
+009.5.081 Is this as far as I go...? The rest... is up to...
+009.5.082 Left wing, charge!
+009.5.083 Left wing, charge!
+009.5.084 Let's go! Scatter them!
+009.5.085 L-long live the Empire!
+009.5.086 D-damn, damn it! I've got no strength left...
+009.5.092 Ohh!
+009.5.093 Are you all right, <9:25>?
+009.5.091 Lord <9:13>! Why are you here?||Shouldn't you be with Lady Eliza?
+009.5.094 What would they say if I didn't take command in a battle as important as this?
+009.5.095 But, Lord <9:13>...
+009.5.096 Quiet. Not another word. Right now, think only of winning!
+009.5.097 Damn you, boy! How dare you do that to my precious men!
+009.5.098 Are you all safe?
+009.5.102 No. I'll gratefully accept your kindness.||But right now, all you need to think about is how to defeat the enemy!
+009.5.103 Could you be proud of a man who'd abandon his men and run home?||My father was a coward who left his own men behind to save his skin...||Because of that, I was mocked no end when I was small. I don't want my own child to taste the same.||I don't want to be a father my child is ashamed of.||I want them to be able to say with pride that I was a brave man, who never ran or hid, whatever happened...||That's all there is to it.
+009.5.104 I won't die! I must win, and go back to Eliza and our child!
