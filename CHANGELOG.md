@@ -5,6 +5,8 @@
 - Movies: all 16 clips with speech (3 of game I, 13 of game II) now have English subtitles, 209 in all, drawn into the picture.
   The sound, the length and every picture without text are the same as on the original disc.
 - The opening movies, the ending "S_11" and the short clip "E_J" have no spoken lines, so nothing was added there.
+- Repository: README, licenses, translator guide and preview picture added. `tools/restore.py` sets up a fresh clone from your own disc. The
+  tools create the folders they need. The build itself did not change.
 
 ## 0.1.1 (2026-12-30)
 
