@@ -14,8 +14,7 @@ The parts that most need a player, and someone who can hear Japanese, are listed
 
 ## Play it
 
-**No patch has been published yet.** The current build is v0.2.0. The first download will appear under
-[Releases](https://github.com/retro-trans/Langrisser-I-and-II/releases). Until then you can [build it yourself](#translate-it). It covers:
+**[Download the latest release (v0.8.0)](https://github.com/retro-trans/Langrisser-I-and-II/releases/latest)**. It covers:
 
 - All dialogue: 1,374 entries in game I and 12,872 in game II, with the tutorial, the demo and the joke chapters.
 - Scenario intros, conditions, epilogues, and the thirteen endings of game II.
@@ -26,25 +25,32 @@ The parts that most need a player, and someone who can hear Japanese, are listed
 
 ### Apply
 
+The disc has two tracks. The patch changes only track 1; track 2 is the music.
+
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, and click **Refresh catalog**.
+2. Select **track 1** of your Japanese disc, the big BIN. The CUE and a CHD of this two-track disc do not work there.
+3. Choose **Latest**, name the new file `Langrisser I & II (English v0.8.0) (Track 1).bin`, and click **Patch**.
+4. Put `Langrisser-I-and-II-English-v0.8.0.cue` from the release and your own `Langrisser I & II (Japan) (Track 2).bin` next to it, and open the CUE.
+
+To patch by hand, use Delta Patcher or xdelta3 in place of steps 1 to 3 and keep checksum verification on:
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | Original (SLPS-00897) | Track 1 of the Japanese disc as a raw `.bin` (2352 bytes per sector) | not published yet |
+| PlayStation | Original (SLPS-00897) | Track 1 of the Japanese disc as a raw BIN, 673,483,440 bytes | `Langrisser-I-and-II-English-v0.8.0.xdelta` |
 
-The disc has two tracks. The patch is for track 1; track 2 (music) is not changed. Other editions have not been checked.
+```sh
+xdelta3 -d -s "Langrisser I & II (Japan) (Track 1).bin" Langrisser-I-and-II-English-v0.8.0.xdelta "Langrisser I & II (English v0.8.0) (Track 1).bin"
+```
 
-Your Japanese track 1 must match these values:
+| Track 1 | Japanese | English v0.8.0 |
+| --- | --- | --- |
+| SHA-1 | `5477f40953b7051a531ad44239d1fb1ffb191321` | `e866c1f5ad2b0bd2ea11c64651a8fbff96e8b165` |
+| SHA-256 | `fa59077594094e9dd562691280bdc2a1ff06b7f4cffad337cd5f21097c7fdedd` | `ba953cb750bd4411a0e2dbb86bfc11028469315d4a406225d9e232d429576f7e` |
 
-| | |
-| --- | --- |
-| Size | 673,483,440 bytes |
-| SHA-1 | `5477f40953b7051a531ad44239d1fb1ffb191321` |
-| MD5 | `6ed6e5461125c39f7a14345bc19fc6d3` |
-| SHA-256 | `fa59077594094e9dd562691280bdc2a1ff06b7f4cffad337cd5f21097c7fdedd` |
+Other editions have not been checked.
 
-A build of v0.2.0 has the SHA-1 `e866c1f5ad2b0bd2ea11c64651a8fbff96e8b165`.
-
-**Start the patched game from a cold boot.** Emulator save states from the Japanese disc or an older build keep the old program in memory. Saves
-made on a memory card with the Japanese version have not been tested.
+**Start the patched game from a cold boot.** Emulator save states from the Japanese disc or an older build keep the old program in memory.
+Back up your memory card: saves made with the Japanese version have not been tested.
 
 ## Check the translation
 
@@ -79,7 +85,7 @@ python tools/movie_put.py         # check the movies on the disc
 python tools/package.py           # make the xdelta patch and prove it
 ```
 
-With nothing changed, this gives exactly the v0.2.0 disc above.
+With nothing changed, this gives exactly the v0.8.0 disc above.
 
 ## What is here
 

@@ -1,6 +1,6 @@
 # Text and picture coverage
 
-Status of build 0.2.0. `py -3.11 tools/coverage.py` reads every text back out of the built disc image and compares it with what the build meant
+Status of build 0.8.0. `py -3.11 tools/coverage.py` reads every text back out of the built disc image and compares it with what the build meant
 to write; it ends with `OPEN in total: 0`.
 
 ## Translation coverage (texts)

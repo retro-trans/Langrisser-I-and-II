@@ -7,7 +7,7 @@ try: import exe_text
 except ImportError: exe_text = None
 try: import gfx
 except ImportError: gfx = None
-VERSION = '0.2.0'
+VERSION = '0.8.0'
 BUF = {1: 0x80163a00, 2: 0x80179c00}            # scenario buffer (0x7000 bytes)
 LIMIT = 0x7000
 TEXTBUF = {1: (0x800aef30, (0x80013a54, 0x80019890, 0x80033524, 0x800389e0, 0x800395f8, 0x8003ae2c, 0x8003d43c, 0x8003f30c, 0x8005fe94, 0x8005ff30)),

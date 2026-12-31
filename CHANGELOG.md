@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 (2026-12-31)
+
+First public release. The disc is the same, byte for byte, as build 0.2.0; only the version number changed.
+
+- `tools/release.py` prepares the release files: patch, `.cue`, manifest, readme, licenses and checksums.
+
 ## 0.2.0 (2026-12-30)
 
 - Movies: all 16 clips with speech (3 of game I, 13 of game II) now have English subtitles, 209 in all, drawn into the picture.

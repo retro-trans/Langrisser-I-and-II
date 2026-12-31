@@ -14,6 +14,7 @@ Run one emulator command at a time, and stop the emulator before building.
 | `tools/find.py "<text>"` or `<id>` | from a line on the screen to its record: id, lines as shown, pixel widths, limits; `--around n` for the neighbours |
 | `tools/coverage.py` | reads every text back out of the built image; lists Japanese that is left, records that differ, files that changed |
 | `tools/iso_extract.py`, `tools/extract_text.py`, `tools/restore.py` | set up a fresh clone from your own disc: files, Japanese text, working stores |
+| `tools/release.py <retro-trans-tools>` | writes the files of a GitHub release into `work/output/release-v<x>` and checks them; uploads nothing |
 | `tools/tr_check.py`, `tools/qa_scan.py` | source files against the store; suspicious wording and names |
 | `tools/play.py out.png "<act>" ...` | press buttons, one screenshot per argument, as one sheet |
 | `tools/to_title.py [slot]` | from a running boot to the game-select title; saves it (default slot 7) |
